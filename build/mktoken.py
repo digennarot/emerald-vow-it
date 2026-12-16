@@ -14,6 +14,16 @@ T = {  # file: (disegno, colore chiaro, colore scuro, anello)
     "ilvenor-foglialuna": ("magic-swirl", "#ffb37a", "#8a2f12", "#e8c25a"),
     "pip-tascalesta": ("hood", "#d8c49a", "#5a4024", "#e8c25a"),
     "tobia-cantastorie": ("lyre", "#ffe58a", "#a36a00", "#e8c25a"),
+    # ritratti dei PNG (pagina Personaggi), bordo argento
+    "png-merrin": ("bow-tie", "#b9d3ff", "#2b4a86", "#d9dde3"),
+    "png-drayna": ("tiara", "#ffd59a", "#a0522d", "#d9dde3"),
+    "png-lyra": ("beer-stein", "#ffd27a", "#8a5a14", "#d9dde3"),
+    "png-tafeo": ("harp", "#f5b8e8", "#7a2f6e", "#d9dde3"),
+    "png-madre-dello-sposo": ("pearl-necklace", "#e3d7f2", "#5b4a7a", "#d9dde3"),
+    "png-tarwin": ("archer", "#b8e08a", "#3d6b1f", "#d9dde3"),
+    "png-arla": ("cook", "#fff0d0", "#b07a3a", "#d9dde3"),
+    "png-pampo": ("blacksmith", "#f0b090", "#6e2f1a", "#d9dde3"),
+    "png-sandals": ("sandal", "#e6d2a8", "#7a5a2a", "#d9dde3"),
 }
 for name, (icon, light, dark, ring) in T.items():
     svg = (src / f"{icon}.svg").read_text(encoding="utf-8")

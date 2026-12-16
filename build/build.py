@@ -561,18 +561,20 @@ portatore non fallisce un tiro. <em>(L'Arena.)</em></li>
 (per esempio tra le bozze dei voti nell'Atrio, o in tasca ai Suoceri).</em></p>
 """))
 
+# ritratti dei PNG: build/token/png-*.svg, fatti con build/mktoken.py
+POR = lambda f: f'<img src="{A}/token/{f}.svg" width="56" height="56" style="vertical-align:middle;border:none;margin:2px 6px 2px 0" />'
 P.append(("Personaggi", f"""
-<ul>
-<li><strong>Merrin e Drayna</strong>: i fidanzati. Drayna è mezza fata (pelle ambrata, occhi castani). Congelati nella
+<ul style="list-style:none;padding-left:0">
+<li>{POR("png-merrin")}{POR("png-drayna")}<strong>Merrin e Drayna</strong>: i fidanzati. Drayna è mezza fata (pelle ambrata, occhi castani). Congelati nella
 Cappella; una volta liberi si ribellano ai Suoceri.</li>
-<li><strong>{ACT(IN)} e {ACT(UN)}</strong>: i parenti fatati di Drayna, sacerdoti della Sposa di Smeraldo.</li>
-<li><strong>Lyra</strong>: oste del Gatto Errante, anima della resistenza.</li>
-<li><strong>Tafeo</strong>: bardo, canta una canzone che non sa di conoscere.</li>
-<li><strong>La madre dello sposo</strong>: in Cantina, convinta (a torto) che Drayna abbia stregato il figlio.</li>
-<li><strong>Tarwin</strong>: ranger, salvato all'Arena; guida attraverso il Labirinto di Rovi. Cerca la sorellastra Arla.</li>
-<li><strong>Arla</strong>: apprendista fornaia, rinchiusa nella dispensa; sorellastra di Tarwin, figlia di Pampo.</li>
-<li><strong>Pampo</strong>: fabbro, padre di Arla; ha forgiato le sbarre e gli anelli runici.</li>
-<li><strong>Sandals</strong>: calzolaio ambulante, incontrato in viaggio.</li>
+<li>{POR("zia-fatata")}{POR("zio-fatato")}<strong>{ACT(IN)} e {ACT(UN)}</strong>: i parenti fatati di Drayna, sacerdoti della Sposa di Smeraldo.</li>
+<li>{POR("png-lyra")}<strong>Lyra</strong>: oste del Gatto Errante, anima della resistenza.</li>
+<li>{POR("png-tafeo")}<strong>Tafeo</strong>: bardo, canta una canzone che non sa di conoscere.</li>
+<li>{POR("png-madre-dello-sposo")}<strong>La madre dello sposo</strong>: in Cantina, convinta (a torto) che Drayna abbia stregato il figlio.</li>
+<li>{POR("png-tarwin")}<strong>Tarwin</strong>: ranger, salvato all'Arena; guida attraverso il Labirinto di Rovi. Cerca la sorellastra Arla.</li>
+<li>{POR("png-arla")}<strong>Arla</strong>: apprendista fornaia, rinchiusa nella dispensa; sorellastra di Tarwin, figlia di Pampo.</li>
+<li>{POR("png-pampo")}<strong>Pampo</strong>: fabbro, padre di Arla; ha forgiato le sbarre e gli anelli runici.</li>
+<li>{POR("png-sandals")}<strong>Sandals</strong>: calzolaio ambulante, incontrato in viaggio.</li>
 </ul>
 """))
 
@@ -696,9 +698,9 @@ adventure = {"_id": did("adventure"), "name": "Il Voto di Smeraldo", "img": f"{A
 manifest = {"id": MOD, "title": "Il Voto di Smeraldo (Nimble, ITA)",
             "description": "<p>The Emerald Vow, avventura one-shot per Nimble 2E, tradotta in italiano: "
                            "diario, mappa, mostri, tesori e tabelle.</p>",
-            "version": "1.1.9",
+            "version": "1.2.0",
             "manifest": "https://raw.githubusercontent.com/digennarot/emerald-vow-it/main/emerald-vow-it/module.json",
-            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.1.9/emerald-vow-it-1.1.9.zip",
+            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.2.0/emerald-vow-it-1.2.0.zip",
             "compatibility": {"minimum": "14", "verified": "14.370"},
             "authors": [{"name": "Conversione personale"}],
             "languages": [], "esmodules": [],
