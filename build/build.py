@@ -675,7 +675,11 @@ def scene(key, name, w, h, img, grid, gtype, notes, tokens, walls=(), lights=(),
             "environment": {"darknessLevel": darkness},
             "notes": notes, "tokens": tokens, "walls": list(walls), "lights": list(lights), "flags": {}}
 
-scenes = [scene("hopkirk", "Hopkirk", 896 * S, 1195 * S, "hopkirk-map.png", G, 0, notes, [])]
+# PNG sulla mappa del villaggio, accanto al segnaposto del loro luogo (px di mappa)
+TOWN_NPCS = [("Lyra", 818, 728), ("Tafeo", 842, 728), ("La madre dello sposo", 872, 800), ("Tarwin", 802, 512),
+             ("Pampo", 712, 282), ("Sandals", 312, 1162)]
+scenes = [scene("hopkirk", "Hopkirk", 896 * S, 1195 * S, "hopkirk-map.png", G, 0, notes,
+                [token(f"hopkirk{i}", n, x * S, y * S, G) for i, (n, x, y) in enumerate(TOWN_NPCS)])]
 
 from battlemaps import MAPS
 for m in MAPS:
@@ -730,9 +734,9 @@ adventure = {"_id": did("adventure"), "name": "Il Voto di Smeraldo", "img": f"{A
 manifest = {"id": MOD, "title": "Il Voto di Smeraldo (Nimble, ITA)",
             "description": "<p>The Emerald Vow, avventura one-shot per Nimble 2E, tradotta in italiano: "
                            "diario, mappa, mostri, tesori e tabelle.</p>",
-            "version": "1.2.1",
+            "version": "1.2.2",
             "manifest": "https://raw.githubusercontent.com/digennarot/emerald-vow-it/main/emerald-vow-it/module.json",
-            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.2.1/emerald-vow-it-1.2.1.zip",
+            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.2.2/emerald-vow-it-1.2.2.zip",
             "compatibility": {"minimum": "14", "verified": "14.370"},
             "authors": [{"name": "Conversione personale"}],
             "languages": [], "esmodules": [],

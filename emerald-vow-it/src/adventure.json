@@ -21258,7 +21258,140 @@
      "flags": {}
     }
    ],
-   "tokens": [],
+   "tokens": [
+    {
+     "name": "Lyra",
+     "displayName": 20,
+     "actorLink": false,
+     "width": 1,
+     "height": 1,
+     "texture": {
+      "src": "modules/emerald-vow-it/assets/token/png-lyra.svg"
+     },
+     "disposition": 1,
+     "displayBars": 20,
+     "bar1": {
+      "attribute": "attributes.hp"
+     },
+     "_id": "gOi3hLswWlSvLKrU",
+     "actorId": "PDQIIrNT69fIdyUa",
+     "hidden": true,
+     "level": "defaultLevel0000",
+     "x": 4883,
+     "y": 4343,
+     "flags": {}
+    },
+    {
+     "name": "Tafeo",
+     "displayName": 20,
+     "actorLink": false,
+     "width": 1,
+     "height": 1,
+     "texture": {
+      "src": "modules/emerald-vow-it/assets/token/png-tafeo.svg"
+     },
+     "disposition": 1,
+     "displayBars": 20,
+     "bar1": {
+      "attribute": "attributes.hp"
+     },
+     "_id": "20W36qCJ27hoYSCI",
+     "actorId": "lZgUG5q1J0FbM4vk",
+     "hidden": true,
+     "level": "defaultLevel0000",
+     "x": 5027,
+     "y": 4343,
+     "flags": {}
+    },
+    {
+     "name": "La madre dello sposo",
+     "displayName": 20,
+     "actorLink": false,
+     "width": 1,
+     "height": 1,
+     "texture": {
+      "src": "modules/emerald-vow-it/assets/token/png-madre-dello-sposo.svg"
+     },
+     "disposition": 0,
+     "displayBars": 20,
+     "bar1": {
+      "attribute": "attributes.hp"
+     },
+     "_id": "9Aid4gwB3m2CdMiM",
+     "actorId": "mWcsZDHfxCJM2c4u",
+     "hidden": true,
+     "level": "defaultLevel0000",
+     "x": 5207,
+     "y": 4775,
+     "flags": {}
+    },
+    {
+     "name": "Tarwin",
+     "displayName": 20,
+     "actorLink": false,
+     "width": 1,
+     "height": 1,
+     "texture": {
+      "src": "modules/emerald-vow-it/assets/token/png-tarwin.svg"
+     },
+     "disposition": 1,
+     "displayBars": 20,
+     "bar1": {
+      "attribute": "attributes.hp"
+     },
+     "_id": "kqK3I5XEDxDDzFmK",
+     "actorId": "Y5hsWKXdg75iAY9R",
+     "hidden": true,
+     "level": "defaultLevel0000",
+     "x": 4787,
+     "y": 3047,
+     "flags": {}
+    },
+    {
+     "name": "Pampo",
+     "displayName": 20,
+     "actorLink": false,
+     "width": 1,
+     "height": 1,
+     "texture": {
+      "src": "modules/emerald-vow-it/assets/token/png-pampo.svg"
+     },
+     "disposition": 1,
+     "displayBars": 20,
+     "bar1": {
+      "attribute": "attributes.hp"
+     },
+     "_id": "Y5jFrjgCoNmDvIcU",
+     "actorId": "hA0t1yQfKfMEckUI",
+     "hidden": true,
+     "level": "defaultLevel0000",
+     "x": 4247,
+     "y": 1667,
+     "flags": {}
+    },
+    {
+     "name": "Sandals",
+     "displayName": 20,
+     "actorLink": false,
+     "width": 1,
+     "height": 1,
+     "texture": {
+      "src": "modules/emerald-vow-it/assets/token/png-sandals.svg"
+     },
+     "disposition": 1,
+     "displayBars": 20,
+     "bar1": {
+      "attribute": "attributes.hp"
+     },
+     "_id": "aXqOuBzTxQJZ1Ip9",
+     "actorId": "OYwhkkoBbMGfFA5M",
+     "hidden": true,
+     "level": "defaultLevel0000",
+     "x": 1847,
+     "y": 6947,
+     "flags": {}
+    }
+   ],
    "walls": [],
    "lights": [],
    "flags": {},
@@ -21653,6 +21786,28 @@
      "level": "defaultLevel0000",
      "x": 903,
      "y": 1869,
+     "flags": {}
+    },
+    {
+     "name": "Arla",
+     "displayName": 20,
+     "actorLink": false,
+     "width": 1,
+     "height": 1,
+     "texture": {
+      "src": "modules/emerald-vow-it/assets/token/png-arla.svg"
+     },
+     "disposition": 1,
+     "displayBars": 20,
+     "bar1": {
+      "attribute": "attributes.hp"
+     },
+     "_id": "eEFPD3Q38Ol9slif",
+     "actorId": "t3xUMfUa3y9OiUme",
+     "hidden": true,
+     "level": "defaultLevel0000",
+     "x": 1380,
+     "y": 1810,
      "flags": {}
     }
    ],
@@ -22445,6 +22600,50 @@
      "level": "defaultLevel0000",
      "x": 1690,
      "y": 775,
+     "flags": {}
+    },
+    {
+     "name": "Merrin",
+     "displayName": 20,
+     "actorLink": false,
+     "width": 1,
+     "height": 1,
+     "texture": {
+      "src": "modules/emerald-vow-it/assets/token/png-merrin.svg"
+     },
+     "disposition": 1,
+     "displayBars": 20,
+     "bar1": {
+      "attribute": "attributes.hp"
+     },
+     "_id": "JdKnW5emydWCxlXN",
+     "actorId": "I3XCNdemiN9BSvAf",
+     "hidden": true,
+     "level": "defaultLevel0000",
+     "x": 1605,
+     "y": 675,
+     "flags": {}
+    },
+    {
+     "name": "Drayna",
+     "displayName": 20,
+     "actorLink": false,
+     "width": 1,
+     "height": 1,
+     "texture": {
+      "src": "modules/emerald-vow-it/assets/token/png-drayna.svg"
+     },
+     "disposition": 1,
+     "displayBars": 20,
+     "bar1": {
+      "attribute": "attributes.hp"
+     },
+     "_id": "bSY5eNQ6CCQ5591Q",
+     "actorId": "n7pX6DH7ZS7cJEOQ",
+     "hidden": true,
+     "level": "defaultLevel0000",
+     "x": 1605,
+     "y": 735,
      "flags": {}
     }
    ],
@@ -23708,6 +23907,28 @@
      "level": "defaultLevel0000",
      "x": 4508,
      "y": 2613,
+     "flags": {}
+    },
+    {
+     "name": "Tarwin",
+     "displayName": 20,
+     "actorLink": false,
+     "width": 1,
+     "height": 1,
+     "texture": {
+      "src": "modules/emerald-vow-it/assets/token/png-tarwin.svg"
+     },
+     "disposition": 1,
+     "displayBars": 20,
+     "bar1": {
+      "attribute": "attributes.hp"
+     },
+     "_id": "XPn6KxCZLvKdZW6h",
+     "actorId": "Y5hsWKXdg75iAY9R",
+     "hidden": true,
+     "level": "defaultLevel0000",
+     "x": 3136,
+     "y": 4336,
      "flags": {}
     }
    ],

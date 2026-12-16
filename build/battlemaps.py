@@ -18,7 +18,8 @@ def kitchen():
              q(12, 15.35, 13, 15.35),      # cucina <-> corridoio verso l'Atrio (ingresso)
              q(14.95, 12, 14.95, 13)]      # dispensa (trappola di cardi)
     tokens = ([("Torta Stregata", *q(11.5, 12.5))] +
-              [("Utensile Stregato", *q(x, y)) for y in (10.7, 14.6) for x in (8.7, 9.7, 10.7, 11.7, 12.7, 13.7)])
+              [("Utensile Stregato", *q(x, y)) for y in (10.7, 14.6) for x in (8.7, 9.7, 10.7, 11.7, 12.7, 13.7)] +
+              [("Arla", *q(17.36, 14.43))])  # PNG: chiusa nella dispensa
     return {"key": "cucina", "name": "Cucina del Maniero", "img": "cucina-blackbriar.jpg", "files": ["cucina-blackbriar.jpg"],
             "w": 12, "h": 16, "scale": 140, "grid": 140, "segs": segs, "doors": doors, "tokens": tokens,
             "note": ("Il Maniero: Cucina", *q(12.5, 16.3))}
@@ -40,7 +41,8 @@ def chapel():
              (1425, 615, 1480, 615),    # porta laterale del presbiterio
              (1557, 615, 1593, 615),    # presbiterio <-> sagrestia
              (1500, 487, 1555, 487)]    # sagrestia <-> esterno
-    tokens = [("Zia Fatata", 1715, 655), ("Zio Fatato", 1715, 800)]  # ai lati dell'altare
+    tokens = [("Zia Fatata", 1715, 655), ("Zio Fatato", 1715, 800),  # ai lati dell'altare
+              ("Merrin", 1630, 700), ("Drayna", 1630, 760)]  # PNG: gli sposi congelati sul tappeto rosso
     return {"key": "cappella", "name": "Cappella di Hopkirk", "img": f"cursed-chapel-{CHAPEL_VARIANTS[0]}.jpg",
             "files": [f"cursed-chapel-{v}.jpg" for v in CHAPEL_VARIANTS],
             "w": 2000, "h": 1500, "scale": 1, "grid": 50, "segs": segs, "doors": doors, "tokens": tokens,
@@ -72,6 +74,7 @@ def arena():
     tokens = [(n, round(cx + 1450 * math.cos(math.radians(22.5 + 45 * k))),
                round(cy + 1450 * math.sin(math.radians(22.5 + 45 * k)))) for k, n in enumerate(names)]
     tokens[0] = (tokens[0][0], 4731, 3034); tokens[4] = (tokens[4][0], 2068, 2368)  # fuori dalle due colonne
+    tokens.append(("Tarwin", 3200, 4400))  # PNG: tra i paesani nell'arena, sulla sabbia vicino al cancello sud
     return {"key": "arena", "name": "L'Arena", "img": "arena-sera.png", "files": ["arena-sera.png", "arena-notte.png"],
             "w": 6400, "h": 6400, "scale": 1, "grid": 128, "segs": segs, "doors": doors, "tokens": tokens,
             "note": ("L'Arena", 3200, 1250)}

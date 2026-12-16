@@ -2,9 +2,9 @@
   "id": "emerald-vow-it",
   "title": "Il Voto di Smeraldo (Nimble, ITA)",
   "description": "<p>The Emerald Vow, avventura one-shot per Nimble 2E, tradotta in italiano: diario, mappa, mostri, tesori e tabelle.</p>",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "manifest": "https://raw.githubusercontent.com/digennarot/emerald-vow-it/main/emerald-vow-it/module.json",
-  "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.2.1/emerald-vow-it-1.2.1.zip",
+  "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.2.2/emerald-vow-it-1.2.2.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14.370"

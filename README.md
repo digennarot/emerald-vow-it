@@ -17,7 +17,7 @@ Il compendio Adventure `emerald-vow-it.avventura` contiene:
 - tre battle map con muri, porte, luci e mostri nascosti: l'Arena (colosseo di *Arena — Colosseum Battlemap Set* di THET1ME, sera e notte), la Cucina del Maniero (sala da pranzo, cucina e dispensa ritagliate dal piano terra di *Blackbriar Manor* di Dread Maps) e la Cappella di Hopkirk (mappa *Cursed Chapel* in 6 varianti: notte con lanterne, giorno, notte, notte con fuochi fatui, neve, neve di notte);
 - una playlist "Il Voto di Smeraldo" con un brano per scena, che parte da solo quando attivi la scena;
 - suoni ambientali posizionati: mercato e folla a Hopkirk, folla nell'Arena, fuoco e pentola in Cucina, grilli e allocchi attorno alla Cappella;
-- 9 schede semplici per i PNG (cartella «Personaggi non giocanti»), con ritratto e token amichevole, collegate dalla pagina Personaggi;
+- 9 schede semplici per i PNG (cartella «Personaggi non giocanti»), con ritratto e token amichevole, collegate dalla pagina Personaggi e già piazzate (nascoste) sulle mappe;
 - 5 mostri, con token illustrati: la Zia e lo Zio Fatati, la Fata, la Fata Burlona, la Torta Stregata e l'Utensile Stregato;
 - 4 personaggi pregenerati di livello 6: Brunna (Giuramentata), Ilvenor (Maga), Pip (Baro) e Tobia (Tessicanto);
 - 10 oggetti e 2 tabelle casuali.
