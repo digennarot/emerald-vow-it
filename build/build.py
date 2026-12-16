@@ -157,6 +157,9 @@ folders.append({"_id": PREGEN_FOLDER, "name": "Personaggi pregenerati", "type": 
 pregens = json.loads((Path(__file__).parent / "pregenerati.json").read_text(encoding="utf-8"))
 for p in pregens:
     p.update(folder=PREGEN_FOLDER, ownership={"default": 0}, sort=0)
+    tok = f"{A}/token/{p['name'].lower().replace(' ', '-')}.svg"  # build/token/, fatto con build/mktoken.py
+    assert (Path(__file__).parent / "token" / tok.rsplit("/", 1)[1]).exists(), tok
+    p["img"] = p["prototypeToken"]["texture"]["src"] = tok
     for it in p["items"]:
         if it["img"].startswith("icons/"): icon(it["img"])  # le icone systems/nimble/... le controlla il sistema
 actors = actors + pregens
@@ -682,9 +685,9 @@ adventure = {"_id": did("adventure"), "name": "Il Voto di Smeraldo", "img": f"{A
 manifest = {"id": MOD, "title": "Il Voto di Smeraldo (Nimble, ITA)",
             "description": "<p>The Emerald Vow, avventura one-shot per Nimble 2E, tradotta in italiano: "
                            "diario, mappa, mostri, tesori e tabelle.</p>",
-            "version": "1.1.7",
+            "version": "1.1.8",
             "manifest": "https://raw.githubusercontent.com/digennarot/emerald-vow-it/main/emerald-vow-it/module.json",
-            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.1.7/emerald-vow-it-1.1.7.zip",
+            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.1.8/emerald-vow-it-1.1.8.zip",
             "compatibility": {"minimum": "14", "verified": "14.370"},
             "authors": [{"name": "Conversione personale"}],
             "languages": [], "esmodules": [],

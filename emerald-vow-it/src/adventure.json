@@ -1196,7 +1196,7 @@
    "type": "character",
    "folder": "uPU1WX4yWd2uSR91",
    "_id": "uw63kfBhidPm94wT",
-   "img": "icons/svg/mystery-man.svg",
+   "img": "modules/emerald-vow-it/assets/token/brunna-martellodoro.svg",
    "system": {
     "attributes": {
      "bonusHitDice": [],
@@ -1539,7 +1539,7 @@
     "height": 1,
     "depth": 1,
     "texture": {
-     "src": "icons/svg/mystery-man.svg",
+     "src": "modules/emerald-vow-it/assets/token/brunna-martellodoro.svg",
      "anchorX": 0.5,
      "anchorY": 0.5,
      "fit": "contain",
@@ -4770,7 +4770,7 @@
    "type": "character",
    "folder": "uPU1WX4yWd2uSR91",
    "_id": "MP8PcLPgihalVN9U",
-   "img": "icons/svg/mystery-man.svg",
+   "img": "modules/emerald-vow-it/assets/token/ilvenor-foglialuna.svg",
    "system": {
     "attributes": {
      "bonusHitDice": [],
@@ -5126,7 +5126,7 @@
     "height": 1,
     "depth": 1,
     "texture": {
-     "src": "icons/svg/mystery-man.svg",
+     "src": "modules/emerald-vow-it/assets/token/ilvenor-foglialuna.svg",
      "anchorX": 0.5,
      "anchorY": 0.5,
      "fit": "contain",
@@ -10820,7 +10820,7 @@
    "type": "character",
    "folder": "uPU1WX4yWd2uSR91",
    "_id": "AxZcX6Pmidt7CXtm",
-   "img": "icons/svg/mystery-man.svg",
+   "img": "modules/emerald-vow-it/assets/token/pip-tascalesta.svg",
    "system": {
     "attributes": {
      "bonusHitDice": [],
@@ -11160,7 +11160,7 @@
     "height": 1,
     "depth": 1,
     "texture": {
-     "src": "icons/svg/mystery-man.svg",
+     "src": "modules/emerald-vow-it/assets/token/pip-tascalesta.svg",
      "anchorX": 0.5,
      "anchorY": 0.5,
      "fit": "contain",
@@ -14049,7 +14049,7 @@
    "type": "character",
    "folder": "uPU1WX4yWd2uSR91",
    "_id": "OgI7sB3KzPTHJ6ja",
-   "img": "icons/svg/mystery-man.svg",
+   "img": "modules/emerald-vow-it/assets/token/tobia-cantastorie.svg",
    "system": {
     "attributes": {
      "bonusHitDice": [],
@@ -14403,7 +14403,7 @@
     "height": 1,
     "depth": 1,
     "texture": {
-     "src": "icons/svg/mystery-man.svg",
+     "src": "modules/emerald-vow-it/assets/token/tobia-cantastorie.svg",
      "anchorX": 0.5,
      "anchorY": 0.5,
      "fit": "contain",
