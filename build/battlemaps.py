@@ -101,3 +101,6 @@ for m in MAPS:
     assert all(0 <= x <= m["w"] * m["scale"] and 0 <= y <= m["h"] * m["scale"] for _, x, y in m["lights"]), m["key"]
 for m in MAPS:  # i token devono stare dentro la mappa
     assert all(0 < x < m["w"] and 0 < y < m["h"] for _, x, y in m["tokens"]), m["key"]
+
+# L'Arena di notte: stessa geometria, token, luci e suoni; cambia sfondo (variante night-combat) e oscurità
+MAPS.append({**MAPS[2], "key": "arena-notte", "name": "L'Arena (notte)", "img": "arena-notte.png", "darkness": 0.6, "base": "arena"})
