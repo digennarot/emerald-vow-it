@@ -273,9 +273,9 @@ una cosa è chiara: <strong>qualcuno DEVE fermare questo matrimonio.</strong></p
 "Se il gruppo perde tempo, mostra la Sposa sempre più nitida nella Cappella e gli abitanti che crollano per strada.</p>")}
 <h2>Luoghi dell'avventura</h2>
 <p>Borgo Vuoto → Via Verde → Il Gatto Errante (e la Cantina) → Via Vecchia → L'Arena → Il Maniero → Cappella di Hopkirk.
-La scena <strong>Hopkirk</strong> ha un segnaposto per ogni luogo collegato alla pagina corrispondente, e i
-mostri dell'Arena già piazzati (nascosti). Cucina e Cappella hanno una battle map a parte: {SCN("cucina", "Cucina del Maniero")}
-e {SCN("cappella", "Cappella di Hopkirk")}, con muri, porte e mostri nascosti.</p>
+La scena <strong>Hopkirk</strong> ha un segnaposto per ogni luogo collegato alla pagina corrispondente. I tre combattimenti hanno una battle map a parte,
+con muri, porte e mostri nascosti: {SCN("arena", "L'Arena")}, {SCN("cucina", "Cucina del Maniero")}
+e {SCN("cappella", "Cappella di Hopkirk")}.</p>
 <h2>Note per il GM</h2>
 <p>I nomi delle prove sono in italiano, con il nome inglese della scheda Nimble tra parentesi. Livelli dei Suoceri,
 della Torta e degli Utensili sono indicativi: il pieghevole non li riporta.</p>
@@ -424,6 +424,8 @@ al punto di partenza.</li>
 
 P.append(("L'Arena", f"""
 {box("L'Arena", "<p><em>Uno spettacolo per il divertimento degli spettatori.</em></p>")}
+<p>Battle map: {SCN("arena", "L'Arena")} (le Fate sono sulla sabbia; si entra dai cancelli nord e sud. Lo sfondo è la sera;
+<code>arena-notte.png</code> negli asset del modulo è la variante notturna).</p>
 <ul>
 <li>Fate in groppa a maiali fanno giostra contro paesani terrorizzati che corrono in tondo; le lance li mancano di poco,
 con grande divertimento del pubblico. Vedendo gli eroi, i paesani gridano aiuto: gli eroi possono prendere il loro posto
@@ -591,13 +593,8 @@ notes = [{"_id": did("note" + n), "entryId": JID, "pageId": PG[n], "x": x * S, "
           "texture": {"src": "icons/svg/book.svg", "tint": "#2e8b57"}, "text": n, "fontSize": 64,
           "textColor": "#ffffff", "levels": [LV], "flags": {}} for n, x, y in pins]
 
-# mostri dei tre combattimenti, per 4 eroi (le schede sono tarate su 4), nascosti ai giocatori
+# mostri dei tre combattimenti (battlemaps.py), per 4 eroi (le schede sono tarate su 4), nascosti ai giocatori
 BY_NAME = {a["name"]: a for a in actors}
-def grid_spots(x0, y0, cols, n, step=8):  # n punti in righe da `cols`, passo in px di mappa
-    return [(x0 + (i % cols) * step, y0 + (i // cols) * step) for i in range(n)]
-placements = ([("Fata", p) for p in grid_spots(772, 466, 4, 4, 10)] +              # Arena, fila alta
-              [("Fata Burlona", p) for p in grid_spots(772, 480, 4, 4, 10)])       # Arena, fila bassa
-# Cucina e Cappella hanno una battle map propria (battlemaps.py)
 
 def token(key, name, cx, cy, grid):  # cx, cy: centro in px di scena
     a = BY_NAME[name]; pt = a["prototypeToken"]
@@ -616,8 +613,7 @@ def scene(key, name, w, h, img, grid, gtype, notes, tokens, walls=()):
                         "textures": {"fit": "fill"}, "flags": {}}],
             "notes": notes, "tokens": tokens, "walls": list(walls), "flags": {}}
 
-tokens = [token(i, n, x * S, y * S, G) for i, (n, (x, y)) in enumerate(placements)]
-scenes = [scene("hopkirk", "Hopkirk", 896 * S, 1195 * S, "hopkirk-map.png", G, 0, notes, tokens)]
+scenes = [scene("hopkirk", "Hopkirk", 896 * S, 1195 * S, "hopkirk-map.png", G, 0, notes, [])]
 
 from battlemaps import MAPS
 for m in MAPS:
@@ -646,9 +642,9 @@ adventure = {"_id": did("adventure"), "name": "Il Voto di Smeraldo", "img": f"{A
 manifest = {"id": MOD, "title": "Il Voto di Smeraldo (Nimble, ITA)",
             "description": "<p>The Emerald Vow, avventura one-shot per Nimble 2E, tradotta in italiano: "
                            "diario, mappa, mostri, tesori e tabelle.</p>",
-            "version": "1.1.1",
+            "version": "1.1.2",
             "manifest": "https://raw.githubusercontent.com/digennarot/emerald-vow-it/main/emerald-vow-it/module.json",
-            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.1.1/emerald-vow-it-1.1.1.zip",
+            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.1.2/emerald-vow-it-1.1.2.zip",
             "compatibility": {"minimum": "14", "verified": "14.370"},
             "authors": [{"name": "Conversione personale"}],
             "languages": [], "esmodules": [],
