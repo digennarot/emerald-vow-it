@@ -76,6 +76,25 @@ def arena():
             "w": 6400, "h": 6400, "scale": 1, "grid": 128, "segs": segs, "doors": doors, "tokens": tokens,
             "note": ("L'Arena", 3200, 1250)}
 
+# Luci: (tipo, x, y) in px di scena, sulle fonti già disegnate nelle mappe; tipi e oscurità in build.py (LIGHT).
+LIGHTS = {
+    "cucina": ([("fuoco", 1400, 689), ("fuoco", 211, 1611), ("fuoco", 1218, 1700), ("magia", 756, 111)] +
+               [("candela", x, y) for x, y in ((478, 700), (667, 700), (1044, 667), (1071, 200), (1351, 211), (173, 933),
+                                               (1378, 1582), (1089, 1489), (1200, 2033), (322, 2089))], 0.5),
+    "cappella": ([("candela", x, y) for x, y in ((630, 656), (566, 810), (1200, 610), (1200, 830), (1330, 640), (1500, 630),
+                                                 (1530, 820), (1720, 660), (1724, 790), (1620, 544))] +
+                 [("lanterna", x, 1265) for x in (1360, 1560, 1760)] +
+                 [("fata", x, y) for x, y in ((240, 360), (790, 420), (1240, 430), (570, 560), (80, 1030), (690, 1110),
+                                              (1360, 1024), (1920, 630))], 0.7),
+    # lampioni sul bordo del podio (appena dentro il muro, se no la luce non entra sulla sabbia), palchi e braciere in cima alla torre
+    "arena": ([("lampada", round(3200 + 1830 * math.cos(math.radians(11.25 + 22.5 * k))),
+                round(3200 + 1830 * math.sin(math.radians(11.25 + 22.5 * k)))) for k in range(16)] +
+              [("lampada", 640, 3200), ("lampada", 5760, 3200), ("braciere", 3200, 3190)], 0.35),
+}
+
 MAPS = [kitchen(), chapel(), arena()]
+for m in MAPS:
+    m["lights"], m["darkness"] = LIGHTS[m["key"]]
+    assert all(0 <= x <= m["w"] * m["scale"] and 0 <= y <= m["h"] * m["scale"] for _, x, y in m["lights"]), m["key"]
 for m in MAPS:  # i token devono stare dentro la mappa
     assert all(0 < x < m["w"] and 0 < y < m["h"] for _, x, y in m["tokens"]), m["key"]
