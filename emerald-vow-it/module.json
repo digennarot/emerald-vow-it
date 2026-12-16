@@ -1,0 +1,48 @@
+{
+  "id": "emerald-vow-it",
+  "title": "Il Voto di Smeraldo (Nimble, ITA)",
+  "description": "<p>The Emerald Vow, avventura one-shot per Nimble 2E, tradotta in italiano: diario, mappa, mostri, tesori e tabelle.</p>",
+  "version": "1.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.370"
+  },
+  "authors": [
+    {
+      "name": "Conversione personale"
+    }
+  ],
+  "languages": [],
+  "esmodules": [],
+  "relationships": {
+    "systems": [
+      {
+        "id": "nimble",
+        "type": "system",
+        "compatibility": {}
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "avventura",
+      "label": "Il Voto di Smeraldo",
+      "path": "packs/avventura",
+      "type": "Adventure",
+      "system": "nimble",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Il Voto di Smeraldo",
+      "color": "#1f6b4f",
+      "packs": [
+        "avventura"
+      ]
+    }
+  ]
+}
