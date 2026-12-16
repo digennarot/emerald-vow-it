@@ -601,7 +601,20 @@ def token(key, name, cx, cy, grid):  # cx, cy: centro in px di scena
     return {**pt, "_id": did(f"token{key}{name}"), "actorId": a["_id"], "hidden": True, "level": LV,
             "x": round(cx - pt["width"] * grid / 2), "y": round(cy - pt["height"] * grid / 2), "flags": {}}
 
-def scene(key, name, w, h, img, grid, gtype, notes, tokens, walls=()):
+# tipi di luce: raggio fioco/pieno in ft, colore, intensità, animazione; walls=False per il braciere in cima alla torre
+LIGHT = {"fuoco": (30, 15, "#ff8a2b", 0.45, "torch", True), "candela": (10, 5, "#ffb860", 0.35, "flame", True),
+         "lanterna": (20, 10, "#ffc47a", 0.4, "torch", True), "lampada": (40, 20, "#ffb45a", 0.4, "torch", True),
+         "braciere": (60, 30, "#ff9a3c", 0.45, "torch", False), "fata": (10, 3, "#7fd8ff", 0.5, "fairy", True),
+         "magia": (15, 5, "#8fc7ff", 0.5, "pulse", True)}
+
+def light(key, i, kind, x, y):
+    dim, bright, color, alpha, anim, walls = LIGHT[kind]
+    return {"_id": did(f"light{key}{i}"), "x": x, "y": y, "elevation": 0, "levels": [LV], "rotation": 0,
+            "walls": walls, "vision": False, "hidden": False, "locked": False, "flags": {},
+            "config": {"dim": dim, "bright": bright, "color": color, "alpha": alpha,
+                       "animation": {"type": anim, "speed": 3, "intensity": 3, "reverse": False}}}
+
+def scene(key, name, w, h, img, grid, gtype, notes, tokens, walls=(), lights=(), darkness=0):
     return {"_id": did("scene-" + key), "name": name, "navName": name, "folder": F["Scene"],
             "navigation": True, "width": w, "height": h, "padding": 0,  # con padding Foundry sposta lo sfondo ma non le note
             "grid": {"type": gtype, "size": grid, "distance": 5, "units": "ft"},
@@ -611,7 +624,8 @@ def scene(key, name, w, h, img, grid, gtype, notes, tokens, walls=()):
             "background": {"src": f"{A}/{img}"}, "backgroundColor": "#e9dcc0",
             "levels": [{"_id": LV, "name": name, "sort": 0, "background": {"color": "#e9dcc0", "src": f"{A}/{img}"},
                         "textures": {"fit": "fill"}, "flags": {}}],
-            "notes": notes, "tokens": tokens, "walls": list(walls), "flags": {}}
+            "environment": {"darknessLevel": darkness},
+            "notes": notes, "tokens": tokens, "walls": list(walls), "lights": list(lights), "flags": {}}
 
 scenes = [scene("hopkirk", "Hopkirk", 896 * S, 1195 * S, "hopkirk-map.png", G, 0, notes, [])]
 
@@ -625,7 +639,8 @@ for m in MAPS:
             "iconSize": 60, "texture": {"src": "icons/svg/book.svg", "tint": "#2e8b57"}, "text": pg, "fontSize": 32,
             "textColor": "#ffffff", "levels": [LV], "flags": {}}
     toks = [token(f"{m['key']}{i}", n, x * k, y * k, g) for i, (n, x, y) in enumerate(m["tokens"])]
-    scenes.append(scene(m["key"], m["name"], m["w"] * k, m["h"] * k, m["img"], g, 1, [note], toks, walls))
+    scenes.append(scene(m["key"], m["name"], m["w"] * k, m["h"] * k, m["img"], g, 1, [note], toks, walls,
+                        [light(m["key"], i, *l) for i, l in enumerate(m["lights"])], m["darkness"]))
 
 
 # ---------------------------------------------------------------- adventure + manifest
@@ -642,9 +657,9 @@ adventure = {"_id": did("adventure"), "name": "Il Voto di Smeraldo", "img": f"{A
 manifest = {"id": MOD, "title": "Il Voto di Smeraldo (Nimble, ITA)",
             "description": "<p>The Emerald Vow, avventura one-shot per Nimble 2E, tradotta in italiano: "
                            "diario, mappa, mostri, tesori e tabelle.</p>",
-            "version": "1.1.3",
+            "version": "1.1.4",
             "manifest": "https://raw.githubusercontent.com/digennarot/emerald-vow-it/main/emerald-vow-it/module.json",
-            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.1.3/emerald-vow-it-1.1.3.zip",
+            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.1.4/emerald-vow-it-1.1.4.zip",
             "compatibility": {"minimum": "14", "verified": "14.370"},
             "authors": [{"name": "Conversione personale"}],
             "languages": [], "esmodules": [],
