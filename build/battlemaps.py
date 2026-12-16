@@ -1,0 +1,51 @@
+# Battle map di Cucina e Cappella: immagini in build/mappe, qui solo muri, porte, token e segnaposto.
+# Ogni mappa ha le sue unità di coordinata: "scale" le porta in px di scena, "grid" sono i px per quadretto.
+
+# Cucina: piano terra di "Blackbriar Manor" (Dread Maps), ritagliato da x 7 a 19 e da y 1 a 17 quadretti.
+# Coordinate in quadretti della mappa intera (140 px ciascuno); OX, OY tolgono il ritaglio.
+OX, OY = 7, 1
+
+def kitchen():
+    def q(*v):  # quadretti della mappa intera -> quadretti del ritaglio
+        return tuple(c - (OX if i % 2 == 0 else OY) for i, c in enumerate(v))
+    segs = [q(7.8, 1.7, 18, 1.7), q(7.8, 1.7, 7.8, 15.35), q(18, 1.7, 18, 9.55),            # sala da pranzo
+            q(7.8, 9.95, 9.8, 9.95), q(10.8, 9.95, 14.95, 9.95), q(14.95, 9.95, 14.95, 9.55),  # sala | cucina
+            q(14.95, 9.55, 19, 9.55),                                                       # sala | dispensa
+            q(7.8, 15.35, 12, 15.35), q(13, 15.35, 14.95, 15.35),                          # cucina, lato sud
+            q(14.95, 9.95, 14.95, 12), q(14.95, 13, 14.95, 15.35),                          # cucina | dispensa
+            q(14.95, 15.35, 15.9, 15.35), q(15.9, 15.35, 15.9, 16.35), q(15.9, 16.35, 19, 16.35)]
+    doors = [q(9.8, 9.95, 10.8, 9.95),     # cucina <-> sala da pranzo
+             q(12, 15.35, 13, 15.35),      # cucina <-> corridoio verso l'Atrio (ingresso)
+             q(14.95, 12, 14.95, 13)]      # dispensa (trappola di cardi)
+    tokens = ([("Torta Stregata", *q(11.5, 12.5))] +
+              [("Utensile Stregato", *q(x, y)) for y in (10.7, 14.6) for x in (8.7, 9.7, 10.7, 11.7, 12.7, 13.7)])
+    return {"key": "cucina", "name": "Cucina del Maniero", "img": "cucina-blackbriar.jpg", "files": ["cucina-blackbriar.jpg"],
+            "w": 12, "h": 16, "scale": 140, "grid": 140, "segs": segs, "doors": doors, "tokens": tokens,
+            "note": ("Il Maniero: Cucina", *q(12.5, 16.3))}
+
+# Cappella: mappa "Cursed Chapel" (immagini in build/mappe, 2000x1500, griglia 50 px = 40x30 quadretti).
+# Coordinate in px dell'immagine, misurate sui centri dei muri.
+CHAPEL_VARIANTS = ["notte-festa", "giorno", "notte", "notte-fuochi", "neve", "neve-notte"]  # la prima è lo sfondo
+
+def chapel():
+    segs = [(688, 622, 472, 622), (472, 622, 472, 822), (472, 822, 688, 822),              # nartece
+            (688, 488, 688, 622), (688, 822, 688, 960), (688, 488, 1413, 488),            # navata: ovest, nord
+            (1413, 488, 1413, 615), (1413, 615, 1425, 615), (1480, 615, 1557, 615),       # presbiterio, lato nord
+            (1593, 615, 1765, 615), (1765, 615, 1765, 840), (1765, 840, 1413, 840),
+            (1413, 840, 1413, 960), (1413, 960, 1000, 960), (1000, 960, 1000, 1050),      # navata sud e portico
+            (900, 1050, 900, 960), (900, 960, 688, 960),
+            (1489, 487, 1489, 615), (1489, 487, 1500, 487), (1555, 487, 1712, 487),       # sagrestia
+            (1712, 487, 1712, 615)]
+    doors = [(900, 1050, 1000, 1050),   # ingresso principale (portico)
+             (1425, 615, 1480, 615),    # porta laterale del presbiterio
+             (1557, 615, 1593, 615),    # presbiterio <-> sagrestia
+             (1500, 487, 1555, 487)]    # sagrestia <-> esterno
+    tokens = [("Zia Fatata", 1715, 655), ("Zio Fatato", 1715, 800)]  # ai lati dell'altare
+    return {"key": "cappella", "name": "Cappella di Hopkirk", "img": f"cursed-chapel-{CHAPEL_VARIANTS[0]}.jpg",
+            "files": [f"cursed-chapel-{v}.jpg" for v in CHAPEL_VARIANTS],
+            "w": 2000, "h": 1500, "scale": 1, "grid": 50, "segs": segs, "doors": doors, "tokens": tokens,
+            "note": ("Cappella di Hopkirk", 950, 1110)}
+
+MAPS = [kitchen(), chapel()]
+for m in MAPS:  # i token devono stare dentro la mappa
+    assert all(0 < x < m["w"] and 0 < y < m["h"] for _, x, y in m["tokens"]), m["key"]

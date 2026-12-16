@@ -2,3 +2,4 @@ LOCK
 LOG
 LOG.old
 __pycache__/
+dist/
