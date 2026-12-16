@@ -234,6 +234,7 @@ def dc(skill, en, n):
     return f"prova di <strong>{skill}</strong> ({en}) CD {n}"
 
 ACT = lambda n, l=None: uuid("Actor", n, l)
+SCN = lambda key, label: f"@UUID[Scene.{did('scene-' + key)}]{{{label}}}"
 IT = lambda n, l=None: uuid("Item", n, l)
 
 P = []
@@ -266,9 +267,15 @@ cui ogni istante è danza e delizia... finché la gioia non si consuma in frenes
 la realtà si sfilaccia sotto un'allegria incessante.</p>
 <p>Ora che i due sposi sono scomparsi e gli abitanti appassiscono sotto l'allegria soffocante degli ospiti fatati,
 una cosa è chiara: <strong>qualcuno DEVE fermare questo matrimonio.</strong></p>
+{box("Nota per il GM: quanto tempo resta?", "<p>Il pieghevole non dice perché il rituale non si sia ancora compiuto. "
+"Proposta: la Sposa varca il velo quando l'ultimo abitante crolla sfinito, perché il rito si nutre della loro allegria "
+"forzata. La resistenza di Lyra è ciò che la trattiene ancora, e le provviste non stregate bastano per pochi giorni. "
+"Se il gruppo perde tempo, mostra la Sposa sempre più nitida nella Cappella e gli abitanti che crollano per strada.</p>")}
 <h2>Luoghi dell'avventura</h2>
 <p>Borgo Vuoto → Via Verde → Il Gatto Errante (e la Cantina) → Via Vecchia → L'Arena → Il Maniero → Cappella di Hopkirk.
-La scena <strong>Hopkirk</strong> ha un segnaposto per ogni luogo collegato alla pagina corrispondente.</p>
+La scena <strong>Hopkirk</strong> ha un segnaposto per ogni luogo collegato alla pagina corrispondente, e i
+mostri dell'Arena già piazzati (nascosti). Cucina e Cappella hanno una battle map a parte: {SCN("cucina", "Cucina del Maniero")}
+e {SCN("cappella", "Cappella di Hopkirk")}, con muri, porte e mostri nascosti.</p>
 <h2>Note per il GM</h2>
 <p>I nomi delle prove sono in italiano, con il nome inglese della scheda Nimble tra parentesi. Livelli dei Suoceri,
 della Torta e degli Utensili sono indicativi: il pieghevole non li riporta.</p>
@@ -282,7 +289,8 @@ P.append(("Incontri di viaggio", f"""
 <li><strong>Il ponte dell'incanto.</strong> Sulla strada compare un allegro calzolaio di nome Sandals. Si vanta:
 «Quelli di Hopkirk comprano le mie scarpe più in fretta di quanto riesca a cucirle!». Sente la musica provenire da
 dentro, ma non è mai stato fatto entrare. «A pensarci bene, non esce mai nessuno...». Conosce un po' la pianta del
-villaggio.</li>
+villaggio. <em>(Nota per il GM: le merci non entrano più, ma le scarpe sì. Sandals le lascia nella buca delle
+lettere del ponte levatoio e la mattina dopo ci trova in cambio monete fatate, che ha in tasca: luccicano di verde.)</em></li>
 <li><strong>Campi in festa.</strong> Gli uccelli decorano gli spaventapasseri con fiori, gracchiando come per
 festeggiare. Se un eroe sa parlare con gli animali: «Felici sposi!», «Sposa di Smeraldo!». Se disturbati, volano
 verso il Maniero sulla collina di Hopkirk.</li>
@@ -325,6 +333,9 @@ voi e i suoceri, che non sembrano di Hopkirk: la loro gioia infinita è autentic
 </ul>
 {box("Festeggiamenti stregati", "<p>Ogni eroe che balla o assaggia il cibo deve superare un tiro salvezza di <strong>VOL CD 13</strong> "
 "o essere sopraffatto da un impulso festoso di mangiare, bere e ballare (dura finché non subisce danni: basta uno schiaffo).</p>")}
+{box("Nota per il GM: chi sono questi «suoceri»?", "<p>Gli sfidanti della mangiata e del ballo <strong>non</strong> sono la "
+f"{ACT(IN)} e lo {ACT(UN)}, che da settimane officiano il rituale nella Cappella. Sono altri parenti fatati della sposa, "
+"zii e cugini della stessa famiglia: sono loro il «resto dei suoceri» cacciato nell'Epilogo.</p>")}
 <ul>
 <li><strong>Lyra</strong> cerca di catturare lo sguardo degli eroi: «Non inghiottite, non masticate: venite con me».
 Li conduce al Gatto Errante e dice: «Sorridete. Arrivo subito...»</li>
@@ -423,7 +434,8 @@ e combattere <strong>1 {ACT("Fata")} e 1 {ACT("Fata Burlona")} per eroe</strong>
 tiri</strong>).</li>
 <li>Tra i paesani salvati e riconoscenti c'è <strong>Tarwin</strong>, un ranger del posto. Si lamenta che la sua
 sorellastra è stata portata al Maniero di Hopkirk. Se il gruppo promette di salvarla, si offre di guidarli al sicuro
-attraverso il Labirinto di Rovi.</li>
+attraverso il Labirinto di Rovi. <em>(Nota per il GM: la sorellastra è Arla, chiusa nella dispensa della Cucina
+del Maniero.)</em></li>
 <li>Uno scrigno per i vincitori contiene una minuscola {IT("Lancia Verde")}.</li>
 </ul>
 """))
@@ -441,11 +453,14 @@ NON deve essere completato):</li>
 <li>In un piccolo giardino esterno, un gremlin «troppo occupato per parlare» scrive inviti sotto un albero pieno di
 uccelli. Ne finisce uno e lo consegna a un corvo, che prende il volo.</li>
 <li>Porte verso la <strong>Cucina del Maniero</strong> o la <strong>Stanza degli Ospiti</strong>.</li>
+<li><em>(Nota per il GM: se il gruppo salta la Stanza degli Ospiti, gli uccelli ripetono le voci dei suoceri:
+«Alla cappella! Alla cappella! Che gli sposi non si muovano!».)</em></li>
 </ul>
 """))
 
 P.append(("Il Maniero: Cucina", f"""
 {box("Cucina del Maniero", "<p><em>Un caos angusto di glassa e nastri.</em></p>")}
+<p>Battle map: {SCN("cucina", "Cucina del Maniero")} (si entra dalla porta in basso; la stanza a destra, con gli scaffali, è la dispensa con la trappola di cardi; in alto c'è la sala da pranzo con il tavolo del banchetto).</p>
 <ul>
 <li>Cuochi fatati corrono qua e là cercando di domare una violenta torta nuziale, e fuggono all'arrivo degli eroi.
 Attaccano <strong>3 {ACT("Utensile Stregato", "Utensili Stregati")} per eroe</strong> e una {ACT("Torta Stregata")}!
@@ -462,6 +477,9 @@ Riconoscente, condivide ciò che ha sottratto dagli scaffali: 1 Pozione di Guari
 {IT("Biscotti di Arla", "biscotti")} (1 per eroe, ognuno vale come un Dado Vita). Arla chiede di trovare suo padre
 Pampo, rinchiuso lì vicino per essersi rifiutato di festeggiare: «Lui saprà come farli uscire!»</li>
 </ul>
+{box("Nota per il GM: la sorellastra di Tarwin", "<p>Arla è la sorellastra che Tarwin ha chiesto di salvare (stessa madre, "
+"padri diversi: Pampo è il padre di lei, non di lui). Se Tarwin accompagna il gruppo, il ritrovamento chiude la sua "
+"promessa; altrimenti Arla chiede di portargli un messaggio all'Arena.</p>")}
 """))
 
 P.append(("Il Maniero: Stanza degli Ospiti", f"""
@@ -477,10 +495,14 @@ famiglia. Non ne conosce lo scopo, ma devono essere importanti per il piano dell
 <li>Chiede notizie della sua famiglia, poi riaccompagna i paesani alla Via Verde, ansioso di armare la resistenza di
 Lyra.</li>
 </ul>
+{box("Nota per il GM: verso la Cappella", "<p>Il pieghevole non dice come gli eroi arrivino alla Cappella. Pampo lo sa: "
+"«Gli anelli li ho consegnati io, alla cappella dietro il maniero. Gli sposi erano già lì, immobili. E quella luce verde "
+"cresceva ogni giorno». Indica il sentiero sulla collina.</p>")}
 """))
 
 P.append(("Cappella di Hopkirk", f"""
 {box("Cappella di Hopkirk", "<p><em>Una cerimonia nuziale, congelata nel tempo.</em></p>")}
+<p>Battle map: {SCN("cappella", "Cappella di Hopkirk")} (i fidanzati sono davanti all'altare, sul tappeto rosso). Lo sfondo è la variante notturna con le lanterne della festa; nella cartella <code>modules/emerald-vow-it/assets</code> ci sono anche giorno, notte, notte con fuochi fatui, neve e neve di notte (<code>cursed-chapel-*.jpg</code>): cambiale dalla configurazione della scena.</p>
 <ul>
 <li>I due fidanzati sono in piedi in un cerchio di rune, congelati nel tempo. Dietro l'altare, la
 {ACT(IN)} e lo {ACT(UN)} della sposa presiedono un rituale in corso: la loro patrona, la Sposa di Smeraldo, si manifesta
@@ -535,8 +557,8 @@ Cappella; una volta liberi si ribellano ai Suoceri.</li>
 <li><strong>Lyra</strong>: oste del Gatto Errante, anima della resistenza.</li>
 <li><strong>Tafeo</strong>: bardo, canta una canzone che non sa di conoscere.</li>
 <li><strong>La madre dello sposo</strong>: in Cantina, convinta (a torto) che Drayna abbia stregato il figlio.</li>
-<li><strong>Tarwin</strong>: ranger, salvato all'Arena; guida attraverso il Labirinto di Rovi.</li>
-<li><strong>Arla</strong>: apprendista fornaia, rinchiusa nella dispensa.</li>
+<li><strong>Tarwin</strong>: ranger, salvato all'Arena; guida attraverso il Labirinto di Rovi. Cerca la sorellastra Arla.</li>
+<li><strong>Arla</strong>: apprendista fornaia, rinchiusa nella dispensa; sorellastra di Tarwin, figlia di Pampo.</li>
 <li><strong>Pampo</strong>: fabbro, padre di Arla; ha forgiato le sbarre e gli anelli runici.</li>
 <li><strong>Sandals</strong>: calzolaio ambulante, incontrato in viaggio.</li>
 </ul>
@@ -563,27 +585,59 @@ pins = [("Il Maniero: Atrio", 760, 230), ("Il Maniero: Cucina", 820, 270), ("Il 
         ("Il Gatto Errante", 830, 740), ("La Cantina", 860, 790), ("Via Verde", 760, 890),
         ("Borgo Vuoto", 440, 1090), ("Incontri di viaggio", 300, 1150)]
 LV = "defaultLevel0000"  # id del livello predefinito V14: Foundry lo rigenera con questo id se migra la scena
-notes = [{"_id": did("note" + n), "entryId": JID, "pageId": PG[n], "x": x * 2, "y": y * 2, "iconSize": 48,
-          "texture": {"src": "icons/svg/book.svg", "tint": "#2e8b57"}, "text": n, "fontSize": 28,
+# Sulla mappa (896x1195) una persona occupa ~8 px: scena x6 con griglia 50 => 1 quadretto (1,5 m) ~ 8 px di mappa.
+S, G = 6, 50
+notes = [{"_id": did("note" + n), "entryId": JID, "pageId": PG[n], "x": x * S, "y": y * S, "iconSize": 100,
+          "texture": {"src": "icons/svg/book.svg", "tint": "#2e8b57"}, "text": n, "fontSize": 64,
           "textColor": "#ffffff", "levels": [LV], "flags": {}} for n, x, y in pins]
-scenes = [{"_id": did("scene-hopkirk"), "name": "Hopkirk", "navName": "Hopkirk", "folder": F["Scene"],
-           "navigation": True, "width": 1792, "height": 2390, "padding": 0.1,
-           "grid": {"type": 0, "size": 100, "distance": 5, "units": "ft"},
-           "tokenVision": False, "initialLevel": LV,
-           # senza coreVersion Foundry migra la scena come pre-V14 e ricostruisce i livelli da questi campi
-           "_stats": {"coreVersion": "14.370"},
-           "background": {"src": f"{A}/hopkirk-map.png"}, "backgroundColor": "#e9dcc0",
-           "levels": [{"_id": LV, "name": "Hopkirk", "sort": 0,
-                       "background": {"color": "#e9dcc0", "src": f"{A}/hopkirk-map.png"},
-                       "textures": {"fit": "fill"}, "flags": {}}],
-           "notes": notes, "flags": {}}]
+
+# mostri dei tre combattimenti, per 4 eroi (le schede sono tarate su 4), nascosti ai giocatori
+BY_NAME = {a["name"]: a for a in actors}
+def grid_spots(x0, y0, cols, n, step=8):  # n punti in righe da `cols`, passo in px di mappa
+    return [(x0 + (i % cols) * step, y0 + (i // cols) * step) for i in range(n)]
+placements = ([("Fata", p) for p in grid_spots(772, 466, 4, 4, 10)] +              # Arena, fila alta
+              [("Fata Burlona", p) for p in grid_spots(772, 480, 4, 4, 10)])       # Arena, fila bassa
+# Cucina e Cappella hanno una battle map propria (battlemaps.py)
+
+def token(key, name, cx, cy, grid):  # cx, cy: centro in px di scena
+    a = BY_NAME[name]; pt = a["prototypeToken"]
+    return {**pt, "_id": did(f"token{key}{name}"), "actorId": a["_id"], "hidden": True, "level": LV,
+            "x": round(cx - pt["width"] * grid / 2), "y": round(cy - pt["height"] * grid / 2), "flags": {}}
+
+def scene(key, name, w, h, img, grid, gtype, notes, tokens, walls=()):
+    return {"_id": did("scene-" + key), "name": name, "navName": name, "folder": F["Scene"],
+            "navigation": True, "width": w, "height": h, "padding": 0,  # con padding Foundry sposta lo sfondo ma non le note
+            "grid": {"type": gtype, "size": grid, "distance": 5, "units": "ft"},
+            "tokenVision": False, "initialLevel": LV,
+            # senza coreVersion Foundry migra la scena come pre-V14 e ricostruisce i livelli da questi campi
+            "_stats": {"coreVersion": "14.370"},
+            "background": {"src": f"{A}/{img}"}, "backgroundColor": "#e9dcc0",
+            "levels": [{"_id": LV, "name": name, "sort": 0, "background": {"color": "#e9dcc0", "src": f"{A}/{img}"},
+                        "textures": {"fit": "fill"}, "flags": {}}],
+            "notes": notes, "tokens": tokens, "walls": list(walls), "flags": {}}
+
+tokens = [token(i, n, x * S, y * S, G) for i, (n, (x, y)) in enumerate(placements)]
+scenes = [scene("hopkirk", "Hopkirk", 896 * S, 1195 * S, "hopkirk-map.png", G, 0, notes, tokens)]
+
+from battlemaps import MAPS
+for m in MAPS:
+    k, g = m["scale"], m["grid"]  # unità di coordinata -> px di scena; px per quadretto
+    walls = [{"_id": did(f"wall{m['key']}{i}"), "c": [round(v * k) for v in c], "door": int(i >= len(m["segs"])),
+              "levels": [LV], "flags": {}} for i, c in enumerate(m["segs"] + m["doors"])]
+    pg, nx, ny = m["note"]
+    note = {"_id": did("note" + m["key"]), "entryId": JID, "pageId": PG[pg], "x": round(nx * k), "y": round(ny * k),
+            "iconSize": 60, "texture": {"src": "icons/svg/book.svg", "tint": "#2e8b57"}, "text": pg, "fontSize": 32,
+            "textColor": "#ffffff", "levels": [LV], "flags": {}}
+    toks = [token(f"{m['key']}{i}", n, x * k, y * k, g) for i, (n, x, y) in enumerate(m["tokens"])]
+    scenes.append(scene(m["key"], m["name"], m["w"] * k, m["h"] * k, m["img"], g, 1, [note], toks, walls))
+
 
 # ---------------------------------------------------------------- adventure + manifest
 adventure = {"_id": did("adventure"), "name": "Il Voto di Smeraldo", "img": f"{A}/cover.png",
              "caption": "Un'avventura fiabesca per eroi di livello 6",
              "description": "<p>Mandate all'aria il matrimonio perfetto! A Hopkirk la festa di nozze di Merrin e Drayna "
                             "non finisce mai, e i parenti fatati della sposa stanno evocando la Sposa di Smeraldo.</p>"
-                            "<p>Contiene: diario dell'avventura in italiano, mappa di Hopkirk con segnaposto, 5 mostri, "
+                            "<p>Contiene: diario dell'avventura in italiano, mappa di Hopkirk con segnaposto, battle map di Cucina e Cappella, 5 mostri, "
                             "4 personaggi pregenerati di livello 6, 10 oggetti, 2 tabelle casuali e un handout per i giocatori.</p>",
              "actors": actors, "items": items, "journal": journal, "scenes": scenes, "tables": tables,
              "folders": folders, "combats": [], "macros": [], "cards": [], "playlists": [],
@@ -592,7 +646,10 @@ adventure = {"_id": did("adventure"), "name": "Il Voto di Smeraldo", "img": f"{A
 manifest = {"id": MOD, "title": "Il Voto di Smeraldo (Nimble, ITA)",
             "description": "<p>The Emerald Vow, avventura one-shot per Nimble 2E, tradotta in italiano: "
                            "diario, mappa, mostri, tesori e tabelle.</p>",
-            "version": "1.1.0", "compatibility": {"minimum": "14", "verified": "14.370"},
+            "version": "1.1.1",
+            "manifest": "https://raw.githubusercontent.com/digennarot/emerald-vow-it/main/emerald-vow-it/module.json",
+            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.1.1/emerald-vow-it-1.1.1.zip",
+            "compatibility": {"minimum": "14", "verified": "14.370"},
             "authors": [{"name": "Conversione personale"}],
             "languages": [], "esmodules": [],
             "relationships": {"systems": [{"id": "nimble", "type": "system", "compatibility": {}}]},
@@ -612,6 +669,9 @@ assert all(n in PG for n, *_ in pins)
 (OUT / "src").mkdir(exist_ok=True)
 shutil.copy(IMG / "cover.png", OUT / "assets" / "cover.png")
 shutil.copy(IMG / "hopkirk-map.png", OUT / "assets" / "hopkirk-map.png")
+for m in MAPS:
+    for f in m["files"]:
+        shutil.copy(Path(__file__).parent / "mappe" / f, OUT / "assets" / f)
 (OUT / "module.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
 (OUT / "src" / "adventure.json").write_text(json.dumps(adventure, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"ok: {len(actors)} attori, {len(items)} oggetti, {len(pages)} pagine, {len(tables)} tabelle, {len(notes)} segnaposto")
