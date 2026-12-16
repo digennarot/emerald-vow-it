@@ -14,7 +14,7 @@ Il compendio Adventure `emerald-vow-it.avventura` contiene:
 
 - un diario con 15 pagine per il GM e un diario per i giocatori con l'invito (testo e illustrato), il cartello «Solo invitati!» del ponte levatoio e la mappa di Hopkirk senza segnaposto;
 - la mappa di Hopkirk, con 11 segnaposto collegati al diario;
-- tre battle map con muri, porte, luci e mostri nascosti: l'Arena (colosseo di *Arena — Colosseum Battlemap Set* di THET1ME, sera e notte), la Cucina del Maniero (sala da pranzo, cucina e dispensa ritagliate dal piano terra di *Blackbriar Manor* di Dread Maps) e la Cappella di Hopkirk (mappa *Cursed Chapel* in 6 varianti: notte con lanterne, giorno, notte, notte con fuochi fatui, neve, neve di notte);
+- tre battle map con muri, porte, luci e mostri nascosti: l'Arena (colosseo di *Arena — Colosseum Battlemap Set* di THET1ME, in due scene: sera e notte), la Cucina del Maniero (sala da pranzo, cucina e dispensa ritagliate dal piano terra di *Blackbriar Manor* di Dread Maps) e la Cappella di Hopkirk (mappa *Cursed Chapel* in 6 varianti: notte con lanterne, giorno, notte, notte con fuochi fatui, neve, neve di notte);
 - una playlist "Il Voto di Smeraldo" con un brano per scena, che parte da solo quando attivi la scena;
 - suoni ambientali posizionati: mercato e folla a Hopkirk, folla nell'Arena, fuoco e pentola in Cucina, grilli e allocchi attorno alla Cappella;
 - 9 schede semplici per i PNG (cartella «Personaggi non giocanti»), con ritratto e token amichevole, collegate dalla pagina Personaggi e già piazzate (nascoste) sulle mappe;

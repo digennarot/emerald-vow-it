@@ -466,8 +466,8 @@ al punto di partenza.</li>
 
 P.append(("L'Arena", f"""
 {box("L'Arena", "<p><em>Uno spettacolo per il divertimento degli spettatori.</em></p>")}
-<p>Battle map: {SCN("arena", "L'Arena")} (le Fate sono sulla sabbia; si entra dai cancelli nord e sud. Lo sfondo è la sera;
-<code>arena-notte.png</code> negli asset del modulo è la variante notturna).</p>
+<p>Battle map: {SCN("arena", "L'Arena")} (le Fate sono sulla sabbia; si entra dai cancelli nord e sud. Lo sfondo è la sera.
+Per combattere di notte usa {SCN("arena-notte", "L'Arena (notte)")}: stessi muri, mostri e luci, ma più buio.</p>
 <ul>
 <li>Fate in groppa a maiali fanno giostra contro paesani terrorizzati che corrono in tondo; le lance li mancano di poco,
 con grande divertimento del pubblico. Vedendo gli eroi, i paesani gridano aiuto: gli eroi possono prendere il loro posto
@@ -712,10 +712,11 @@ SFX = {"hopkirk": [("mercato.ogg", 760 * S, 890 * S, 60, 0.3, True), ("folla.ogg
                   ("pentola.ogg", 260, 1611, 15, 0.3, True)],
        "cappella": [("grilli.ogg", x, y, 50, 0.3, True) for x, y in ((300, 300), (1700, 250), (300, 1200), (1700, 1250))] +
                    [("allocchi.ogg", 240, 360, 60, 0.3, True)]}
+SCENE_BASE = {"hopkirk": "hopkirk", **{m["key"]: m.get("base", m["key"]) for m in MAPS}}
 for sc in scenes:  # attivando la scena parte il suo brano
-    key = next(k for k in MUSIC if sc["_id"] == did("scene-" + k))
+    own = next(k for k in SCENE_BASE if sc["_id"] == did("scene-" + k)); key = SCENE_BASE[own]  # varianti: musica e suoni della base
     sc["playlist"], sc["playlistSound"] = PL, did("sound" + key)
-    sc["sounds"] = [{"_id": did(f"amb{key}{i}"), "name": f[:-4].capitalize(), "x": x, "y": y, "elevation": 0, "levels": [LV],
+    sc["sounds"] = [{"_id": did(f"amb{own}{i}"), "name": f[:-4].capitalize(), "x": x, "y": y, "elevation": 0, "levels": [LV],
                      "radius": r, "path": f"{A}/suoni/{f}", "repeat": True, "volume": v, "walls": w, "easing": True,
                      "hidden": False, "locked": False, "flags": {}} for i, (f, x, y, r, v, w) in enumerate(SFX[key])]
     assert all(0 <= a["x"] <= sc["width"] and 0 <= a["y"] <= sc["height"] for a in sc["sounds"]), key
@@ -734,9 +735,9 @@ adventure = {"_id": did("adventure"), "name": "Il Voto di Smeraldo", "img": f"{A
 manifest = {"id": MOD, "title": "Il Voto di Smeraldo (Nimble, ITA)",
             "description": "<p>The Emerald Vow, avventura one-shot per Nimble 2E, tradotta in italiano: "
                            "diario, mappa, mostri, tesori e tabelle.</p>",
-            "version": "1.2.2",
+            "version": "1.2.3",
             "manifest": "https://raw.githubusercontent.com/digennarot/emerald-vow-it/main/emerald-vow-it/module.json",
-            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.2.2/emerald-vow-it-1.2.2.zip",
+            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.2.3/emerald-vow-it-1.2.3.zip",
             "compatibility": {"minimum": "14", "verified": "14.370"},
             "authors": [{"name": "Conversione personale"}],
             "languages": [], "esmodules": [],
