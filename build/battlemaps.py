@@ -46,6 +46,25 @@ def chapel():
             "w": 2000, "h": 1500, "scale": 1, "grid": 50, "segs": segs, "doors": doors, "tokens": tokens,
             "note": ("Cappella di Hopkirk", 950, 1110)}
 
-MAPS = [kitchen(), chapel()]
+# Arena: "Arena — Colosseum Battlemap Set" di THET1ME, livello superiore (6400x6400, 128 px = 50x50 quadretti).
+# Il muro del podio è un cerchio attorno alla sabbia: poligono a 72 lati; i lati sui cancelli nord e sud sono porte.
+import math
+
+def arena():
+    cx = cy = 3200; r = 1860; step = 5
+    pts = [(round(cx + r * math.cos(math.radians(a))), round(cy + r * math.sin(math.radians(a)))) for a in range(0, 360, step)]
+    segs, doors = [], []
+    for i, a in enumerate(range(0, 360, step)):
+        seg = (*pts[i], *pts[(i + 1) % len(pts)])
+        mid = a + step / 2
+        (doors if min(abs(mid - 90), abs(mid - 270)) < step else segs).append(seg)  # cancello sud (90°) e nord (270°)
+    names = ["Fata", "Fata Burlona"] * 4
+    tokens = [(n, round(cx + 1450 * math.cos(math.radians(22.5 + 45 * k))),
+               round(cy + 1450 * math.sin(math.radians(22.5 + 45 * k)))) for k, n in enumerate(names)]
+    return {"key": "arena", "name": "L'Arena", "img": "arena-sera.png", "files": ["arena-sera.png", "arena-notte.png"],
+            "w": 6400, "h": 6400, "scale": 1, "grid": 128, "segs": segs, "doors": doors, "tokens": tokens,
+            "note": ("L'Arena", 3200, 1250)}
+
+MAPS = [kitchen(), chapel(), arena()]
 for m in MAPS:  # i token devono stare dentro la mappa
     assert all(0 < x < m["w"] and 0 < y < m["h"] for _, x, y in m["tokens"]), m["key"]

@@ -19929,7 +19929,7 @@
      },
      "text": {
       "format": 1,
-      "content": "\n<p><img src=\"modules/emerald-vow-it/assets/cover.png\" style=\"float:right;max-width:40%;margin-left:1em\" /></p>\n<p><em>Mandate all'aria il matrimonio perfetto in questa avventura fiabesca, ispirata al mondo delle fate,\nper eroi di <strong>livello 6</strong>!</em></p>\n<blockquote><p><strong>L'invito</strong></p><p><em>Carissimi amici e vicini di Hopkirk,<br/>siete cordialmente invitati all'unione di Merrin e Drayna! Venite a condividere canti, banchetti e allegria, perché la festa durerà finché ogni cuore non sarà colmo, ogni voce roca e ogni anima traboccante di felicità.<br/>Che la loro gioia non abbia mai fine!</em></p></blockquote>\n<h2>Agganci</h2>\n<ol>\n<li><strong>Una strana ricompensa.</strong> Dopo l'ultima avventura, insieme alla paga, gli eroi hanno ricevuto\nun @UUID[Item.14TwPiDkh73Afzmn]{Invito di Nozze} mai aperto.</li>\n<li><strong>A secco.</strong> Le merci di Hopkirk hanno smesso di arrivare. La locanda preferita degli eroi è a corto\ndi cibo e bevande: il proprietario chiede di rintracciare le consegne mancate, promettendo di dedicare loro un piatto\nal ritorno.</li>\n<li><strong>Consegna a caso.</strong> Un corvo sorvola il gruppo e lascia cadere un @UUID[Item.14TwPiDkh73Afzmn]{Invito di Nozze} tra le mani\ndi uno degli eroi.</li>\n</ol>\n<h2>Cosa sta succedendo?</h2>\n<p>L'incantevole villaggio di Hopkirk ha esultato quando i suoi Merrin e Drayna si sono fidanzati. Quando è arrivata la\nfamiglia fatata di Drayna, gli abitanti hanno accolto volentieri la promessa del «matrimonio perfetto!».</p>\n<p>All'inizio è stato delizioso: musica per le strade, tavole traboccanti di cibo, risate giorno e notte. Ma i giorni\nsono diventati settimane, e la festa non è mai finita. Il sonno è stato bandito, i campi abbandonati, i bambini vagano\nstorditi tra dolci e canzoni.</p>\n<p>I suoceri si sono impadroniti del matrimonio con voti tutti loro: un rituale per evocare la loro patrona, la\n<strong>Sposa di Smeraldo</strong>. Se verrà chiamata, legherà il mondo mortale al suo dominio: una festa senza fine in\ncui ogni istante è danza e delizia... finché la gioia non si consuma in frenesia, i corpi crollano per lo sfinimento e\nla realtà si sfilaccia sotto un'allegria incessante.</p>\n<p>Ora che i due sposi sono scomparsi e gli abitanti appassiscono sotto l'allegria soffocante degli ospiti fatati,\nuna cosa è chiara: <strong>qualcuno DEVE fermare questo matrimonio.</strong></p>\n<blockquote><p><strong>Nota per il GM: quanto tempo resta?</strong></p><p>Il pieghevole non dice perché il rituale non si sia ancora compiuto. Proposta: la Sposa varca il velo quando l'ultimo abitante crolla sfinito, perché il rito si nutre della loro allegria forzata. La resistenza di Lyra è ciò che la trattiene ancora, e le provviste non stregate bastano per pochi giorni. Se il gruppo perde tempo, mostra la Sposa sempre più nitida nella Cappella e gli abitanti che crollano per strada.</p></blockquote>\n<h2>Luoghi dell'avventura</h2>\n<p>Borgo Vuoto → Via Verde → Il Gatto Errante (e la Cantina) → Via Vecchia → L'Arena → Il Maniero → Cappella di Hopkirk.\nLa scena <strong>Hopkirk</strong> ha un segnaposto per ogni luogo collegato alla pagina corrispondente, e i\nmostri dell'Arena già piazzati (nascosti). Cucina e Cappella hanno una battle map a parte: @UUID[Scene.HlS4hu1bEdHntbP8]{Cucina del Maniero}\ne @UUID[Scene.q2BZI2LYbEGniU2f]{Cappella di Hopkirk}, con muri, porte e mostri nascosti.</p>\n<h2>Note per il GM</h2>\n<p>I nomi delle prove sono in italiano, con il nome inglese della scheda Nimble tra parentesi. Livelli dei Suoceri,\ndella Torta e degli Utensili sono indicativi: il pieghevole non li riporta.</p>\n<p><em>Testo: Finley Overland, Tyler Overland ed Evan Diaz. Arte: Goce Ilievski, Qatlas, Evan Diaz. Design: Evan Diaz.\n© 2025 Nimble Co. Traduzione italiana per uso personale.</em></p>\n"
+      "content": "\n<p><img src=\"modules/emerald-vow-it/assets/cover.png\" style=\"float:right;max-width:40%;margin-left:1em\" /></p>\n<p><em>Mandate all'aria il matrimonio perfetto in questa avventura fiabesca, ispirata al mondo delle fate,\nper eroi di <strong>livello 6</strong>!</em></p>\n<blockquote><p><strong>L'invito</strong></p><p><em>Carissimi amici e vicini di Hopkirk,<br/>siete cordialmente invitati all'unione di Merrin e Drayna! Venite a condividere canti, banchetti e allegria, perché la festa durerà finché ogni cuore non sarà colmo, ogni voce roca e ogni anima traboccante di felicità.<br/>Che la loro gioia non abbia mai fine!</em></p></blockquote>\n<h2>Agganci</h2>\n<ol>\n<li><strong>Una strana ricompensa.</strong> Dopo l'ultima avventura, insieme alla paga, gli eroi hanno ricevuto\nun @UUID[Item.14TwPiDkh73Afzmn]{Invito di Nozze} mai aperto.</li>\n<li><strong>A secco.</strong> Le merci di Hopkirk hanno smesso di arrivare. La locanda preferita degli eroi è a corto\ndi cibo e bevande: il proprietario chiede di rintracciare le consegne mancate, promettendo di dedicare loro un piatto\nal ritorno.</li>\n<li><strong>Consegna a caso.</strong> Un corvo sorvola il gruppo e lascia cadere un @UUID[Item.14TwPiDkh73Afzmn]{Invito di Nozze} tra le mani\ndi uno degli eroi.</li>\n</ol>\n<h2>Cosa sta succedendo?</h2>\n<p>L'incantevole villaggio di Hopkirk ha esultato quando i suoi Merrin e Drayna si sono fidanzati. Quando è arrivata la\nfamiglia fatata di Drayna, gli abitanti hanno accolto volentieri la promessa del «matrimonio perfetto!».</p>\n<p>All'inizio è stato delizioso: musica per le strade, tavole traboccanti di cibo, risate giorno e notte. Ma i giorni\nsono diventati settimane, e la festa non è mai finita. Il sonno è stato bandito, i campi abbandonati, i bambini vagano\nstorditi tra dolci e canzoni.</p>\n<p>I suoceri si sono impadroniti del matrimonio con voti tutti loro: un rituale per evocare la loro patrona, la\n<strong>Sposa di Smeraldo</strong>. Se verrà chiamata, legherà il mondo mortale al suo dominio: una festa senza fine in\ncui ogni istante è danza e delizia... finché la gioia non si consuma in frenesia, i corpi crollano per lo sfinimento e\nla realtà si sfilaccia sotto un'allegria incessante.</p>\n<p>Ora che i due sposi sono scomparsi e gli abitanti appassiscono sotto l'allegria soffocante degli ospiti fatati,\nuna cosa è chiara: <strong>qualcuno DEVE fermare questo matrimonio.</strong></p>\n<blockquote><p><strong>Nota per il GM: quanto tempo resta?</strong></p><p>Il pieghevole non dice perché il rituale non si sia ancora compiuto. Proposta: la Sposa varca il velo quando l'ultimo abitante crolla sfinito, perché il rito si nutre della loro allegria forzata. La resistenza di Lyra è ciò che la trattiene ancora, e le provviste non stregate bastano per pochi giorni. Se il gruppo perde tempo, mostra la Sposa sempre più nitida nella Cappella e gli abitanti che crollano per strada.</p></blockquote>\n<h2>Luoghi dell'avventura</h2>\n<p>Borgo Vuoto → Via Verde → Il Gatto Errante (e la Cantina) → Via Vecchia → L'Arena → Il Maniero → Cappella di Hopkirk.\nLa scena <strong>Hopkirk</strong> ha un segnaposto per ogni luogo collegato alla pagina corrispondente. I tre combattimenti hanno una battle map a parte,\ncon muri, porte e mostri nascosti: @UUID[Scene.tphCziIYrV1hoEJW]{L'Arena}, @UUID[Scene.HlS4hu1bEdHntbP8]{Cucina del Maniero}\ne @UUID[Scene.q2BZI2LYbEGniU2f]{Cappella di Hopkirk}.</p>\n<h2>Note per il GM</h2>\n<p>I nomi delle prove sono in italiano, con il nome inglese della scheda Nimble tra parentesi. Livelli dei Suoceri,\ndella Torta e degli Utensili sono indicativi: il pieghevole non li riporta.</p>\n<p><em>Testo: Finley Overland, Tyler Overland ed Evan Diaz. Arte: Goce Ilievski, Qatlas, Evan Diaz. Design: Evan Diaz.\n© 2025 Nimble Co. Traduzione italiana per uso personale.</em></p>\n"
      },
      "ownership": {
       "default": -1
@@ -20055,7 +20055,7 @@
      },
      "text": {
       "format": 1,
-      "content": "\n<blockquote><p><strong>L'Arena</strong></p><p><em>Uno spettacolo per il divertimento degli spettatori.</em></p></blockquote>\n<ul>\n<li>Fate in groppa a maiali fanno giostra contro paesani terrorizzati che corrono in tondo; le lance li mancano di poco,\ncon grande divertimento del pubblico. Vedendo gli eroi, i paesani gridano aiuto: gli eroi possono prendere il loro posto\ne combattere <strong>1 @UUID[Actor.Uu4fulZtBLxudh7p]{Fata} e 1 @UUID[Actor.HcH8qLVGk1fHSUNm]{Fata Burlona} per eroe</strong>.</li>\n<li>Chi ha il punteggio di Intuizione (Insight) più alto capisce che si tratta più di <em>intrattenimento</em> che di\n<em>guerra</em>. Gli eroi che si esibiscono in buffonate vengono premiati dalle acclamazioni del pubblico\n(<strong>+1d20 danni</strong>, 1/round); quelli noiosi vengono puniti dai fischi (<strong>svantaggio a tutti i\ntiri</strong>).</li>\n<li>Tra i paesani salvati e riconoscenti c'è <strong>Tarwin</strong>, un ranger del posto. Si lamenta che la sua\nsorellastra è stata portata al Maniero di Hopkirk. Se il gruppo promette di salvarla, si offre di guidarli al sicuro\nattraverso il Labirinto di Rovi. <em>(Nota per il GM: la sorellastra è Arla, chiusa nella dispensa della Cucina\ndel Maniero.)</em></li>\n<li>Uno scrigno per i vincitori contiene una minuscola @UUID[Item.EKZ6PDlcrgNycw1S]{Lancia Verde}.</li>\n</ul>\n"
+      "content": "\n<blockquote><p><strong>L'Arena</strong></p><p><em>Uno spettacolo per il divertimento degli spettatori.</em></p></blockquote>\n<p>Battle map: @UUID[Scene.tphCziIYrV1hoEJW]{L'Arena} (le Fate sono sulla sabbia; si entra dai cancelli nord e sud. Lo sfondo è la sera;\n<code>arena-notte.png</code> negli asset del modulo è la variante notturna).</p>\n<ul>\n<li>Fate in groppa a maiali fanno giostra contro paesani terrorizzati che corrono in tondo; le lance li mancano di poco,\ncon grande divertimento del pubblico. Vedendo gli eroi, i paesani gridano aiuto: gli eroi possono prendere il loro posto\ne combattere <strong>1 @UUID[Actor.Uu4fulZtBLxudh7p]{Fata} e 1 @UUID[Actor.HcH8qLVGk1fHSUNm]{Fata Burlona} per eroe</strong>.</li>\n<li>Chi ha il punteggio di Intuizione (Insight) più alto capisce che si tratta più di <em>intrattenimento</em> che di\n<em>guerra</em>. Gli eroi che si esibiscono in buffonate vengono premiati dalle acclamazioni del pubblico\n(<strong>+1d20 danni</strong>, 1/round); quelli noiosi vengono puniti dai fischi (<strong>svantaggio a tutti i\ntiri</strong>).</li>\n<li>Tra i paesani salvati e riconoscenti c'è <strong>Tarwin</strong>, un ranger del posto. Si lamenta che la sua\nsorellastra è stata portata al Maniero di Hopkirk. Se il gruppo promette di salvarla, si offre di guidarli al sicuro\nattraverso il Labirinto di Rovi. <em>(Nota per il GM: la sorellastra è Arla, chiusa nella dispensa della Cucina\ndel Maniero.)</em></li>\n<li>Uno scrigno per i vincitori contiene una minuscola @UUID[Item.EKZ6PDlcrgNycw1S]{Lancia Verde}.</li>\n</ul>\n"
      },
      "ownership": {
       "default": -1
@@ -20494,184 +20494,7 @@
      "flags": {}
     }
    ],
-   "tokens": [
-    {
-     "name": "Fata",
-     "displayName": 20,
-     "actorLink": false,
-     "width": 0.5,
-     "height": 0.5,
-     "texture": {
-      "src": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp"
-     },
-     "disposition": -1,
-     "displayBars": 20,
-     "bar1": {
-      "attribute": "attributes.hp"
-     },
-     "_id": "DgFRk7yt05dCYj9L",
-     "actorId": "Uu4fulZtBLxudh7p",
-     "hidden": true,
-     "level": "defaultLevel0000",
-     "x": 4620,
-     "y": 2784,
-     "flags": {}
-    },
-    {
-     "name": "Fata",
-     "displayName": 20,
-     "actorLink": false,
-     "width": 0.5,
-     "height": 0.5,
-     "texture": {
-      "src": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp"
-     },
-     "disposition": -1,
-     "displayBars": 20,
-     "bar1": {
-      "attribute": "attributes.hp"
-     },
-     "_id": "er0NjlcKtIEUwhpW",
-     "actorId": "Uu4fulZtBLxudh7p",
-     "hidden": true,
-     "level": "defaultLevel0000",
-     "x": 4680,
-     "y": 2784,
-     "flags": {}
-    },
-    {
-     "name": "Fata",
-     "displayName": 20,
-     "actorLink": false,
-     "width": 0.5,
-     "height": 0.5,
-     "texture": {
-      "src": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp"
-     },
-     "disposition": -1,
-     "displayBars": 20,
-     "bar1": {
-      "attribute": "attributes.hp"
-     },
-     "_id": "E4Cd8H56rpWlvPBr",
-     "actorId": "Uu4fulZtBLxudh7p",
-     "hidden": true,
-     "level": "defaultLevel0000",
-     "x": 4740,
-     "y": 2784,
-     "flags": {}
-    },
-    {
-     "name": "Fata",
-     "displayName": 20,
-     "actorLink": false,
-     "width": 0.5,
-     "height": 0.5,
-     "texture": {
-      "src": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp"
-     },
-     "disposition": -1,
-     "displayBars": 20,
-     "bar1": {
-      "attribute": "attributes.hp"
-     },
-     "_id": "j5khtj6kBjjbotkB",
-     "actorId": "Uu4fulZtBLxudh7p",
-     "hidden": true,
-     "level": "defaultLevel0000",
-     "x": 4800,
-     "y": 2784,
-     "flags": {}
-    },
-    {
-     "name": "Fata Burlona",
-     "displayName": 20,
-     "actorLink": false,
-     "width": 0.5,
-     "height": 0.5,
-     "texture": {
-      "src": "icons/magic/nature/leaf-glow-teal.webp"
-     },
-     "disposition": -1,
-     "displayBars": 20,
-     "bar1": {
-      "attribute": "attributes.hp"
-     },
-     "_id": "I8Hwu74BjRgZIMbZ",
-     "actorId": "HcH8qLVGk1fHSUNm",
-     "hidden": true,
-     "level": "defaultLevel0000",
-     "x": 4620,
-     "y": 2868,
-     "flags": {}
-    },
-    {
-     "name": "Fata Burlona",
-     "displayName": 20,
-     "actorLink": false,
-     "width": 0.5,
-     "height": 0.5,
-     "texture": {
-      "src": "icons/magic/nature/leaf-glow-teal.webp"
-     },
-     "disposition": -1,
-     "displayBars": 20,
-     "bar1": {
-      "attribute": "attributes.hp"
-     },
-     "_id": "SX0HMsseSJCcoGHr",
-     "actorId": "HcH8qLVGk1fHSUNm",
-     "hidden": true,
-     "level": "defaultLevel0000",
-     "x": 4680,
-     "y": 2868,
-     "flags": {}
-    },
-    {
-     "name": "Fata Burlona",
-     "displayName": 20,
-     "actorLink": false,
-     "width": 0.5,
-     "height": 0.5,
-     "texture": {
-      "src": "icons/magic/nature/leaf-glow-teal.webp"
-     },
-     "disposition": -1,
-     "displayBars": 20,
-     "bar1": {
-      "attribute": "attributes.hp"
-     },
-     "_id": "rhwQ4Ex2WBVBclsQ",
-     "actorId": "HcH8qLVGk1fHSUNm",
-     "hidden": true,
-     "level": "defaultLevel0000",
-     "x": 4740,
-     "y": 2868,
-     "flags": {}
-    },
-    {
-     "name": "Fata Burlona",
-     "displayName": 20,
-     "actorLink": false,
-     "width": 0.5,
-     "height": 0.5,
-     "texture": {
-      "src": "icons/magic/nature/leaf-glow-teal.webp"
-     },
-     "disposition": -1,
-     "displayBars": 20,
-     "bar1": {
-      "attribute": "attributes.hp"
-     },
-     "_id": "IkF4bFd7g3IsKXm8",
-     "actorId": "HcH8qLVGk1fHSUNm",
-     "hidden": true,
-     "level": "defaultLevel0000",
-     "x": 4800,
-     "y": 2868,
-     "flags": {}
-    }
-   ],
+   "tokens": [],
    "walls": [],
    "flags": {}
   },
@@ -21715,6 +21538,1256 @@
       487,
       1555,
       487
+     ],
+     "door": 1,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    }
+   ],
+   "flags": {}
+  },
+  {
+   "_id": "tphCziIYrV1hoEJW",
+   "name": "L'Arena",
+   "navName": "L'Arena",
+   "folder": "S3NrVbcmpp5LDOs7",
+   "navigation": true,
+   "width": 6400,
+   "height": 6400,
+   "padding": 0,
+   "grid": {
+    "type": 1,
+    "size": 128,
+    "distance": 5,
+    "units": "ft"
+   },
+   "tokenVision": false,
+   "initialLevel": "defaultLevel0000",
+   "_stats": {
+    "coreVersion": "14.370"
+   },
+   "background": {
+    "src": "modules/emerald-vow-it/assets/arena-sera.png"
+   },
+   "backgroundColor": "#e9dcc0",
+   "levels": [
+    {
+     "_id": "defaultLevel0000",
+     "name": "L'Arena",
+     "sort": 0,
+     "background": {
+      "color": "#e9dcc0",
+      "src": "modules/emerald-vow-it/assets/arena-sera.png"
+     },
+     "textures": {
+      "fit": "fill"
+     },
+     "flags": {}
+    }
+   ],
+   "notes": [
+    {
+     "_id": "7k9wiJEevOpYvXdQ",
+     "entryId": "KHyMTOJgXxLwTPfi",
+     "pageId": "ABkUcqRmB2JrnP6l",
+     "x": 3200,
+     "y": 1250,
+     "iconSize": 60,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#2e8b57"
+     },
+     "text": "L'Arena",
+     "fontSize": 32,
+     "textColor": "#ffffff",
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    }
+   ],
+   "tokens": [
+    {
+     "name": "Fata",
+     "displayName": 20,
+     "actorLink": false,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp"
+     },
+     "disposition": -1,
+     "displayBars": 20,
+     "bar1": {
+      "attribute": "attributes.hp"
+     },
+     "_id": "gsvcbZAKejo2SOGm",
+     "actorId": "Uu4fulZtBLxudh7p",
+     "hidden": true,
+     "level": "defaultLevel0000",
+     "x": 4508,
+     "y": 3723,
+     "flags": {}
+    },
+    {
+     "name": "Fata Burlona",
+     "displayName": 20,
+     "actorLink": false,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "icons/magic/nature/leaf-glow-teal.webp"
+     },
+     "disposition": -1,
+     "displayBars": 20,
+     "bar1": {
+      "attribute": "attributes.hp"
+     },
+     "_id": "5FJ8MtfGzFwv2JuQ",
+     "actorId": "HcH8qLVGk1fHSUNm",
+     "hidden": true,
+     "level": "defaultLevel0000",
+     "x": 3723,
+     "y": 4508,
+     "flags": {}
+    },
+    {
+     "name": "Fata",
+     "displayName": 20,
+     "actorLink": false,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp"
+     },
+     "disposition": -1,
+     "displayBars": 20,
+     "bar1": {
+      "attribute": "attributes.hp"
+     },
+     "_id": "N7Gp9k5m8x8CYosa",
+     "actorId": "Uu4fulZtBLxudh7p",
+     "hidden": true,
+     "level": "defaultLevel0000",
+     "x": 2613,
+     "y": 4508,
+     "flags": {}
+    },
+    {
+     "name": "Fata Burlona",
+     "displayName": 20,
+     "actorLink": false,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "icons/magic/nature/leaf-glow-teal.webp"
+     },
+     "disposition": -1,
+     "displayBars": 20,
+     "bar1": {
+      "attribute": "attributes.hp"
+     },
+     "_id": "zZ93W3tJGdOPayt1",
+     "actorId": "HcH8qLVGk1fHSUNm",
+     "hidden": true,
+     "level": "defaultLevel0000",
+     "x": 1828,
+     "y": 3723,
+     "flags": {}
+    },
+    {
+     "name": "Fata",
+     "displayName": 20,
+     "actorLink": false,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp"
+     },
+     "disposition": -1,
+     "displayBars": 20,
+     "bar1": {
+      "attribute": "attributes.hp"
+     },
+     "_id": "ZAxRPjGR3dhhsv5s",
+     "actorId": "Uu4fulZtBLxudh7p",
+     "hidden": true,
+     "level": "defaultLevel0000",
+     "x": 1828,
+     "y": 2613,
+     "flags": {}
+    },
+    {
+     "name": "Fata Burlona",
+     "displayName": 20,
+     "actorLink": false,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "icons/magic/nature/leaf-glow-teal.webp"
+     },
+     "disposition": -1,
+     "displayBars": 20,
+     "bar1": {
+      "attribute": "attributes.hp"
+     },
+     "_id": "MEq8krep9XCothPF",
+     "actorId": "HcH8qLVGk1fHSUNm",
+     "hidden": true,
+     "level": "defaultLevel0000",
+     "x": 2613,
+     "y": 1828,
+     "flags": {}
+    },
+    {
+     "name": "Fata",
+     "displayName": 20,
+     "actorLink": false,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp"
+     },
+     "disposition": -1,
+     "displayBars": 20,
+     "bar1": {
+      "attribute": "attributes.hp"
+     },
+     "_id": "hKBxSzWkeo4o5LnG",
+     "actorId": "Uu4fulZtBLxudh7p",
+     "hidden": true,
+     "level": "defaultLevel0000",
+     "x": 3723,
+     "y": 1828,
+     "flags": {}
+    },
+    {
+     "name": "Fata Burlona",
+     "displayName": 20,
+     "actorLink": false,
+     "width": 0.5,
+     "height": 0.5,
+     "texture": {
+      "src": "icons/magic/nature/leaf-glow-teal.webp"
+     },
+     "disposition": -1,
+     "displayBars": 20,
+     "bar1": {
+      "attribute": "attributes.hp"
+     },
+     "_id": "fLsBTbSQBI7KktYq",
+     "actorId": "HcH8qLVGk1fHSUNm",
+     "hidden": true,
+     "level": "defaultLevel0000",
+     "x": 4508,
+     "y": 2613,
+     "flags": {}
+    }
+   ],
+   "walls": [
+    {
+     "_id": "X3nGZRHV58kaGWtR",
+     "c": [
+      5060,
+      3200,
+      5053,
+      3362
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "uU2i9c5F5yuIN6ou",
+     "c": [
+      5053,
+      3362,
+      5032,
+      3523
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "GJktbfvyRVtNqgl5",
+     "c": [
+      5032,
+      3523,
+      4997,
+      3681
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "XorF6H9EoWLoh6fX",
+     "c": [
+      4997,
+      3681,
+      4948,
+      3836
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "xxpea7br9oWHk3gh",
+     "c": [
+      4948,
+      3836,
+      4886,
+      3986
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "0J7FnqGyz3REV68Z",
+     "c": [
+      4886,
+      3986,
+      4811,
+      4130
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "kKuGMM4PhsWO0zh6",
+     "c": [
+      4811,
+      4130,
+      4724,
+      4267
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "LjXP4CT6DpRM8O9U",
+     "c": [
+      4724,
+      4267,
+      4625,
+      4396
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "2G4MzQgCpyYpsbRh",
+     "c": [
+      4625,
+      4396,
+      4515,
+      4515
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "lDPUOOw9EjVherro",
+     "c": [
+      4515,
+      4515,
+      4396,
+      4625
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "ja52oGB42cGctTz2",
+     "c": [
+      4396,
+      4625,
+      4267,
+      4724
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "VmmLmsetFjyLQUxY",
+     "c": [
+      4267,
+      4724,
+      4130,
+      4811
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "zAJ2ZMLXPknCZvmX",
+     "c": [
+      4130,
+      4811,
+      3986,
+      4886
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "45mtypZeeBih3z1L",
+     "c": [
+      3986,
+      4886,
+      3836,
+      4948
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "bk2cSCJV4vQ4ugsx",
+     "c": [
+      3836,
+      4948,
+      3681,
+      4997
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "0N1hVgRRgXWLMV5N",
+     "c": [
+      3681,
+      4997,
+      3523,
+      5032
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "DhwDQjXyBRIkzbHu",
+     "c": [
+      3523,
+      5032,
+      3362,
+      5053
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "vEZIJjPCT2pwkJMY",
+     "c": [
+      3038,
+      5053,
+      2877,
+      5032
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "RNIZxC8EEO38JtfE",
+     "c": [
+      2877,
+      5032,
+      2719,
+      4997
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "l4G1jYO0fsJBY213",
+     "c": [
+      2719,
+      4997,
+      2564,
+      4948
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "FB0uqZgduY8ak0WD",
+     "c": [
+      2564,
+      4948,
+      2414,
+      4886
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "4F7urz88Cnh0VHhh",
+     "c": [
+      2414,
+      4886,
+      2270,
+      4811
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "YCQeHz4iJr1oO05p",
+     "c": [
+      2270,
+      4811,
+      2133,
+      4724
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "bpwvpMLk08Cu58P8",
+     "c": [
+      2133,
+      4724,
+      2004,
+      4625
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "Tr8z755EWxrQKQHz",
+     "c": [
+      2004,
+      4625,
+      1885,
+      4515
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "i5QnLpIWOIMg5PJg",
+     "c": [
+      1885,
+      4515,
+      1775,
+      4396
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "1KRdBxOzmm3uIKjY",
+     "c": [
+      1775,
+      4396,
+      1676,
+      4267
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "8TQRbnPRc59Ez4qh",
+     "c": [
+      1676,
+      4267,
+      1589,
+      4130
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "1xSnGvSq41OPSuOU",
+     "c": [
+      1589,
+      4130,
+      1514,
+      3986
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "cImfJrlpZk6tmXXt",
+     "c": [
+      1514,
+      3986,
+      1452,
+      3836
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "ZSnA8nhYx1KYEK4y",
+     "c": [
+      1452,
+      3836,
+      1403,
+      3681
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "cwWGCgtMoHfqlToN",
+     "c": [
+      1403,
+      3681,
+      1368,
+      3523
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "ssJdu4aFP7UKA4hD",
+     "c": [
+      1368,
+      3523,
+      1347,
+      3362
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "dn17cY79Pw502KaK",
+     "c": [
+      1347,
+      3362,
+      1340,
+      3200
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "uN11UWvr1W9CDl7N",
+     "c": [
+      1340,
+      3200,
+      1347,
+      3038
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "DjeUPr5w3o0J6K8T",
+     "c": [
+      1347,
+      3038,
+      1368,
+      2877
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "iohXsACbiGdnCdG8",
+     "c": [
+      1368,
+      2877,
+      1403,
+      2719
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "lZYQX0vb22xz3jY3",
+     "c": [
+      1403,
+      2719,
+      1452,
+      2564
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "IkU6tt967gNYGGEq",
+     "c": [
+      1452,
+      2564,
+      1514,
+      2414
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "fXBsBrMOvpUpeuOp",
+     "c": [
+      1514,
+      2414,
+      1589,
+      2270
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "nSZJlureTk8d6imq",
+     "c": [
+      1589,
+      2270,
+      1676,
+      2133
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "NXXKcIu3i2RPL7Kx",
+     "c": [
+      1676,
+      2133,
+      1775,
+      2004
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "Xwk0MyWmTmkyxv1K",
+     "c": [
+      1775,
+      2004,
+      1885,
+      1885
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "zBnTPGXyLdPylVK9",
+     "c": [
+      1885,
+      1885,
+      2004,
+      1775
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "7fKY80Hah2vRIxmT",
+     "c": [
+      2004,
+      1775,
+      2133,
+      1676
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "KIEALXYlRevEuL1R",
+     "c": [
+      2133,
+      1676,
+      2270,
+      1589
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "X4CorG6LwJcuE1Mh",
+     "c": [
+      2270,
+      1589,
+      2414,
+      1514
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "Ey8NrgvHVUiOZStF",
+     "c": [
+      2414,
+      1514,
+      2564,
+      1452
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "mqRA7zbRQmDnnTdN",
+     "c": [
+      2564,
+      1452,
+      2719,
+      1403
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "PF7KWbmwr8wlT0dG",
+     "c": [
+      2719,
+      1403,
+      2877,
+      1368
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "DiEneIV2eEkSA0Ve",
+     "c": [
+      2877,
+      1368,
+      3038,
+      1347
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "qFARe6z8MCNRUeLF",
+     "c": [
+      3362,
+      1347,
+      3523,
+      1368
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "6kuRsd76rfL7WKNU",
+     "c": [
+      3523,
+      1368,
+      3681,
+      1403
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "Dth46BWXceYU7bcI",
+     "c": [
+      3681,
+      1403,
+      3836,
+      1452
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "8afZLQhY0ygd6WSN",
+     "c": [
+      3836,
+      1452,
+      3986,
+      1514
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "M80mWtF0QhNVjEJc",
+     "c": [
+      3986,
+      1514,
+      4130,
+      1589
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "cbp8j8cmgREwGz45",
+     "c": [
+      4130,
+      1589,
+      4267,
+      1676
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "qNu95bjzQjXCS2O3",
+     "c": [
+      4267,
+      1676,
+      4396,
+      1775
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "xIVg4Drpn5IIT0Ke",
+     "c": [
+      4396,
+      1775,
+      4515,
+      1885
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "l3p7sGzGHQKNQQIb",
+     "c": [
+      4515,
+      1885,
+      4625,
+      2004
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "8X6glqn3EvFfI1m0",
+     "c": [
+      4625,
+      2004,
+      4724,
+      2133
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "i8WBXJy0NHPZ250M",
+     "c": [
+      4724,
+      2133,
+      4811,
+      2270
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "ZA8FMsqK2zQQR6ku",
+     "c": [
+      4811,
+      2270,
+      4886,
+      2414
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "IG6Cj2Y5ssU5aSWn",
+     "c": [
+      4886,
+      2414,
+      4948,
+      2564
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "inbdrsPhhBSGZ8Op",
+     "c": [
+      4948,
+      2564,
+      4997,
+      2719
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "Fyu97h6OEyGi6IqC",
+     "c": [
+      4997,
+      2719,
+      5032,
+      2877
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "txuN4hFmwO9Ko26G",
+     "c": [
+      5032,
+      2877,
+      5053,
+      3038
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "yqpL578WNETuADlc",
+     "c": [
+      5053,
+      3038,
+      5060,
+      3200
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "I8ubaR7BOUxzMYe3",
+     "c": [
+      3362,
+      5053,
+      3200,
+      5060
+     ],
+     "door": 1,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "PFyNc6QnMV2giqpo",
+     "c": [
+      3200,
+      5060,
+      3038,
+      5053
+     ],
+     "door": 1,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "LymfDTTfeY7umiqZ",
+     "c": [
+      3038,
+      1347,
+      3200,
+      1340
+     ],
+     "door": 1,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "dBujxnLyO3lPDBMV",
+     "c": [
+      3200,
+      1340,
+      3362,
+      1347
      ],
      "door": 1,
      "levels": [
