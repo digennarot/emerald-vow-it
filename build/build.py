@@ -15,7 +15,7 @@ def did(key):  # id Foundry stabile (16 caratteri alfanumerici)
 
 used_icons = set()
 def icon(p):
-    used_icons.add(p)
+    if p.startswith("icons/"): used_icons.add(p)  # le immagini del modulo (token/) le copia build.py
     return p
 
 # ---------------------------------------------------------------- oggetti
@@ -106,13 +106,13 @@ in_laws = [
         feature(IN, "Magia Birichina.", "<p>Movimento 8, poi (Gittata 6) <strong>1d4+10</strong> danni psichici "
                 "(ignora l'armatura).</p>", "icons/magic/control/hypnosis-mesmerism-swirl.webp",
                 "action", ("1d4+10", "psychic"), "range", 6),
-    ], "icons/creatures/magical/humanoid-silhouette-glowing-pink.webp", IN_DESC, folder=F["Actor"]),
+    ], f"{A}/token/zia-fatata.svg", IN_DESC, folder=F["Actor"]),
     actor(UN, "soloMonster", "6", 100, "medium", "heavy", "Fata (Suoceri)", [
         feature(UN, *RUNIC), feature(UN, *DUO),
         feature(UN, "Randellata.", "<p>Movimento 6, poi attacca: <strong>1d4+20</strong> danni. "
                 "Se colpisce: <strong>Afferrato</strong> (fuga CD 12).</p>",
                 "icons/skills/melee/unarmed-punch-fist.webp", "action", ("1d4+20", "bludgeoning")),
-    ], "icons/creatures/magical/humanoid-silhouette-green.webp", IN_DESC, folder=F["Actor"]),
+    ], f"{A}/token/zio-fatato.svg", IN_DESC, folder=F["Actor"]),
 ]
 EVASION = ("Elusività Fatata.", "<p>Gli attacchi contro le Fate si tirano con <strong>svantaggio</strong> e "
            "mancano con un risultato di <strong>2 o meno</strong>.</p>", "icons/magic/air/wind-swirl-pink-purple.webp")
@@ -122,14 +122,14 @@ faeries = [
         feature("Fata", "Magia Birichina.", "<p>(Gittata 6) <strong>1d4+10</strong> danni psichici (ignora "
                 "l'armatura).</p>", "icons/magic/control/hypnosis-mesmerism-swirl.webp",
                 "action", ("1d4+10", "psychic"), "range", 6),
-    ], "icons/creatures/magical/fae-fairy-winged-glowing-green.webp", fly=6, walk=2, folder=F["Actor"]),
+    ], f"{A}/token/fata.svg", fly=6, walk=2, folder=F["Actor"]),
     actor("Fata Burlona", "npc", "4", 38, "tiny", "none", "Fata", [
         feature("Fata Burlona", *EVASION),
         feature("Fata Burlona", "Bomba Scherzosa.", "<p>(Gittata 4) <strong>2d4+10</strong>. Se colpisce, "
                 "scegli 1 effetto per 1 round:</p><ul><li><strong>Gomma Appiccicosa:</strong> Rallentato.</li>"
                 "<li><strong>Gas Puzzolente:</strong> Avvelenato.</li></ul>", "icons/magic/air/fog-gas-smoke-green.webp",
                 "action", ("2d4+10", "bludgeoning"), "range", 4),
-    ], "icons/magic/nature/leaf-glow-teal.webp", fly=6, walk=2, folder=F["Actor"]),
+    ], f"{A}/token/fata-burlona.svg", fly=6, walk=2, folder=F["Actor"]),
     actor("Torta Stregata", "npc", "6", 90, "medium", "none", "Costrutto (dolce)", [
         feature("Torta Stregata", "Dolce Richiamo.", "<p>(Gittata 8) Tiro salvezza di <strong>VOL CD 14</strong>. "
                 "Se fallisce, il bersaglio si muove verso di te.</p>",
@@ -138,13 +138,13 @@ faeries = [
                 "Se subiscono danni, sono <strong>Stregati</strong>: spendi subito una delle loro azioni, "
                 "poi l'effetto termina.</p>", "icons/consumables/grains/muffin.webp",
                 "action", ("2d8", "bludgeoning")),
-    ], "icons/consumables/grains/pastry-bread-brown.webp",
+    ], f"{A}/token/torta-stregata.svg",
         "<p>PF: <strong>50 +10 per eroe</strong>. La scheda è impostata a 90 (4 eroi): adattala al gruppo.</p>"
         "<p><em>Livello indicativo (6): il pieghevole non lo riporta.</em></p>", folder=F["Actor"]),
     actor("Utensile Stregato", "minion", "1/2", 0, "tiny", "none", "Oggetto animato", [
         feature("Utensile Stregato", "Infilzata.", "<p><strong>1d6</strong> danni.</p>",
                 "icons/tools/cooking/fork-steel-grey.webp", "action", ("1d6", "piercing")),
-    ], "icons/tools/cooking/knife-chef-steel-black.webp",
+    ], f"{A}/token/utensile-stregato.svg",
         "<p>3 per eroe, in cucina. Il pieghevole li indica solo come «gregari d6».</p>"
         "<p><em>Livello indicativo (1/2).</em></p>", folder=F["Actor"]),
 ]
@@ -682,9 +682,9 @@ adventure = {"_id": did("adventure"), "name": "Il Voto di Smeraldo", "img": f"{A
 manifest = {"id": MOD, "title": "Il Voto di Smeraldo (Nimble, ITA)",
             "description": "<p>The Emerald Vow, avventura one-shot per Nimble 2E, tradotta in italiano: "
                            "diario, mappa, mostri, tesori e tabelle.</p>",
-            "version": "1.1.6",
+            "version": "1.1.7",
             "manifest": "https://raw.githubusercontent.com/digennarot/emerald-vow-it/main/emerald-vow-it/module.json",
-            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.1.6/emerald-vow-it-1.1.6.zip",
+            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.1.7/emerald-vow-it-1.1.7.zip",
             "compatibility": {"minimum": "14", "verified": "14.370"},
             "authors": [{"name": "Conversione personale"}],
             "languages": [], "esmodules": [],
@@ -707,6 +707,7 @@ shutil.copy(IMG / "cover.png", OUT / "assets" / "cover.png")
 (OUT / "assets" / "musica").mkdir(exist_ok=True)
 for _, f in MUSIC.values():
     shutil.copy(Path(__file__).parent / "musica" / f, OUT / "assets" / "musica" / f)
+shutil.copytree(Path(__file__).parent / "token", OUT / "assets" / "token", dirs_exist_ok=True)
 (OUT / "assets" / "suoni").mkdir(exist_ok=True)
 for f in {f for v in SFX.values() for f, *_ in v}:
     shutil.copy(Path(__file__).parent / "suoni" / f, OUT / "assets" / "suoni" / f)

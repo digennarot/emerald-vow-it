@@ -9,7 +9,7 @@
    "_id": "4VBYyFUDrYVkmJY5",
    "name": "Zia Fatata",
    "type": "soloMonster",
-   "img": "icons/creatures/magical/humanoid-silhouette-glowing-pink.webp",
+   "img": "modules/emerald-vow-it/assets/token/zia-fatata.svg",
    "folder": "Ie5eVNWTerGYPYQH",
    "system": {
     "attributes": {
@@ -269,7 +269,7 @@
     "width": 1,
     "height": 1,
     "texture": {
-     "src": "icons/creatures/magical/humanoid-silhouette-glowing-pink.webp"
+     "src": "modules/emerald-vow-it/assets/token/zia-fatata.svg"
     },
     "disposition": -1,
     "displayBars": 20,
@@ -282,7 +282,7 @@
    "_id": "3OU6Nt5fQVCp1Bcc",
    "name": "Zio Fatato",
    "type": "soloMonster",
-   "img": "icons/creatures/magical/humanoid-silhouette-green.webp",
+   "img": "modules/emerald-vow-it/assets/token/zio-fatato.svg",
    "folder": "Ie5eVNWTerGYPYQH",
    "system": {
     "attributes": {
@@ -497,7 +497,7 @@
     "width": 1,
     "height": 1,
     "texture": {
-     "src": "icons/creatures/magical/humanoid-silhouette-green.webp"
+     "src": "modules/emerald-vow-it/assets/token/zio-fatato.svg"
     },
     "disposition": -1,
     "displayBars": 20,
@@ -510,7 +510,7 @@
    "_id": "Uu4fulZtBLxudh7p",
    "name": "Fata",
    "type": "npc",
-   "img": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp",
+   "img": "modules/emerald-vow-it/assets/token/fata.svg",
    "folder": "Ie5eVNWTerGYPYQH",
    "system": {
     "attributes": {
@@ -681,7 +681,7 @@
     "width": 0.5,
     "height": 0.5,
     "texture": {
-     "src": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp"
+     "src": "modules/emerald-vow-it/assets/token/fata.svg"
     },
     "disposition": -1,
     "displayBars": 20,
@@ -694,7 +694,7 @@
    "_id": "HcH8qLVGk1fHSUNm",
    "name": "Fata Burlona",
    "type": "npc",
-   "img": "icons/magic/nature/leaf-glow-teal.webp",
+   "img": "modules/emerald-vow-it/assets/token/fata-burlona.svg",
    "folder": "Ie5eVNWTerGYPYQH",
    "system": {
     "attributes": {
@@ -865,7 +865,7 @@
     "width": 0.5,
     "height": 0.5,
     "texture": {
-     "src": "icons/magic/nature/leaf-glow-teal.webp"
+     "src": "modules/emerald-vow-it/assets/token/fata-burlona.svg"
     },
     "disposition": -1,
     "displayBars": 20,
@@ -878,7 +878,7 @@
    "_id": "AHq5DV2zXmj8apXz",
    "name": "Torta Stregata",
    "type": "npc",
-   "img": "icons/consumables/grains/pastry-bread-brown.webp",
+   "img": "modules/emerald-vow-it/assets/token/torta-stregata.svg",
    "folder": "Ie5eVNWTerGYPYQH",
    "system": {
     "attributes": {
@@ -1049,7 +1049,7 @@
     "width": 1,
     "height": 1,
     "texture": {
-     "src": "icons/consumables/grains/pastry-bread-brown.webp"
+     "src": "modules/emerald-vow-it/assets/token/torta-stregata.svg"
     },
     "disposition": -1,
     "displayBars": 20,
@@ -1062,7 +1062,7 @@
    "_id": "UcsH2p6uHTBEPhNy",
    "name": "Utensile Stregato",
    "type": "minion",
-   "img": "icons/tools/cooking/knife-chef-steel-black.webp",
+   "img": "modules/emerald-vow-it/assets/token/utensile-stregato.svg",
    "folder": "Ie5eVNWTerGYPYQH",
    "system": {
     "attributes": {
@@ -1182,7 +1182,7 @@
     "width": 0.5,
     "height": 0.5,
     "texture": {
-     "src": "icons/tools/cooking/knife-chef-steel-black.webp"
+     "src": "modules/emerald-vow-it/assets/token/utensile-stregato.svg"
     },
     "disposition": -1,
     "displayBars": 20,
@@ -20615,7 +20615,7 @@
      "width": 1,
      "height": 1,
      "texture": {
-      "src": "icons/consumables/grains/pastry-bread-brown.webp"
+      "src": "modules/emerald-vow-it/assets/token/torta-stregata.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -20637,7 +20637,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "icons/tools/cooking/knife-chef-steel-black.webp"
+      "src": "modules/emerald-vow-it/assets/token/utensile-stregato.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -20659,7 +20659,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "icons/tools/cooking/knife-chef-steel-black.webp"
+      "src": "modules/emerald-vow-it/assets/token/utensile-stregato.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -20681,7 +20681,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "icons/tools/cooking/knife-chef-steel-black.webp"
+      "src": "modules/emerald-vow-it/assets/token/utensile-stregato.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -20703,7 +20703,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "icons/tools/cooking/knife-chef-steel-black.webp"
+      "src": "modules/emerald-vow-it/assets/token/utensile-stregato.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -20725,7 +20725,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "icons/tools/cooking/knife-chef-steel-black.webp"
+      "src": "modules/emerald-vow-it/assets/token/utensile-stregato.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -20747,7 +20747,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "icons/tools/cooking/knife-chef-steel-black.webp"
+      "src": "modules/emerald-vow-it/assets/token/utensile-stregato.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -20769,7 +20769,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "icons/tools/cooking/knife-chef-steel-black.webp"
+      "src": "modules/emerald-vow-it/assets/token/utensile-stregato.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -20791,7 +20791,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "icons/tools/cooking/knife-chef-steel-black.webp"
+      "src": "modules/emerald-vow-it/assets/token/utensile-stregato.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -20813,7 +20813,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "icons/tools/cooking/knife-chef-steel-black.webp"
+      "src": "modules/emerald-vow-it/assets/token/utensile-stregato.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -20835,7 +20835,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "icons/tools/cooking/knife-chef-steel-black.webp"
+      "src": "modules/emerald-vow-it/assets/token/utensile-stregato.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -20857,7 +20857,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "icons/tools/cooking/knife-chef-steel-black.webp"
+      "src": "modules/emerald-vow-it/assets/token/utensile-stregato.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -20879,7 +20879,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "icons/tools/cooking/knife-chef-steel-black.webp"
+      "src": "modules/emerald-vow-it/assets/token/utensile-stregato.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -21649,7 +21649,7 @@
      "width": 1,
      "height": 1,
      "texture": {
-      "src": "icons/creatures/magical/humanoid-silhouette-glowing-pink.webp"
+      "src": "modules/emerald-vow-it/assets/token/zia-fatata.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -21671,7 +21671,7 @@
      "width": 1,
      "height": 1,
      "texture": {
-      "src": "icons/creatures/magical/humanoid-silhouette-green.webp"
+      "src": "modules/emerald-vow-it/assets/token/zio-fatato.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -22780,7 +22780,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp"
+      "src": "modules/emerald-vow-it/assets/token/fata.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -22802,7 +22802,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "icons/magic/nature/leaf-glow-teal.webp"
+      "src": "modules/emerald-vow-it/assets/token/fata-burlona.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -22824,7 +22824,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp"
+      "src": "modules/emerald-vow-it/assets/token/fata.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -22846,7 +22846,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "icons/magic/nature/leaf-glow-teal.webp"
+      "src": "modules/emerald-vow-it/assets/token/fata-burlona.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -22868,7 +22868,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp"
+      "src": "modules/emerald-vow-it/assets/token/fata.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -22890,7 +22890,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "icons/magic/nature/leaf-glow-teal.webp"
+      "src": "modules/emerald-vow-it/assets/token/fata-burlona.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -22912,7 +22912,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp"
+      "src": "modules/emerald-vow-it/assets/token/fata.svg"
      },
      "disposition": -1,
      "displayBars": 20,
@@ -22934,7 +22934,7 @@
      "width": 0.5,
      "height": 0.5,
      "texture": {
-      "src": "icons/magic/nature/leaf-glow-teal.webp"
+      "src": "modules/emerald-vow-it/assets/token/fata-burlona.svg"
      },
      "disposition": -1,
      "displayBars": 20,
