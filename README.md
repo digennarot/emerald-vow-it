@@ -12,7 +12,7 @@ Con il repository privato l'installazione dal link del manifest non funziona. Sc
 
 Il compendio Adventure `emerald-vow-it.avventura` contiene:
 
-- un diario con 15 pagine per il GM e un handout per i giocatori;
+- un diario con 15 pagine per il GM e un diario per i giocatori con l'invito (testo e illustrato), il cartello «Solo invitati!» del ponte levatoio e la mappa di Hopkirk senza segnaposto;
 - la mappa di Hopkirk, con 11 segnaposto collegati al diario;
 - tre battle map con muri, porte, luci e mostri nascosti: l'Arena (colosseo di *Arena — Colosseum Battlemap Set* di THET1ME, sera e notte), la Cucina del Maniero (sala da pranzo, cucina e dispensa ritagliate dal piano terra di *Blackbriar Manor* di Dread Maps) e la Cappella di Hopkirk (mappa *Cursed Chapel* in 6 varianti: notte con lanterne, giorno, notte, notte con fuochi fatui, neve, neve di notte);
 - una playlist "Il Voto di Smeraldo" con un brano per scena, che parte da solo quando attivi la scena;
@@ -33,6 +33,7 @@ Il compendio Adventure `emerald-vow-it.avventura` contiene:
   - `arena-sera.png`, `arena-notte.png`: livello superiore del colosseo di *Arena — Colosseum Battlemap Set* di [THET1ME](https://thet1me.itch.io/arena-battlemaps), gratis su itch.io; licenza: uso libero al tavolo, in streaming e nelle avventure pubblicate, vietato rivendere i file.
 - `build/musica/`: i brani della playlist, di Kevin MacLeod ([incompetech.com](https://incompetech.com)), licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): *Folk Round* (Hopkirk), *Five Armies* (Arena), *Monkeys Spinning Monkeys* (Cucina), *Midnight Tale* (Cappella).
 - `build/suoni/`: suoni ambientali di Joseph Sardin, [BigSoundBank.com](https://bigsoundbank.com), licenza CC0: *Outdoor Market #1*, *Crowd of 50-60 People #1*, *Fireplace #2*, *Big broth in a pot*, *Nocturnal insect #2*, *Tawny Owls*.
+- `build/handout.py`: disegna gli handout illustrati in `build/handout/` (Pillow e font di Windows).
 - `build/token/`: token dei mostri e dei pregenerati composti dai disegni di [game-icons.net](https://game-icons.net), licenza [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/): *Woman Elf Face*, *Wizard Face*, *Dwarf Face* di Delapouite; *Fairy*, *Imp Laugh*, *Cake Slice*, *Evil Fork*, *Magic Swirl*, *Hood*, *Lyre* di Lorc. Si rigenerano con `build/mktoken.py`.
 - `build/pack.cjs`: compila il pacchetto LevelDB.
   - Uso: `node build/pack.cjs emerald-vow-it "<app Foundry>"`

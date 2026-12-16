@@ -241,6 +241,10 @@ SCN = lambda key, label: f"@UUID[Scene.{did('scene-' + key)}]{{{label}}}"
 IT = lambda n, l=None: uuid("Item", n, l)
 
 P = []
+HANDOUTS = [("invito-illustrato", "Invito illustrato", f"{A}/handout/invito-di-nozze.webp", "L'invito alle nozze di Merrin e Drayna", 150000, -1),
+            ("cartello", "La buca delle lettere", f"{A}/handout/cartello-ponte-levatoio.webp", "Sopra il ponte levatoio del Maniero", 300000, 0),
+            ("mappa-giocatori", "Mappa di Hopkirk", f"{A}/hopkirk-map.png", "Il villaggio di Hopkirk", 400000, 0)]
+HO = lambda key, label: f"@UUID[JournalEntry.{did('journal-invite')}.JournalEntryPage.{did('page-' + key)}]{{{label}}}"
 P.append(("Introduzione", f"""
 <p><img src="{A}/cover.png" style="float:right;max-width:40%;margin-left:1em" /></p>
 <p><em>Mandate all'aria il matrimonio perfetto in questa avventura fiabesca, ispirata al mondo delle fate,
@@ -248,6 +252,9 @@ per eroi di <strong>livello 6</strong>!</em></p>
 {box("L'invito", "<p><em>Carissimi amici e vicini di Hopkirk,<br/>siete cordialmente invitati all'unione di Merrin e Drayna! "
 "Venite a condividere canti, banchetti e allegria, perché la festa durerà finché ogni cuore non sarà colmo, ogni voce "
 "roca e ogni anima traboccante di felicità.<br/>Che la loro gioia non abbia mai fine!</em></p>")}
+<p>Handout per i giocatori nel diario «Invito di Nozze (per i giocatori)»: {HO("invito-illustrato", "l'invito illustrato")},
+{HO("cartello", "la buca delle lettere")} del ponte levatoio e {HO("mappa-giocatori", "la mappa di Hopkirk")} senza segnaposto.
+Cartello e mappa sono nascosti ai giocatori: mostrali con «Mostra ai giocatori» quando servono.</p>
 <h2>Agganci</h2>
 <ol>
 <li><strong>Una strana ricompensa.</strong> Dopo l'ultima avventura, insieme alla paga, gli eroi hanno ricevuto
@@ -311,7 +318,7 @@ P.append(("Borgo Vuoto", f"""
 <li>Gli animali da fattoria girano liberi, raccogliendo decorazioni per i loro recinti e trascinando nastri.
 {dc("Percezione", "Perception", 12)}: tra i detriti ci sono dei {IT("Gioielli tra i Detriti", "gioielli (50 mo)")}!</li>
 <li><strong>Ponte levatoio.</strong> Sopra c'è una buca delle lettere verde smeraldo con la scritta: «Solo invitati!»,
-che apre la sua «bocca». Si abbassa quando le si offre un {IT("Invito di Nozze", "invito")}; gli eroi però possono
+che apre la sua «bocca» (handout: {HO("cartello", "la buca delle lettere")}). Si abbassa quando le si offre un {IT("Invito di Nozze", "invito")}; gli eroi però possono
 anche scalare le mura o trovare qualsiasi altra soluzione creativa!</li>
 </ul>
 """))
@@ -581,7 +588,11 @@ journal = [{"_id": JID, "name": "Il Voto di Smeraldo", "folder": F["JournalEntry
                 "traboccante di felicità.</em></p><p><em>Che la loro gioia non abbia mai fine!</em></p>"), 100000),
                       {"_id": did("page-cover"), "name": "Copertina", "type": "image", "sort": 200000,
                        "title": {"show": False, "level": 1}, "src": f"{A}/cover.png",
-                       "image": {"caption": "Il Voto di Smeraldo"}, "ownership": {"default": -1}, "flags": {}}]}]
+                       "image": {"caption": "Il Voto di Smeraldo"}, "ownership": {"default": -1}, "flags": {}}] +
+                     # handout illustrati (build/handout.py); cartello e mappa restano nascosti finché il GM non li mostra
+                     [{"_id": did("page-" + key), "name": name, "type": "image", "sort": sort,
+                       "title": {"show": True, "level": 1}, "src": src, "image": {"caption": cap},
+                       "ownership": {"default": own}, "flags": {}} for key, name, src, cap, sort, own in HANDOUTS]}]
 
 # ---------------------------------------------------------------- scena
 PG = {p["name"]: p["_id"] for p in pages}
@@ -677,7 +688,7 @@ adventure = {"_id": did("adventure"), "name": "Il Voto di Smeraldo", "img": f"{A
              "description": "<p>Mandate all'aria il matrimonio perfetto! A Hopkirk la festa di nozze di Merrin e Drayna "
                             "non finisce mai, e i parenti fatati della sposa stanno evocando la Sposa di Smeraldo.</p>"
                             "<p>Contiene: diario dell'avventura in italiano, mappa di Hopkirk con segnaposto, battle map di Arena, Cucina e Cappella con luci, musica e suoni ambientali, 5 mostri, "
-                            "4 personaggi pregenerati di livello 6, 10 oggetti, 2 tabelle casuali e un handout per i giocatori.</p>",
+                            "4 personaggi pregenerati di livello 6, 10 oggetti, 2 tabelle casuali e handout illustrati per i giocatori.</p>",
              "actors": actors, "items": items, "journal": journal, "scenes": scenes, "tables": tables,
              "folders": folders, "combats": [], "macros": [], "cards": [], "playlists": playlists,
              "folder": None, "sort": 0, "flags": {}}
@@ -685,9 +696,9 @@ adventure = {"_id": did("adventure"), "name": "Il Voto di Smeraldo", "img": f"{A
 manifest = {"id": MOD, "title": "Il Voto di Smeraldo (Nimble, ITA)",
             "description": "<p>The Emerald Vow, avventura one-shot per Nimble 2E, tradotta in italiano: "
                            "diario, mappa, mostri, tesori e tabelle.</p>",
-            "version": "1.1.8",
+            "version": "1.1.9",
             "manifest": "https://raw.githubusercontent.com/digennarot/emerald-vow-it/main/emerald-vow-it/module.json",
-            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.1.8/emerald-vow-it-1.1.8.zip",
+            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.1.9/emerald-vow-it-1.1.9.zip",
             "compatibility": {"minimum": "14", "verified": "14.370"},
             "authors": [{"name": "Conversione personale"}],
             "languages": [], "esmodules": [],
@@ -711,6 +722,7 @@ shutil.copy(IMG / "cover.png", OUT / "assets" / "cover.png")
 for _, f in MUSIC.values():
     shutil.copy(Path(__file__).parent / "musica" / f, OUT / "assets" / "musica" / f)
 shutil.copytree(Path(__file__).parent / "token", OUT / "assets" / "token", dirs_exist_ok=True)
+shutil.copytree(Path(__file__).parent / "handout", OUT / "assets" / "handout", dirs_exist_ok=True)
 (OUT / "assets" / "suoni").mkdir(exist_ok=True)
 for f in {f for v in SFX.values() for f, *_ in v}:
     shutil.copy(Path(__file__).parent / "suoni" / f, OUT / "assets" / "suoni" / f)

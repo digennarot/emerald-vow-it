@@ -3,7 +3,7 @@
  "name": "Il Voto di Smeraldo",
  "img": "modules/emerald-vow-it/assets/cover.png",
  "caption": "Un'avventura fiabesca per eroi di livello 6",
- "description": "<p>Mandate all'aria il matrimonio perfetto! A Hopkirk la festa di nozze di Merrin e Drayna non finisce mai, e i parenti fatati della sposa stanno evocando la Sposa di Smeraldo.</p><p>Contiene: diario dell'avventura in italiano, mappa di Hopkirk con segnaposto, battle map di Arena, Cucina e Cappella con luci, musica e suoni ambientali, 5 mostri, 4 personaggi pregenerati di livello 6, 10 oggetti, 2 tabelle casuali e un handout per i giocatori.</p>",
+ "description": "<p>Mandate all'aria il matrimonio perfetto! A Hopkirk la festa di nozze di Merrin e Drayna non finisce mai, e i parenti fatati della sposa stanno evocando la Sposa di Smeraldo.</p><p>Contiene: diario dell'avventura in italiano, mappa di Hopkirk con segnaposto, battle map di Arena, Cucina e Cappella con luci, musica e suoni ambientali, 5 mostri, 4 personaggi pregenerati di livello 6, 10 oggetti, 2 tabelle casuali e handout illustrati per i giocatori.</p>",
  "actors": [
   {
    "_id": "4VBYyFUDrYVkmJY5",
@@ -19929,7 +19929,7 @@
      },
      "text": {
       "format": 1,
-      "content": "\n<p><img src=\"modules/emerald-vow-it/assets/cover.png\" style=\"float:right;max-width:40%;margin-left:1em\" /></p>\n<p><em>Mandate all'aria il matrimonio perfetto in questa avventura fiabesca, ispirata al mondo delle fate,\nper eroi di <strong>livello 6</strong>!</em></p>\n<blockquote><p><strong>L'invito</strong></p><p><em>Carissimi amici e vicini di Hopkirk,<br/>siete cordialmente invitati all'unione di Merrin e Drayna! Venite a condividere canti, banchetti e allegria, perché la festa durerà finché ogni cuore non sarà colmo, ogni voce roca e ogni anima traboccante di felicità.<br/>Che la loro gioia non abbia mai fine!</em></p></blockquote>\n<h2>Agganci</h2>\n<ol>\n<li><strong>Una strana ricompensa.</strong> Dopo l'ultima avventura, insieme alla paga, gli eroi hanno ricevuto\nun @UUID[Item.14TwPiDkh73Afzmn]{Invito di Nozze} mai aperto.</li>\n<li><strong>A secco.</strong> Le merci di Hopkirk hanno smesso di arrivare. La locanda preferita degli eroi è a corto\ndi cibo e bevande: il proprietario chiede di rintracciare le consegne mancate, promettendo di dedicare loro un piatto\nal ritorno.</li>\n<li><strong>Consegna a caso.</strong> Un corvo sorvola il gruppo e lascia cadere un @UUID[Item.14TwPiDkh73Afzmn]{Invito di Nozze} tra le mani\ndi uno degli eroi.</li>\n</ol>\n<h2>Cosa sta succedendo?</h2>\n<p>L'incantevole villaggio di Hopkirk ha esultato quando i suoi Merrin e Drayna si sono fidanzati. Quando è arrivata la\nfamiglia fatata di Drayna, gli abitanti hanno accolto volentieri la promessa del «matrimonio perfetto!».</p>\n<p>All'inizio è stato delizioso: musica per le strade, tavole traboccanti di cibo, risate giorno e notte. Ma i giorni\nsono diventati settimane, e la festa non è mai finita. Il sonno è stato bandito, i campi abbandonati, i bambini vagano\nstorditi tra dolci e canzoni.</p>\n<p>I suoceri si sono impadroniti del matrimonio con voti tutti loro: un rituale per evocare la loro patrona, la\n<strong>Sposa di Smeraldo</strong>. Se verrà chiamata, legherà il mondo mortale al suo dominio: una festa senza fine in\ncui ogni istante è danza e delizia... finché la gioia non si consuma in frenesia, i corpi crollano per lo sfinimento e\nla realtà si sfilaccia sotto un'allegria incessante.</p>\n<p>Ora che i due sposi sono scomparsi e gli abitanti appassiscono sotto l'allegria soffocante degli ospiti fatati,\nuna cosa è chiara: <strong>qualcuno DEVE fermare questo matrimonio.</strong></p>\n<blockquote><p><strong>Nota per il GM: quanto tempo resta?</strong></p><p>Il pieghevole non dice perché il rituale non si sia ancora compiuto. Proposta: la Sposa varca il velo quando l'ultimo abitante crolla sfinito, perché il rito si nutre della loro allegria forzata. La resistenza di Lyra è ciò che la trattiene ancora, e le provviste non stregate bastano per pochi giorni. Se il gruppo perde tempo, mostra la Sposa sempre più nitida nella Cappella e gli abitanti che crollano per strada.</p></blockquote>\n<h2>Luoghi dell'avventura</h2>\n<p>Borgo Vuoto → Via Verde → Il Gatto Errante (e la Cantina) → Via Vecchia → L'Arena → Il Maniero → Cappella di Hopkirk.\nLa scena <strong>Hopkirk</strong> ha un segnaposto per ogni luogo collegato alla pagina corrispondente. I tre combattimenti hanno una battle map a parte,\ncon muri, porte e mostri nascosti: @UUID[Scene.tphCziIYrV1hoEJW]{L'Arena}, @UUID[Scene.HlS4hu1bEdHntbP8]{Cucina del Maniero}\ne @UUID[Scene.q2BZI2LYbEGniU2f]{Cappella di Hopkirk}.</p>\n<h2>Note per il GM</h2>\n<p>I nomi delle prove sono in italiano, con il nome inglese della scheda Nimble tra parentesi. Livelli dei Suoceri,\ndella Torta e degli Utensili sono indicativi: il pieghevole non li riporta.</p>\n<p><em>Testo: Finley Overland, Tyler Overland ed Evan Diaz. Arte: Goce Ilievski, Qatlas, Evan Diaz. Design: Evan Diaz.\n© 2025 Nimble Co. Traduzione italiana per uso personale.</em></p>\n"
+      "content": "\n<p><img src=\"modules/emerald-vow-it/assets/cover.png\" style=\"float:right;max-width:40%;margin-left:1em\" /></p>\n<p><em>Mandate all'aria il matrimonio perfetto in questa avventura fiabesca, ispirata al mondo delle fate,\nper eroi di <strong>livello 6</strong>!</em></p>\n<blockquote><p><strong>L'invito</strong></p><p><em>Carissimi amici e vicini di Hopkirk,<br/>siete cordialmente invitati all'unione di Merrin e Drayna! Venite a condividere canti, banchetti e allegria, perché la festa durerà finché ogni cuore non sarà colmo, ogni voce roca e ogni anima traboccante di felicità.<br/>Che la loro gioia non abbia mai fine!</em></p></blockquote>\n<p>Handout per i giocatori nel diario «Invito di Nozze (per i giocatori)»: @UUID[JournalEntry.1bq4rxsPHn37yx3E.JournalEntryPage.hrqE1BFlUh7LPPcC]{l'invito illustrato},\n@UUID[JournalEntry.1bq4rxsPHn37yx3E.JournalEntryPage.PIocR8aGsW1Z7YF8]{la buca delle lettere} del ponte levatoio e @UUID[JournalEntry.1bq4rxsPHn37yx3E.JournalEntryPage.efHq3pZVvf7D52D1]{la mappa di Hopkirk} senza segnaposto.\nCartello e mappa sono nascosti ai giocatori: mostrali con «Mostra ai giocatori» quando servono.</p>\n<h2>Agganci</h2>\n<ol>\n<li><strong>Una strana ricompensa.</strong> Dopo l'ultima avventura, insieme alla paga, gli eroi hanno ricevuto\nun @UUID[Item.14TwPiDkh73Afzmn]{Invito di Nozze} mai aperto.</li>\n<li><strong>A secco.</strong> Le merci di Hopkirk hanno smesso di arrivare. La locanda preferita degli eroi è a corto\ndi cibo e bevande: il proprietario chiede di rintracciare le consegne mancate, promettendo di dedicare loro un piatto\nal ritorno.</li>\n<li><strong>Consegna a caso.</strong> Un corvo sorvola il gruppo e lascia cadere un @UUID[Item.14TwPiDkh73Afzmn]{Invito di Nozze} tra le mani\ndi uno degli eroi.</li>\n</ol>\n<h2>Cosa sta succedendo?</h2>\n<p>L'incantevole villaggio di Hopkirk ha esultato quando i suoi Merrin e Drayna si sono fidanzati. Quando è arrivata la\nfamiglia fatata di Drayna, gli abitanti hanno accolto volentieri la promessa del «matrimonio perfetto!».</p>\n<p>All'inizio è stato delizioso: musica per le strade, tavole traboccanti di cibo, risate giorno e notte. Ma i giorni\nsono diventati settimane, e la festa non è mai finita. Il sonno è stato bandito, i campi abbandonati, i bambini vagano\nstorditi tra dolci e canzoni.</p>\n<p>I suoceri si sono impadroniti del matrimonio con voti tutti loro: un rituale per evocare la loro patrona, la\n<strong>Sposa di Smeraldo</strong>. Se verrà chiamata, legherà il mondo mortale al suo dominio: una festa senza fine in\ncui ogni istante è danza e delizia... finché la gioia non si consuma in frenesia, i corpi crollano per lo sfinimento e\nla realtà si sfilaccia sotto un'allegria incessante.</p>\n<p>Ora che i due sposi sono scomparsi e gli abitanti appassiscono sotto l'allegria soffocante degli ospiti fatati,\nuna cosa è chiara: <strong>qualcuno DEVE fermare questo matrimonio.</strong></p>\n<blockquote><p><strong>Nota per il GM: quanto tempo resta?</strong></p><p>Il pieghevole non dice perché il rituale non si sia ancora compiuto. Proposta: la Sposa varca il velo quando l'ultimo abitante crolla sfinito, perché il rito si nutre della loro allegria forzata. La resistenza di Lyra è ciò che la trattiene ancora, e le provviste non stregate bastano per pochi giorni. Se il gruppo perde tempo, mostra la Sposa sempre più nitida nella Cappella e gli abitanti che crollano per strada.</p></blockquote>\n<h2>Luoghi dell'avventura</h2>\n<p>Borgo Vuoto → Via Verde → Il Gatto Errante (e la Cantina) → Via Vecchia → L'Arena → Il Maniero → Cappella di Hopkirk.\nLa scena <strong>Hopkirk</strong> ha un segnaposto per ogni luogo collegato alla pagina corrispondente. I tre combattimenti hanno una battle map a parte,\ncon muri, porte e mostri nascosti: @UUID[Scene.tphCziIYrV1hoEJW]{L'Arena}, @UUID[Scene.HlS4hu1bEdHntbP8]{Cucina del Maniero}\ne @UUID[Scene.q2BZI2LYbEGniU2f]{Cappella di Hopkirk}.</p>\n<h2>Note per il GM</h2>\n<p>I nomi delle prove sono in italiano, con il nome inglese della scheda Nimble tra parentesi. Livelli dei Suoceri,\ndella Torta e degli Utensili sono indicativi: il pieghevole non li riporta.</p>\n<p><em>Testo: Finley Overland, Tyler Overland ed Evan Diaz. Arte: Goce Ilievski, Qatlas, Evan Diaz. Design: Evan Diaz.\n© 2025 Nimble Co. Traduzione italiana per uso personale.</em></p>\n"
      },
      "ownership": {
       "default": -1
@@ -19965,7 +19965,7 @@
      },
      "text": {
       "format": 1,
-      "content": "\n<blockquote><p><strong>Borgo Vuoto</strong></p><p><em>Fuori dalle palizzate del villaggio, fattorie deserte. Le porte pendono aperte, i carretti ingombrano la strada.</em></p></blockquote>\n<ul>\n<li>Un ponte levatoio sollevato blocca l'ingresso a Hopkirk. Al di là risuonano musica e acclamazioni.</li>\n<li>Il borgo sembra abbandonato. Inviti di nozze sparsi ovunque, infilati sotto le porte.</li>\n<li>Gli animali da fattoria girano liberi, raccogliendo decorazioni per i loro recinti e trascinando nastri.\nprova di <strong>Percezione</strong> (Perception) CD 12: tra i detriti ci sono dei @UUID[Item.fZFZFpp43gdzSKel]{gioielli (50 mo)}!</li>\n<li><strong>Ponte levatoio.</strong> Sopra c'è una buca delle lettere verde smeraldo con la scritta: «Solo invitati!»,\nche apre la sua «bocca». Si abbassa quando le si offre un @UUID[Item.14TwPiDkh73Afzmn]{invito}; gli eroi però possono\nanche scalare le mura o trovare qualsiasi altra soluzione creativa!</li>\n</ul>\n"
+      "content": "\n<blockquote><p><strong>Borgo Vuoto</strong></p><p><em>Fuori dalle palizzate del villaggio, fattorie deserte. Le porte pendono aperte, i carretti ingombrano la strada.</em></p></blockquote>\n<ul>\n<li>Un ponte levatoio sollevato blocca l'ingresso a Hopkirk. Al di là risuonano musica e acclamazioni.</li>\n<li>Il borgo sembra abbandonato. Inviti di nozze sparsi ovunque, infilati sotto le porte.</li>\n<li>Gli animali da fattoria girano liberi, raccogliendo decorazioni per i loro recinti e trascinando nastri.\nprova di <strong>Percezione</strong> (Perception) CD 12: tra i detriti ci sono dei @UUID[Item.fZFZFpp43gdzSKel]{gioielli (50 mo)}!</li>\n<li><strong>Ponte levatoio.</strong> Sopra c'è una buca delle lettere verde smeraldo con la scritta: «Solo invitati!»,\nche apre la sua «bocca» (handout: @UUID[JournalEntry.1bq4rxsPHn37yx3E.JournalEntryPage.PIocR8aGsW1Z7YF8]{la buca delle lettere}). Si abbassa quando le si offre un @UUID[Item.14TwPiDkh73Afzmn]{invito}; gli eroi però possono\nanche scalare le mura o trovare qualsiasi altra soluzione creativa!</li>\n</ul>\n"
      },
      "ownership": {
       "default": -1
@@ -20237,6 +20237,60 @@
      },
      "ownership": {
       "default": -1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "hrqE1BFlUh7LPPcC",
+     "name": "Invito illustrato",
+     "type": "image",
+     "sort": 150000,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "src": "modules/emerald-vow-it/assets/handout/invito-di-nozze.webp",
+     "image": {
+      "caption": "L'invito alle nozze di Merrin e Drayna"
+     },
+     "ownership": {
+      "default": -1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "PIocR8aGsW1Z7YF8",
+     "name": "La buca delle lettere",
+     "type": "image",
+     "sort": 300000,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "src": "modules/emerald-vow-it/assets/handout/cartello-ponte-levatoio.webp",
+     "image": {
+      "caption": "Sopra il ponte levatoio del Maniero"
+     },
+     "ownership": {
+      "default": 0
+     },
+     "flags": {}
+    },
+    {
+     "_id": "efHq3pZVvf7D52D1",
+     "name": "Mappa di Hopkirk",
+     "type": "image",
+     "sort": 400000,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "src": "modules/emerald-vow-it/assets/hopkirk-map.png",
+     "image": {
+      "caption": "Il villaggio di Hopkirk"
+     },
+     "ownership": {
+      "default": 0
      },
      "flags": {}
     }
