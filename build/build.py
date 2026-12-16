@@ -164,6 +164,38 @@ for p in pregens:
         if it["img"].startswith("icons/"): icon(it["img"])  # le icone systems/nimble/... le controlla il sistema
 actors = actors + pregens
 
+# ---------------------------------------------------------------- PNG (schede semplici: il pieghevole non dà statistiche)
+NPC_FOLDER = did("folderPNG")
+folders.append({"_id": NPC_FOLDER, "name": "Personaggi non giocanti", "type": "Actor", "color": "#7a7f87",
+                "sorting": "a", "folder": F["Actor"], "sort": 0, "flags": {}})
+NPCS = [  # nome, ritratto, tipo, livello, PF, disposizione (1 amico, 0 neutrale), descrizione
+    ("Merrin", "png-merrin", "Umanoide", "1", 10, 1, "Lo sposo. Congelato nella Cappella; una volta libero si ribella ai Suoceri."),
+    ("Drayna", "png-drayna", "Umanoide (mezza fata)", "1", 10, 1,
+     "La sposa, mezza fata (pelle ambrata, occhi castani). Congelata nella Cappella; una volta libera si ribella ai Suoceri."),
+    ("Lyra", "png-lyra", "Umanoide", "1", 12, 1, "Oste del Gatto Errante, anima della resistenza."),
+    ("Tafeo", "png-tafeo", "Umanoide", "1", 10, 1, "Bardo al Gatto Errante: canta una canzone che non sa di conoscere."),
+    ("La madre dello sposo", "png-madre-dello-sposo", "Umanoide", "1", 10, 0,
+     "Madre di Merrin, in Cantina. Convinta (a torto) che Drayna abbia stregato il figlio."),
+    ("Tarwin", "png-tarwin", "Umanoide", "3", 28, 1,
+     "Ranger, salvato all'Arena; guida gli eroi attraverso il Labirinto di Rovi. Cerca la sorellastra Arla."),
+    ("Arla", "png-arla", "Umanoide", "1", 10, 1,
+     "Apprendista fornaia, rinchiusa nella dispensa della Cucina. Sorellastra di Tarwin, figlia di Pampo."),
+    ("Pampo", "png-pampo", "Umanoide", "2", 18, 1,
+     "Fabbro, padre di Arla; ha forgiato le sbarre e gli anelli runici. Rinchiuso nella Stanza degli Ospiti."),
+    ("Sandals", "png-sandals", "Umanoide", "1", 10, 1, "Calzolaio ambulante, incontrato in viaggio. Lascia le scarpe nella buca delle lettere del ponte levatoio e riceve in cambio monete fatate."),
+]
+TARWIN_BOW = feature("Tarwin", "Arco Lungo.", "<p>(Gittata 12) <strong>1d8+3</strong> danni perforanti. "
+                     "<em>Statistica indicativa, non nel pieghevole.</em></p>", "icons/weapons/bows/longbow-recurve.webp",
+                     "action", ("1d8+3", "piercing"), "range", 12)
+npcs = []
+for name, por, ctype, level, hp, disp, desc in NPCS:
+    a = actor(name, "npc", level, hp, "medium", "none", ctype, [TARWIN_BOW] if name == "Tarwin" else [],
+              f"{A}/token/{por}.svg", f"<p>{desc}</p><p><em>Scheda semplice: livello e PF indicativi.</em></p>",
+              folder=NPC_FOLDER)
+    a["prototypeToken"]["disposition"] = disp
+    npcs.append(a)
+actors = actors + npcs
+
 # ---------------------------------------------------------------- oggetti
 I = F["Item"]
 items = [
@@ -565,16 +597,16 @@ portatore non fallisce un tiro. <em>(L'Arena.)</em></li>
 POR = lambda f: f'<img src="{A}/token/{f}.svg" width="56" height="56" style="vertical-align:middle;border:none;margin:2px 6px 2px 0" />'
 P.append(("Personaggi", f"""
 <ul style="list-style:none;padding-left:0">
-<li>{POR("png-merrin")}{POR("png-drayna")}<strong>Merrin e Drayna</strong>: i fidanzati. Drayna è mezza fata (pelle ambrata, occhi castani). Congelati nella
+<li>{POR("png-merrin")}{POR("png-drayna")}<strong>{ACT("Merrin")} e {ACT("Drayna")}</strong>: i fidanzati. Drayna è mezza fata (pelle ambrata, occhi castani). Congelati nella
 Cappella; una volta liberi si ribellano ai Suoceri.</li>
 <li>{POR("zia-fatata")}{POR("zio-fatato")}<strong>{ACT(IN)} e {ACT(UN)}</strong>: i parenti fatati di Drayna, sacerdoti della Sposa di Smeraldo.</li>
-<li>{POR("png-lyra")}<strong>Lyra</strong>: oste del Gatto Errante, anima della resistenza.</li>
-<li>{POR("png-tafeo")}<strong>Tafeo</strong>: bardo, canta una canzone che non sa di conoscere.</li>
-<li>{POR("png-madre-dello-sposo")}<strong>La madre dello sposo</strong>: in Cantina, convinta (a torto) che Drayna abbia stregato il figlio.</li>
-<li>{POR("png-tarwin")}<strong>Tarwin</strong>: ranger, salvato all'Arena; guida attraverso il Labirinto di Rovi. Cerca la sorellastra Arla.</li>
-<li>{POR("png-arla")}<strong>Arla</strong>: apprendista fornaia, rinchiusa nella dispensa; sorellastra di Tarwin, figlia di Pampo.</li>
-<li>{POR("png-pampo")}<strong>Pampo</strong>: fabbro, padre di Arla; ha forgiato le sbarre e gli anelli runici.</li>
-<li>{POR("png-sandals")}<strong>Sandals</strong>: calzolaio ambulante, incontrato in viaggio.</li>
+<li>{POR("png-lyra")}<strong>{ACT('Lyra')}</strong>: oste del Gatto Errante, anima della resistenza.</li>
+<li>{POR("png-tafeo")}<strong>{ACT('Tafeo')}</strong>: bardo, canta una canzone che non sa di conoscere.</li>
+<li>{POR("png-madre-dello-sposo")}<strong>{ACT('La madre dello sposo')}</strong>: in Cantina, convinta (a torto) che Drayna abbia stregato il figlio.</li>
+<li>{POR("png-tarwin")}<strong>{ACT('Tarwin')}</strong>: ranger, salvato all'Arena; guida attraverso il Labirinto di Rovi. Cerca la sorellastra Arla.</li>
+<li>{POR("png-arla")}<strong>{ACT('Arla')}</strong>: apprendista fornaia, rinchiusa nella dispensa; sorellastra di Tarwin, figlia di Pampo.</li>
+<li>{POR("png-pampo")}<strong>{ACT('Pampo')}</strong>: fabbro, padre di Arla; ha forgiato le sbarre e gli anelli runici.</li>
+<li>{POR("png-sandals")}<strong>{ACT('Sandals')}</strong>: calzolaio ambulante, incontrato in viaggio.</li>
 </ul>
 """))
 
@@ -690,7 +722,7 @@ adventure = {"_id": did("adventure"), "name": "Il Voto di Smeraldo", "img": f"{A
              "description": "<p>Mandate all'aria il matrimonio perfetto! A Hopkirk la festa di nozze di Merrin e Drayna "
                             "non finisce mai, e i parenti fatati della sposa stanno evocando la Sposa di Smeraldo.</p>"
                             "<p>Contiene: diario dell'avventura in italiano, mappa di Hopkirk con segnaposto, battle map di Arena, Cucina e Cappella con luci, musica e suoni ambientali, 5 mostri, "
-                            "4 personaggi pregenerati di livello 6, 10 oggetti, 2 tabelle casuali e handout illustrati per i giocatori.</p>",
+                            "4 personaggi pregenerati di livello 6, 9 PNG, 10 oggetti, 2 tabelle casuali e handout illustrati per i giocatori.</p>",
              "actors": actors, "items": items, "journal": journal, "scenes": scenes, "tables": tables,
              "folders": folders, "combats": [], "macros": [], "cards": [], "playlists": playlists,
              "folder": None, "sort": 0, "flags": {}}
@@ -698,9 +730,9 @@ adventure = {"_id": did("adventure"), "name": "Il Voto di Smeraldo", "img": f"{A
 manifest = {"id": MOD, "title": "Il Voto di Smeraldo (Nimble, ITA)",
             "description": "<p>The Emerald Vow, avventura one-shot per Nimble 2E, tradotta in italiano: "
                            "diario, mappa, mostri, tesori e tabelle.</p>",
-            "version": "1.2.0",
+            "version": "1.2.1",
             "manifest": "https://raw.githubusercontent.com/digennarot/emerald-vow-it/main/emerald-vow-it/module.json",
-            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.2.0/emerald-vow-it-1.2.0.zip",
+            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.2.1/emerald-vow-it-1.2.1.zip",
             "compatibility": {"minimum": "14", "verified": "14.370"},
             "authors": [{"name": "Conversione personale"}],
             "languages": [], "esmodules": [],
