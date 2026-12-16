@@ -3,7 +3,7 @@
  "name": "Il Voto di Smeraldo",
  "img": "modules/emerald-vow-it/assets/cover.png",
  "caption": "Un'avventura fiabesca per eroi di livello 6",
- "description": "<p>Mandate all'aria il matrimonio perfetto! A Hopkirk la festa di nozze di Merrin e Drayna non finisce mai, e i parenti fatati della sposa stanno evocando la Sposa di Smeraldo.</p><p>Contiene: diario dell'avventura in italiano, mappa di Hopkirk con segnaposto, battle map di Arena, Cucina e Cappella con luci e musica, 5 mostri, 4 personaggi pregenerati di livello 6, 10 oggetti, 2 tabelle casuali e un handout per i giocatori.</p>",
+ "description": "<p>Mandate all'aria il matrimonio perfetto! A Hopkirk la festa di nozze di Merrin e Drayna non finisce mai, e i parenti fatati della sposa stanno evocando la Sposa di Smeraldo.</p><p>Contiene: diario dell'avventura in italiano, mappa di Hopkirk con segnaposto, battle map di Arena, Cucina e Cappella con luci, musica e suoni ambientali, 5 mostri, 4 personaggi pregenerati di livello 6, 10 oggetti, 2 tabelle casuali e un handout per i giocatori.</p>",
  "actors": [
   {
    "_id": "4VBYyFUDrYVkmJY5",
@@ -20502,7 +20502,47 @@
    "lights": [],
    "flags": {},
    "playlist": "5b5UjK3VmbqNsLiv",
-   "playlistSound": "MwQN4AiRW9mByiB1"
+   "playlistSound": "MwQN4AiRW9mByiB1",
+   "sounds": [
+    {
+     "_id": "AobouhXxWdtBk3ik",
+     "name": "Mercato",
+     "x": 4560,
+     "y": 5340,
+     "elevation": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "radius": 60,
+     "path": "modules/emerald-vow-it/assets/suoni/mercato.ogg",
+     "repeat": true,
+     "volume": 0.3,
+     "walls": true,
+     "easing": true,
+     "hidden": false,
+     "locked": false,
+     "flags": {}
+    },
+    {
+     "_id": "t4jav1XNP5xGIzYs",
+     "name": "Folla",
+     "x": 4740,
+     "y": 3000,
+     "elevation": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "radius": 50,
+     "path": "modules/emerald-vow-it/assets/suoni/folla.ogg",
+     "repeat": true,
+     "volume": 0.3,
+     "walls": true,
+     "easing": true,
+     "hidden": false,
+     "locked": false,
+     "flags": {}
+    }
+   ]
   },
   {
    "_id": "HlS4hu1bEdHntbP8",
@@ -21477,7 +21517,66 @@
    ],
    "flags": {},
    "playlist": "5b5UjK3VmbqNsLiv",
-   "playlistSound": "wKmXoWGqimL7KSvQ"
+   "playlistSound": "wKmXoWGqimL7KSvQ",
+   "sounds": [
+    {
+     "_id": "KXqiC0y7kSJ6y9WP",
+     "name": "Fuoco",
+     "x": 1400,
+     "y": 689,
+     "elevation": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "radius": 20,
+     "path": "modules/emerald-vow-it/assets/suoni/fuoco.ogg",
+     "repeat": true,
+     "volume": 0.4,
+     "walls": true,
+     "easing": true,
+     "hidden": false,
+     "locked": false,
+     "flags": {}
+    },
+    {
+     "_id": "zjjiiXOIN1UjYoyi",
+     "name": "Fuoco",
+     "x": 211,
+     "y": 1611,
+     "elevation": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "radius": 20,
+     "path": "modules/emerald-vow-it/assets/suoni/fuoco.ogg",
+     "repeat": true,
+     "volume": 0.4,
+     "walls": true,
+     "easing": true,
+     "hidden": false,
+     "locked": false,
+     "flags": {}
+    },
+    {
+     "_id": "kfvA6NRSrmSkfhOz",
+     "name": "Pentola",
+     "x": 260,
+     "y": 1611,
+     "elevation": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "radius": 15,
+     "path": "modules/emerald-vow-it/assets/suoni/pentola.ogg",
+     "repeat": true,
+     "volume": 0.3,
+     "walls": true,
+     "easing": true,
+     "hidden": false,
+     "locked": false,
+     "flags": {}
+    }
+   ]
   },
   {
    "_id": "q2BZI2LYbEGniU2f",
@@ -22511,7 +22610,104 @@
    ],
    "flags": {},
    "playlist": "5b5UjK3VmbqNsLiv",
-   "playlistSound": "iUYx6OJWM6kvP8TD"
+   "playlistSound": "iUYx6OJWM6kvP8TD",
+   "sounds": [
+    {
+     "_id": "f523LDjjqiiAmJQw",
+     "name": "Grilli",
+     "x": 300,
+     "y": 300,
+     "elevation": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "radius": 50,
+     "path": "modules/emerald-vow-it/assets/suoni/grilli.ogg",
+     "repeat": true,
+     "volume": 0.3,
+     "walls": true,
+     "easing": true,
+     "hidden": false,
+     "locked": false,
+     "flags": {}
+    },
+    {
+     "_id": "BeT8g9LDmOhXwmZS",
+     "name": "Grilli",
+     "x": 1700,
+     "y": 250,
+     "elevation": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "radius": 50,
+     "path": "modules/emerald-vow-it/assets/suoni/grilli.ogg",
+     "repeat": true,
+     "volume": 0.3,
+     "walls": true,
+     "easing": true,
+     "hidden": false,
+     "locked": false,
+     "flags": {}
+    },
+    {
+     "_id": "qmGgwnv57E2lmKue",
+     "name": "Grilli",
+     "x": 300,
+     "y": 1200,
+     "elevation": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "radius": 50,
+     "path": "modules/emerald-vow-it/assets/suoni/grilli.ogg",
+     "repeat": true,
+     "volume": 0.3,
+     "walls": true,
+     "easing": true,
+     "hidden": false,
+     "locked": false,
+     "flags": {}
+    },
+    {
+     "_id": "Y2qtqfNaonqtlDMw",
+     "name": "Grilli",
+     "x": 1700,
+     "y": 1250,
+     "elevation": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "radius": 50,
+     "path": "modules/emerald-vow-it/assets/suoni/grilli.ogg",
+     "repeat": true,
+     "volume": 0.3,
+     "walls": true,
+     "easing": true,
+     "hidden": false,
+     "locked": false,
+     "flags": {}
+    },
+    {
+     "_id": "ur4esUkk84LleoGG",
+     "name": "Allocchi",
+     "x": 240,
+     "y": 360,
+     "elevation": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "radius": 60,
+     "path": "modules/emerald-vow-it/assets/suoni/allocchi.ogg",
+     "repeat": true,
+     "volume": 0.3,
+     "walls": true,
+     "easing": true,
+     "hidden": false,
+     "locked": false,
+     "flags": {}
+    }
+   ]
   },
   {
    "_id": "tphCziIYrV1hoEJW",
@@ -25177,7 +25373,28 @@
    ],
    "flags": {},
    "playlist": "5b5UjK3VmbqNsLiv",
-   "playlistSound": "5kJbXkCkP1QPk8ic"
+   "playlistSound": "5kJbXkCkP1QPk8ic",
+   "sounds": [
+    {
+     "_id": "VqMnITXtvf7CJl6b",
+     "name": "Folla",
+     "x": 3200,
+     "y": 3200,
+     "elevation": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "radius": 140,
+     "path": "modules/emerald-vow-it/assets/suoni/folla.ogg",
+     "repeat": true,
+     "volume": 0.35,
+     "walls": false,
+     "easing": true,
+     "hidden": false,
+     "locked": false,
+     "flags": {}
+    }
+   ]
   }
  ],
  "tables": [
