@@ -3,7 +3,7 @@
  "name": "Il Voto di Smeraldo",
  "img": "modules/emerald-vow-it/assets/cover.png",
  "caption": "Un'avventura fiabesca per eroi di livello 6",
- "description": "<p>Mandate all'aria il matrimonio perfetto! A Hopkirk la festa di nozze di Merrin e Drayna non finisce mai, e i parenti fatati della sposa stanno evocando la Sposa di Smeraldo.</p><p>Contiene: diario dell'avventura in italiano, mappa di Hopkirk con segnaposto, battle map di Cucina e Cappella, 5 mostri, 4 personaggi pregenerati di livello 6, 10 oggetti, 2 tabelle casuali e un handout per i giocatori.</p>",
+ "description": "<p>Mandate all'aria il matrimonio perfetto! A Hopkirk la festa di nozze di Merrin e Drayna non finisce mai, e i parenti fatati della sposa stanno evocando la Sposa di Smeraldo.</p><p>Contiene: diario dell'avventura in italiano, mappa di Hopkirk con segnaposto, battle map di Arena, Cucina e Cappella con luci e musica, 5 mostri, 4 personaggi pregenerati di livello 6, 10 oggetti, 2 tabelle casuali e un handout per i giocatori.</p>",
  "actors": [
   {
    "_id": "4VBYyFUDrYVkmJY5",
@@ -20500,7 +20500,9 @@
    "tokens": [],
    "walls": [],
    "lights": [],
-   "flags": {}
+   "flags": {},
+   "playlist": "5b5UjK3VmbqNsLiv",
+   "playlistSound": "MwQN4AiRW9mByiB1"
   },
   {
    "_id": "HlS4hu1bEdHntbP8",
@@ -21473,7 +21475,9 @@
      }
     }
    ],
-   "flags": {}
+   "flags": {},
+   "playlist": "5b5UjK3VmbqNsLiv",
+   "playlistSound": "wKmXoWGqimL7KSvQ"
   },
   {
    "_id": "q2BZI2LYbEGniU2f",
@@ -22505,7 +22509,9 @@
      }
     }
    ],
-   "flags": {}
+   "flags": {},
+   "playlist": "5b5UjK3VmbqNsLiv",
+   "playlistSound": "iUYx6OJWM6kvP8TD"
   },
   {
    "_id": "tphCziIYrV1hoEJW",
@@ -25169,7 +25175,9 @@
      }
     }
    ],
-   "flags": {}
+   "flags": {},
+   "playlist": "5b5UjK3VmbqNsLiv",
+   "playlistSound": "5kJbXkCkP1QPk8ic"
   }
  ],
  "tables": [
@@ -25394,6 +25402,16 @@
    "flags": {}
   },
   {
+   "_id": "eB6CEIdeycZDOkgo",
+   "name": "Il Voto di Smeraldo",
+   "type": "Playlist",
+   "color": "#1f6b4f",
+   "sorting": "a",
+   "folder": null,
+   "sort": 0,
+   "flags": {}
+  },
+  {
    "_id": "uPU1WX4yWd2uSR91",
    "name": "Personaggi pregenerati",
    "type": "Actor",
@@ -25407,7 +25425,62 @@
  "combats": [],
  "macros": [],
  "cards": [],
- "playlists": [],
+ "playlists": [
+  {
+   "_id": "5b5UjK3VmbqNsLiv",
+   "name": "Il Voto di Smeraldo",
+   "folder": "eB6CEIdeycZDOkgo",
+   "mode": 0,
+   "channel": "music",
+   "fade": 2000,
+   "sorting": "m",
+   "sort": 0,
+   "sounds": [
+    {
+     "_id": "MwQN4AiRW9mByiB1",
+     "name": "Folk Round",
+     "path": "modules/emerald-vow-it/assets/musica/folk-round.mp3",
+     "repeat": true,
+     "volume": 0.5,
+     "sort": 0,
+     "description": "\"Folk Round\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License",
+     "flags": {}
+    },
+    {
+     "_id": "5kJbXkCkP1QPk8ic",
+     "name": "Five Armies",
+     "path": "modules/emerald-vow-it/assets/musica/five-armies.mp3",
+     "repeat": true,
+     "volume": 0.5,
+     "sort": 1,
+     "description": "\"Five Armies\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License",
+     "flags": {}
+    },
+    {
+     "_id": "wKmXoWGqimL7KSvQ",
+     "name": "Monkeys Spinning Monkeys",
+     "path": "modules/emerald-vow-it/assets/musica/monkeys-spinning-monkeys.mp3",
+     "repeat": true,
+     "volume": 0.5,
+     "sort": 2,
+     "description": "\"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License",
+     "flags": {}
+    },
+    {
+     "_id": "iUYx6OJWM6kvP8TD",
+     "name": "Midnight Tale",
+     "path": "modules/emerald-vow-it/assets/musica/midnight-tale.mp3",
+     "repeat": true,
+     "volume": 0.5,
+     "sort": 3,
+     "description": "\"Midnight Tale\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License",
+     "flags": {}
+    }
+   ],
+   "flags": {},
+   "description": "Musica di Kevin MacLeod (incompetech.com), licenza CC BY 4.0."
+  }
+ ],
  "folder": null,
  "sort": 0,
  "flags": {}

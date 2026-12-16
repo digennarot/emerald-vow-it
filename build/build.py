@@ -81,7 +81,7 @@ def uuid(kind, name, label=None):
     return f"@UUID[{kind}.{did(pre + name)}]{{{label or name}}}"
 
 # ---------------------------------------------------------------- cartelle
-F = {k: did("folder" + k) for k in ("Actor", "Item", "JournalEntry", "Scene", "RollTable")}
+F = {k: did("folder" + k) for k in ("Actor", "Item", "JournalEntry", "Scene", "RollTable", "Playlist")}
 FOLDER_NAME = "Il Voto di Smeraldo"
 folders = [{"_id": F[t], "name": FOLDER_NAME, "type": t, "color": "#1f6b4f", "sorting": "a",
             "folder": None, "sort": 0, "flags": {}} for t in F]
@@ -643,23 +643,37 @@ for m in MAPS:
                         [light(m["key"], i, *l) for i, l in enumerate(m["lights"])], m["darkness"]))
 
 
+# ---------------------------------------------------------------- musica (Kevin MacLeod, CC BY 4.0: va citato)
+MUSIC = {"hopkirk": ("Folk Round", "folk-round.mp3"), "arena": ("Five Armies", "five-armies.mp3"),
+         "cucina": ("Monkeys Spinning Monkeys", "monkeys-spinning-monkeys.mp3"), "cappella": ("Midnight Tale", "midnight-tale.mp3")}
+PL = did("playlist")
+sounds = [{"_id": did("sound" + key), "name": title, "path": f"{A}/musica/{f}", "repeat": True, "volume": 0.5, "sort": i,
+           "description": f'"{title}" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License',
+           "flags": {}} for i, (key, (title, f)) in enumerate(MUSIC.items())]
+playlists = [{"_id": PL, "name": "Il Voto di Smeraldo", "folder": F["Playlist"], "mode": 0, "channel": "music", "fade": 2000,
+              "sorting": "m", "sort": 0, "sounds": sounds, "flags": {},
+              "description": "Musica di Kevin MacLeod (incompetech.com), licenza CC BY 4.0."}]
+for sc in scenes:  # attivando la scena parte il suo brano
+    key = next(k for k in MUSIC if sc["_id"] == did("scene-" + k))
+    sc["playlist"], sc["playlistSound"] = PL, did("sound" + key)
+
 # ---------------------------------------------------------------- adventure + manifest
 adventure = {"_id": did("adventure"), "name": "Il Voto di Smeraldo", "img": f"{A}/cover.png",
              "caption": "Un'avventura fiabesca per eroi di livello 6",
              "description": "<p>Mandate all'aria il matrimonio perfetto! A Hopkirk la festa di nozze di Merrin e Drayna "
                             "non finisce mai, e i parenti fatati della sposa stanno evocando la Sposa di Smeraldo.</p>"
-                            "<p>Contiene: diario dell'avventura in italiano, mappa di Hopkirk con segnaposto, battle map di Cucina e Cappella, 5 mostri, "
+                            "<p>Contiene: diario dell'avventura in italiano, mappa di Hopkirk con segnaposto, battle map di Arena, Cucina e Cappella con luci e musica, 5 mostri, "
                             "4 personaggi pregenerati di livello 6, 10 oggetti, 2 tabelle casuali e un handout per i giocatori.</p>",
              "actors": actors, "items": items, "journal": journal, "scenes": scenes, "tables": tables,
-             "folders": folders, "combats": [], "macros": [], "cards": [], "playlists": [],
+             "folders": folders, "combats": [], "macros": [], "cards": [], "playlists": playlists,
              "folder": None, "sort": 0, "flags": {}}
 
 manifest = {"id": MOD, "title": "Il Voto di Smeraldo (Nimble, ITA)",
             "description": "<p>The Emerald Vow, avventura one-shot per Nimble 2E, tradotta in italiano: "
                            "diario, mappa, mostri, tesori e tabelle.</p>",
-            "version": "1.1.4",
+            "version": "1.1.5",
             "manifest": "https://raw.githubusercontent.com/digennarot/emerald-vow-it/main/emerald-vow-it/module.json",
-            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.1.4/emerald-vow-it-1.1.4.zip",
+            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.1.5/emerald-vow-it-1.1.5.zip",
             "compatibility": {"minimum": "14", "verified": "14.370"},
             "authors": [{"name": "Conversione personale"}],
             "languages": [], "esmodules": [],
@@ -672,13 +686,16 @@ manifest = {"id": MOD, "title": "Il Voto di Smeraldo (Nimble, ITA)",
 # ---------------------------------------------------------------- verifiche e scrittura
 missing = [p for p in used_icons if not (ICONS / p).exists()]
 assert not missing, f"icone mancanti: {missing}"
-ids = [d["_id"] for d in actors + items + journal + scenes + tables + folders]
+ids = [d["_id"] for d in actors + items + journal + scenes + tables + folders + playlists + sounds]
 assert len(ids) == len(set(ids)), "id duplicati"
 assert all(n in PG for n, *_ in pins)
 
 (OUT / "assets").mkdir(parents=True, exist_ok=True)
 (OUT / "src").mkdir(exist_ok=True)
 shutil.copy(IMG / "cover.png", OUT / "assets" / "cover.png")
+(OUT / "assets" / "musica").mkdir(exist_ok=True)
+for _, f in MUSIC.values():
+    shutil.copy(Path(__file__).parent / "musica" / f, OUT / "assets" / "musica" / f)
 shutil.copy(IMG / "hopkirk-map.png", OUT / "assets" / "hopkirk-map.png")
 for m in MAPS:
     for f in m["files"]:
