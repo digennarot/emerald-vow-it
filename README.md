@@ -16,6 +16,7 @@ Il compendio Adventure `emerald-vow-it.avventura` contiene:
 - la mappa di Hopkirk, con 11 segnaposto collegati al diario;
 - tre battle map con muri, porte, luci e mostri nascosti: l'Arena (colosseo di *Arena — Colosseum Battlemap Set* di THET1ME, sera e notte), la Cucina del Maniero (sala da pranzo, cucina e dispensa ritagliate dal piano terra di *Blackbriar Manor* di Dread Maps) e la Cappella di Hopkirk (mappa *Cursed Chapel* in 6 varianti: notte con lanterne, giorno, notte, notte con fuochi fatui, neve, neve di notte);
 - una playlist "Il Voto di Smeraldo" con un brano per scena, che parte da solo quando attivi la scena;
+- suoni ambientali posizionati: mercato e folla a Hopkirk, folla nell'Arena, fuoco e pentola in Cucina, grilli e allocchi attorno alla Cappella;
 - 5 mostri: la Zia e lo Zio Fatati, la Fata, la Fata Burlona, la Torta Stregata e l'Utensile Stregato;
 - 4 personaggi pregenerati di livello 6: Brunna (Giuramentata), Ilvenor (Maga), Pip (Baro) e Tobia (Tessicanto);
 - 10 oggetti e 2 tabelle casuali.
@@ -31,6 +32,7 @@ Il compendio Adventure `emerald-vow-it.avventura` contiene:
   - `cursed-chapel-*.jpg`: *Cursed Chapel*; autore e licenza non indicati nel PDF di origine.
   - `arena-sera.png`, `arena-notte.png`: livello superiore del colosseo di *Arena — Colosseum Battlemap Set* di [THET1ME](https://thet1me.itch.io/arena-battlemaps), gratis su itch.io; licenza: uso libero al tavolo, in streaming e nelle avventure pubblicate, vietato rivendere i file.
 - `build/musica/`: i brani della playlist, di Kevin MacLeod ([incompetech.com](https://incompetech.com)), licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): *Folk Round* (Hopkirk), *Five Armies* (Arena), *Monkeys Spinning Monkeys* (Cucina), *Midnight Tale* (Cappella).
+- `build/suoni/`: suoni ambientali di Joseph Sardin, [BigSoundBank.com](https://bigsoundbank.com), licenza CC0: *Outdoor Market #1*, *Crowd of 50-60 People #1*, *Fireplace #2*, *Big broth in a pot*, *Nocturnal insect #2*, *Tawny Owls*.
 - `build/pack.cjs`: compila il pacchetto LevelDB.
   - Uso: `node build/pack.cjs emerald-vow-it "<app Foundry>"`
   - Se esiste già `packs/avventura`, cancellalo prima di lanciarlo.

@@ -653,16 +653,27 @@ sounds = [{"_id": did("sound" + key), "name": title, "path": f"{A}/musica/{f}", 
 playlists = [{"_id": PL, "name": "Il Voto di Smeraldo", "folder": F["Playlist"], "mode": 0, "channel": "music", "fade": 2000,
               "sorting": "m", "sort": 0, "sounds": sounds, "flags": {},
               "description": "Musica di Kevin MacLeod (incompetech.com), licenza CC BY 4.0."}]
+# suoni ambientali (BigSoundBank, CC0): (file, x, y in px di scena, raggio in ft, volume, attenuati dai muri)
+SFX = {"hopkirk": [("mercato.ogg", 760 * S, 890 * S, 60, 0.3, True), ("folla.ogg", 790 * S, 500 * S, 50, 0.3, True)],
+       "arena": [("folla.ogg", 3200, 3200, 140, 0.35, False)],  # copre tutta l'arena, torre compresa
+       "cucina": [("fuoco.ogg", 1400, 689, 20, 0.4, True), ("fuoco.ogg", 211, 1611, 20, 0.4, True),
+                  ("pentola.ogg", 260, 1611, 15, 0.3, True)],
+       "cappella": [("grilli.ogg", x, y, 50, 0.3, True) for x, y in ((300, 300), (1700, 250), (300, 1200), (1700, 1250))] +
+                   [("allocchi.ogg", 240, 360, 60, 0.3, True)]}
 for sc in scenes:  # attivando la scena parte il suo brano
     key = next(k for k in MUSIC if sc["_id"] == did("scene-" + k))
     sc["playlist"], sc["playlistSound"] = PL, did("sound" + key)
+    sc["sounds"] = [{"_id": did(f"amb{key}{i}"), "name": f[:-4].capitalize(), "x": x, "y": y, "elevation": 0, "levels": [LV],
+                     "radius": r, "path": f"{A}/suoni/{f}", "repeat": True, "volume": v, "walls": w, "easing": True,
+                     "hidden": False, "locked": False, "flags": {}} for i, (f, x, y, r, v, w) in enumerate(SFX[key])]
+    assert all(0 <= a["x"] <= sc["width"] and 0 <= a["y"] <= sc["height"] for a in sc["sounds"]), key
 
 # ---------------------------------------------------------------- adventure + manifest
 adventure = {"_id": did("adventure"), "name": "Il Voto di Smeraldo", "img": f"{A}/cover.png",
              "caption": "Un'avventura fiabesca per eroi di livello 6",
              "description": "<p>Mandate all'aria il matrimonio perfetto! A Hopkirk la festa di nozze di Merrin e Drayna "
                             "non finisce mai, e i parenti fatati della sposa stanno evocando la Sposa di Smeraldo.</p>"
-                            "<p>Contiene: diario dell'avventura in italiano, mappa di Hopkirk con segnaposto, battle map di Arena, Cucina e Cappella con luci e musica, 5 mostri, "
+                            "<p>Contiene: diario dell'avventura in italiano, mappa di Hopkirk con segnaposto, battle map di Arena, Cucina e Cappella con luci, musica e suoni ambientali, 5 mostri, "
                             "4 personaggi pregenerati di livello 6, 10 oggetti, 2 tabelle casuali e un handout per i giocatori.</p>",
              "actors": actors, "items": items, "journal": journal, "scenes": scenes, "tables": tables,
              "folders": folders, "combats": [], "macros": [], "cards": [], "playlists": playlists,
@@ -671,9 +682,9 @@ adventure = {"_id": did("adventure"), "name": "Il Voto di Smeraldo", "img": f"{A
 manifest = {"id": MOD, "title": "Il Voto di Smeraldo (Nimble, ITA)",
             "description": "<p>The Emerald Vow, avventura one-shot per Nimble 2E, tradotta in italiano: "
                            "diario, mappa, mostri, tesori e tabelle.</p>",
-            "version": "1.1.5",
+            "version": "1.1.6",
             "manifest": "https://raw.githubusercontent.com/digennarot/emerald-vow-it/main/emerald-vow-it/module.json",
-            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.1.5/emerald-vow-it-1.1.5.zip",
+            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.1.6/emerald-vow-it-1.1.6.zip",
             "compatibility": {"minimum": "14", "verified": "14.370"},
             "authors": [{"name": "Conversione personale"}],
             "languages": [], "esmodules": [],
@@ -696,6 +707,9 @@ shutil.copy(IMG / "cover.png", OUT / "assets" / "cover.png")
 (OUT / "assets" / "musica").mkdir(exist_ok=True)
 for _, f in MUSIC.values():
     shutil.copy(Path(__file__).parent / "musica" / f, OUT / "assets" / "musica" / f)
+(OUT / "assets" / "suoni").mkdir(exist_ok=True)
+for f in {f for v in SFX.values() for f, *_ in v}:
+    shutil.copy(Path(__file__).parent / "suoni" / f, OUT / "assets" / "suoni" / f)
 shutil.copy(IMG / "hopkirk-map.png", OUT / "assets" / "hopkirk-map.png")
 for m in MAPS:
     for f in m["files"]:
