@@ -3,7 +3,7 @@
  "name": "Il Voto di Smeraldo",
  "img": "modules/emerald-vow-it/assets/cover.png",
  "caption": "Un'avventura fiabesca per eroi di livello 6",
- "description": "<p>Mandate all'aria il matrimonio perfetto! A Hopkirk la festa di nozze di Merrin e Drayna non finisce mai, e i parenti fatati della sposa stanno evocando la Sposa di Smeraldo.</p><p>Contiene: diario dell'avventura in italiano, mappa di Hopkirk con segnaposto, battle map di Arena, Cucina e Cappella con luci, musica e suoni ambientali, 5 mostri, 4 personaggi pregenerati di livello 6, 10 oggetti, 2 tabelle casuali e handout illustrati per i giocatori.</p>",
+ "description": "<p>Mandate all'aria il matrimonio perfetto! A Hopkirk la festa di nozze di Merrin e Drayna non finisce mai, e i parenti fatati della sposa stanno evocando la Sposa di Smeraldo.</p><p>Contiene: diario dell'avventura in italiano, mappa di Hopkirk con segnaposto, battle map di Arena, Cucina e Cappella con luci, musica e suoni ambientali, 5 mostri, 4 personaggi pregenerati di livello 6, 9 PNG, 10 oggetti, 2 tabelle casuali e handout illustrati per i giocatori.</p>",
  "actors": [
   {
    "_id": "4VBYyFUDrYVkmJY5",
@@ -19157,6 +19157,713 @@
     "duplicateSource": null,
     "exportSource": null
    }
+  },
+  {
+   "_id": "I3XCNdemiN9BSvAf",
+   "name": "Merrin",
+   "type": "npc",
+   "img": "modules/emerald-vow-it/assets/token/png-merrin.svg",
+   "folder": "1lSKa2DcRG0g4oJZ",
+   "system": {
+    "attributes": {
+     "armor": "none",
+     "damageResistances": [],
+     "damageVulnerabilities": [],
+     "damageImmunities": [],
+     "sizeCategory": "medium",
+     "movement": {
+      "burrow": 0,
+      "climb": 0,
+      "fly": 0,
+      "swim": 0,
+      "walk": 6
+     },
+     "hp": {
+      "max": 10,
+      "temp": 0,
+      "value": 10
+     }
+    },
+    "description": "<p>Lo sposo. Congelato nella Cappella; una volta libero si ribella ai Suoceri.</p><p><em>Scheda semplice: livello e PF indicativi.</em></p>",
+    "details": {
+     "creatureType": "Umanoide",
+     "level": "1",
+     "isFlunky": false
+    },
+    "savingThrows": {
+     "strength": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "dexterity": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "intelligence": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "will": {
+      "defaultRollMode": 0,
+      "mod": 0
+     }
+    }
+   },
+   "items": [],
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "prototypeToken": {
+    "name": "Merrin",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+     "src": "modules/emerald-vow-it/assets/token/png-merrin.svg"
+    },
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+     "attribute": "attributes.hp"
+    }
+   }
+  },
+  {
+   "_id": "n7pX6DH7ZS7cJEOQ",
+   "name": "Drayna",
+   "type": "npc",
+   "img": "modules/emerald-vow-it/assets/token/png-drayna.svg",
+   "folder": "1lSKa2DcRG0g4oJZ",
+   "system": {
+    "attributes": {
+     "armor": "none",
+     "damageResistances": [],
+     "damageVulnerabilities": [],
+     "damageImmunities": [],
+     "sizeCategory": "medium",
+     "movement": {
+      "burrow": 0,
+      "climb": 0,
+      "fly": 0,
+      "swim": 0,
+      "walk": 6
+     },
+     "hp": {
+      "max": 10,
+      "temp": 0,
+      "value": 10
+     }
+    },
+    "description": "<p>La sposa, mezza fata (pelle ambrata, occhi castani). Congelata nella Cappella; una volta libera si ribella ai Suoceri.</p><p><em>Scheda semplice: livello e PF indicativi.</em></p>",
+    "details": {
+     "creatureType": "Umanoide (mezza fata)",
+     "level": "1",
+     "isFlunky": false
+    },
+    "savingThrows": {
+     "strength": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "dexterity": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "intelligence": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "will": {
+      "defaultRollMode": 0,
+      "mod": 0
+     }
+    }
+   },
+   "items": [],
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "prototypeToken": {
+    "name": "Drayna",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+     "src": "modules/emerald-vow-it/assets/token/png-drayna.svg"
+    },
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+     "attribute": "attributes.hp"
+    }
+   }
+  },
+  {
+   "_id": "PDQIIrNT69fIdyUa",
+   "name": "Lyra",
+   "type": "npc",
+   "img": "modules/emerald-vow-it/assets/token/png-lyra.svg",
+   "folder": "1lSKa2DcRG0g4oJZ",
+   "system": {
+    "attributes": {
+     "armor": "none",
+     "damageResistances": [],
+     "damageVulnerabilities": [],
+     "damageImmunities": [],
+     "sizeCategory": "medium",
+     "movement": {
+      "burrow": 0,
+      "climb": 0,
+      "fly": 0,
+      "swim": 0,
+      "walk": 6
+     },
+     "hp": {
+      "max": 12,
+      "temp": 0,
+      "value": 12
+     }
+    },
+    "description": "<p>Oste del Gatto Errante, anima della resistenza.</p><p><em>Scheda semplice: livello e PF indicativi.</em></p>",
+    "details": {
+     "creatureType": "Umanoide",
+     "level": "1",
+     "isFlunky": false
+    },
+    "savingThrows": {
+     "strength": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "dexterity": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "intelligence": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "will": {
+      "defaultRollMode": 0,
+      "mod": 0
+     }
+    }
+   },
+   "items": [],
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "prototypeToken": {
+    "name": "Lyra",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+     "src": "modules/emerald-vow-it/assets/token/png-lyra.svg"
+    },
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+     "attribute": "attributes.hp"
+    }
+   }
+  },
+  {
+   "_id": "lZgUG5q1J0FbM4vk",
+   "name": "Tafeo",
+   "type": "npc",
+   "img": "modules/emerald-vow-it/assets/token/png-tafeo.svg",
+   "folder": "1lSKa2DcRG0g4oJZ",
+   "system": {
+    "attributes": {
+     "armor": "none",
+     "damageResistances": [],
+     "damageVulnerabilities": [],
+     "damageImmunities": [],
+     "sizeCategory": "medium",
+     "movement": {
+      "burrow": 0,
+      "climb": 0,
+      "fly": 0,
+      "swim": 0,
+      "walk": 6
+     },
+     "hp": {
+      "max": 10,
+      "temp": 0,
+      "value": 10
+     }
+    },
+    "description": "<p>Bardo al Gatto Errante: canta una canzone che non sa di conoscere.</p><p><em>Scheda semplice: livello e PF indicativi.</em></p>",
+    "details": {
+     "creatureType": "Umanoide",
+     "level": "1",
+     "isFlunky": false
+    },
+    "savingThrows": {
+     "strength": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "dexterity": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "intelligence": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "will": {
+      "defaultRollMode": 0,
+      "mod": 0
+     }
+    }
+   },
+   "items": [],
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "prototypeToken": {
+    "name": "Tafeo",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+     "src": "modules/emerald-vow-it/assets/token/png-tafeo.svg"
+    },
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+     "attribute": "attributes.hp"
+    }
+   }
+  },
+  {
+   "_id": "mWcsZDHfxCJM2c4u",
+   "name": "La madre dello sposo",
+   "type": "npc",
+   "img": "modules/emerald-vow-it/assets/token/png-madre-dello-sposo.svg",
+   "folder": "1lSKa2DcRG0g4oJZ",
+   "system": {
+    "attributes": {
+     "armor": "none",
+     "damageResistances": [],
+     "damageVulnerabilities": [],
+     "damageImmunities": [],
+     "sizeCategory": "medium",
+     "movement": {
+      "burrow": 0,
+      "climb": 0,
+      "fly": 0,
+      "swim": 0,
+      "walk": 6
+     },
+     "hp": {
+      "max": 10,
+      "temp": 0,
+      "value": 10
+     }
+    },
+    "description": "<p>Madre di Merrin, in Cantina. Convinta (a torto) che Drayna abbia stregato il figlio.</p><p><em>Scheda semplice: livello e PF indicativi.</em></p>",
+    "details": {
+     "creatureType": "Umanoide",
+     "level": "1",
+     "isFlunky": false
+    },
+    "savingThrows": {
+     "strength": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "dexterity": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "intelligence": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "will": {
+      "defaultRollMode": 0,
+      "mod": 0
+     }
+    }
+   },
+   "items": [],
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "prototypeToken": {
+    "name": "La madre dello sposo",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+     "src": "modules/emerald-vow-it/assets/token/png-madre-dello-sposo.svg"
+    },
+    "disposition": 0,
+    "displayBars": 20,
+    "bar1": {
+     "attribute": "attributes.hp"
+    }
+   }
+  },
+  {
+   "_id": "Y5hsWKXdg75iAY9R",
+   "name": "Tarwin",
+   "type": "npc",
+   "img": "modules/emerald-vow-it/assets/token/png-tarwin.svg",
+   "folder": "1lSKa2DcRG0g4oJZ",
+   "system": {
+    "attributes": {
+     "armor": "none",
+     "damageResistances": [],
+     "damageVulnerabilities": [],
+     "damageImmunities": [],
+     "sizeCategory": "medium",
+     "movement": {
+      "burrow": 0,
+      "climb": 0,
+      "fly": 0,
+      "swim": 0,
+      "walk": 6
+     },
+     "hp": {
+      "max": 28,
+      "temp": 0,
+      "value": 28
+     }
+    },
+    "description": "<p>Ranger, salvato all'Arena; guida gli eroi attraverso il Labirinto di Rovi. Cerca la sorellastra Arla.</p><p><em>Scheda semplice: livello e PF indicativi.</em></p>",
+    "details": {
+     "creatureType": "Umanoide",
+     "level": "3",
+     "isFlunky": false
+    },
+    "savingThrows": {
+     "strength": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "dexterity": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "intelligence": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "will": {
+      "defaultRollMode": 0,
+      "mod": 0
+     }
+    }
+   },
+   "items": [
+    {
+     "_id": "WqUXHX5vua6T4KX4",
+     "name": "Arco Lungo.",
+     "type": "monsterFeature",
+     "img": "icons/weapons/bows/longbow-recurve.webp",
+     "system": {
+      "macro": "",
+      "identifier": "",
+      "rules": [],
+      "activation": {
+       "acquireTargetsFromTemplate": false,
+       "cost": {
+        "details": "",
+        "quantity": 1,
+        "type": "none",
+        "isReaction": false
+       },
+       "duration": {
+        "details": "",
+        "quantity": 1,
+        "type": "action"
+       },
+       "effects": [
+        {
+         "id": "ttDG2f105wYDsmFg",
+         "type": "damage",
+         "damageType": "piercing",
+         "formula": "1d8+3",
+         "parentContext": null,
+         "parentNode": null,
+         "canCrit": true,
+         "canMiss": true,
+         "on": {
+          "hit": [
+           {
+            "id": "WOwHzds8qOHi4g3x",
+            "type": "damageOutcome",
+            "outcome": "fullDamage",
+            "parentContext": "hit",
+            "parentNode": "ttDG2f105wYDsmFg"
+           }
+          ]
+         }
+        }
+       ],
+       "showDescription": true,
+       "targets": {
+        "count": 1,
+        "restrictions": "",
+        "attackType": "range",
+        "distance": 12
+       },
+       "template": {
+        "length": 1,
+        "radius": 1,
+        "shape": "",
+        "width": 1
+       }
+      },
+      "description": "<p>(Gittata 12) <strong>1d8+3</strong> danni perforanti. <em>Statistica indicativa, non nel pieghevole.</em></p>",
+      "subtype": "action"
+     },
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "flags": {}
+    }
+   ],
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "prototypeToken": {
+    "name": "Tarwin",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+     "src": "modules/emerald-vow-it/assets/token/png-tarwin.svg"
+    },
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+     "attribute": "attributes.hp"
+    }
+   }
+  },
+  {
+   "_id": "t3xUMfUa3y9OiUme",
+   "name": "Arla",
+   "type": "npc",
+   "img": "modules/emerald-vow-it/assets/token/png-arla.svg",
+   "folder": "1lSKa2DcRG0g4oJZ",
+   "system": {
+    "attributes": {
+     "armor": "none",
+     "damageResistances": [],
+     "damageVulnerabilities": [],
+     "damageImmunities": [],
+     "sizeCategory": "medium",
+     "movement": {
+      "burrow": 0,
+      "climb": 0,
+      "fly": 0,
+      "swim": 0,
+      "walk": 6
+     },
+     "hp": {
+      "max": 10,
+      "temp": 0,
+      "value": 10
+     }
+    },
+    "description": "<p>Apprendista fornaia, rinchiusa nella dispensa della Cucina. Sorellastra di Tarwin, figlia di Pampo.</p><p><em>Scheda semplice: livello e PF indicativi.</em></p>",
+    "details": {
+     "creatureType": "Umanoide",
+     "level": "1",
+     "isFlunky": false
+    },
+    "savingThrows": {
+     "strength": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "dexterity": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "intelligence": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "will": {
+      "defaultRollMode": 0,
+      "mod": 0
+     }
+    }
+   },
+   "items": [],
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "prototypeToken": {
+    "name": "Arla",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+     "src": "modules/emerald-vow-it/assets/token/png-arla.svg"
+    },
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+     "attribute": "attributes.hp"
+    }
+   }
+  },
+  {
+   "_id": "hA0t1yQfKfMEckUI",
+   "name": "Pampo",
+   "type": "npc",
+   "img": "modules/emerald-vow-it/assets/token/png-pampo.svg",
+   "folder": "1lSKa2DcRG0g4oJZ",
+   "system": {
+    "attributes": {
+     "armor": "none",
+     "damageResistances": [],
+     "damageVulnerabilities": [],
+     "damageImmunities": [],
+     "sizeCategory": "medium",
+     "movement": {
+      "burrow": 0,
+      "climb": 0,
+      "fly": 0,
+      "swim": 0,
+      "walk": 6
+     },
+     "hp": {
+      "max": 18,
+      "temp": 0,
+      "value": 18
+     }
+    },
+    "description": "<p>Fabbro, padre di Arla; ha forgiato le sbarre e gli anelli runici. Rinchiuso nella Stanza degli Ospiti.</p><p><em>Scheda semplice: livello e PF indicativi.</em></p>",
+    "details": {
+     "creatureType": "Umanoide",
+     "level": "2",
+     "isFlunky": false
+    },
+    "savingThrows": {
+     "strength": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "dexterity": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "intelligence": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "will": {
+      "defaultRollMode": 0,
+      "mod": 0
+     }
+    }
+   },
+   "items": [],
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "prototypeToken": {
+    "name": "Pampo",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+     "src": "modules/emerald-vow-it/assets/token/png-pampo.svg"
+    },
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+     "attribute": "attributes.hp"
+    }
+   }
+  },
+  {
+   "_id": "OYwhkkoBbMGfFA5M",
+   "name": "Sandals",
+   "type": "npc",
+   "img": "modules/emerald-vow-it/assets/token/png-sandals.svg",
+   "folder": "1lSKa2DcRG0g4oJZ",
+   "system": {
+    "attributes": {
+     "armor": "none",
+     "damageResistances": [],
+     "damageVulnerabilities": [],
+     "damageImmunities": [],
+     "sizeCategory": "medium",
+     "movement": {
+      "burrow": 0,
+      "climb": 0,
+      "fly": 0,
+      "swim": 0,
+      "walk": 6
+     },
+     "hp": {
+      "max": 10,
+      "temp": 0,
+      "value": 10
+     }
+    },
+    "description": "<p>Calzolaio ambulante, incontrato in viaggio. Lascia le scarpe nella buca delle lettere del ponte levatoio e riceve in cambio monete fatate.</p><p><em>Scheda semplice: livello e PF indicativi.</em></p>",
+    "details": {
+     "creatureType": "Umanoide",
+     "level": "1",
+     "isFlunky": false
+    },
+    "savingThrows": {
+     "strength": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "dexterity": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "intelligence": {
+      "defaultRollMode": 0,
+      "mod": 0
+     },
+     "will": {
+      "defaultRollMode": 0,
+      "mod": 0
+     }
+    }
+   },
+   "items": [],
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "prototypeToken": {
+    "name": "Sandals",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+     "src": "modules/emerald-vow-it/assets/token/png-sandals.svg"
+    },
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+     "attribute": "attributes.hp"
+    }
+   }
   }
  ],
  "items": [
@@ -20181,7 +20888,7 @@
      },
      "text": {
       "format": 1,
-      "content": "\n<ul style=\"list-style:none;padding-left:0\">\n<li><img src=\"modules/emerald-vow-it/assets/token/png-merrin.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><img src=\"modules/emerald-vow-it/assets/token/png-drayna.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><strong>Merrin e Drayna</strong>: i fidanzati. Drayna è mezza fata (pelle ambrata, occhi castani). Congelati nella\nCappella; una volta liberi si ribellano ai Suoceri.</li>\n<li><img src=\"modules/emerald-vow-it/assets/token/zia-fatata.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><img src=\"modules/emerald-vow-it/assets/token/zio-fatato.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><strong>@UUID[Actor.4VBYyFUDrYVkmJY5]{Zia Fatata} e @UUID[Actor.3OU6Nt5fQVCp1Bcc]{Zio Fatato}</strong>: i parenti fatati di Drayna, sacerdoti della Sposa di Smeraldo.</li>\n<li><img src=\"modules/emerald-vow-it/assets/token/png-lyra.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><strong>Lyra</strong>: oste del Gatto Errante, anima della resistenza.</li>\n<li><img src=\"modules/emerald-vow-it/assets/token/png-tafeo.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><strong>Tafeo</strong>: bardo, canta una canzone che non sa di conoscere.</li>\n<li><img src=\"modules/emerald-vow-it/assets/token/png-madre-dello-sposo.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><strong>La madre dello sposo</strong>: in Cantina, convinta (a torto) che Drayna abbia stregato il figlio.</li>\n<li><img src=\"modules/emerald-vow-it/assets/token/png-tarwin.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><strong>Tarwin</strong>: ranger, salvato all'Arena; guida attraverso il Labirinto di Rovi. Cerca la sorellastra Arla.</li>\n<li><img src=\"modules/emerald-vow-it/assets/token/png-arla.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><strong>Arla</strong>: apprendista fornaia, rinchiusa nella dispensa; sorellastra di Tarwin, figlia di Pampo.</li>\n<li><img src=\"modules/emerald-vow-it/assets/token/png-pampo.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><strong>Pampo</strong>: fabbro, padre di Arla; ha forgiato le sbarre e gli anelli runici.</li>\n<li><img src=\"modules/emerald-vow-it/assets/token/png-sandals.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><strong>Sandals</strong>: calzolaio ambulante, incontrato in viaggio.</li>\n</ul>\n"
+      "content": "\n<ul style=\"list-style:none;padding-left:0\">\n<li><img src=\"modules/emerald-vow-it/assets/token/png-merrin.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><img src=\"modules/emerald-vow-it/assets/token/png-drayna.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><strong>@UUID[Actor.I3XCNdemiN9BSvAf]{Merrin} e @UUID[Actor.n7pX6DH7ZS7cJEOQ]{Drayna}</strong>: i fidanzati. Drayna è mezza fata (pelle ambrata, occhi castani). Congelati nella\nCappella; una volta liberi si ribellano ai Suoceri.</li>\n<li><img src=\"modules/emerald-vow-it/assets/token/zia-fatata.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><img src=\"modules/emerald-vow-it/assets/token/zio-fatato.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><strong>@UUID[Actor.4VBYyFUDrYVkmJY5]{Zia Fatata} e @UUID[Actor.3OU6Nt5fQVCp1Bcc]{Zio Fatato}</strong>: i parenti fatati di Drayna, sacerdoti della Sposa di Smeraldo.</li>\n<li><img src=\"modules/emerald-vow-it/assets/token/png-lyra.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><strong>@UUID[Actor.PDQIIrNT69fIdyUa]{Lyra}</strong>: oste del Gatto Errante, anima della resistenza.</li>\n<li><img src=\"modules/emerald-vow-it/assets/token/png-tafeo.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><strong>@UUID[Actor.lZgUG5q1J0FbM4vk]{Tafeo}</strong>: bardo, canta una canzone che non sa di conoscere.</li>\n<li><img src=\"modules/emerald-vow-it/assets/token/png-madre-dello-sposo.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><strong>@UUID[Actor.mWcsZDHfxCJM2c4u]{La madre dello sposo}</strong>: in Cantina, convinta (a torto) che Drayna abbia stregato il figlio.</li>\n<li><img src=\"modules/emerald-vow-it/assets/token/png-tarwin.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><strong>@UUID[Actor.Y5hsWKXdg75iAY9R]{Tarwin}</strong>: ranger, salvato all'Arena; guida attraverso il Labirinto di Rovi. Cerca la sorellastra Arla.</li>\n<li><img src=\"modules/emerald-vow-it/assets/token/png-arla.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><strong>@UUID[Actor.t3xUMfUa3y9OiUme]{Arla}</strong>: apprendista fornaia, rinchiusa nella dispensa; sorellastra di Tarwin, figlia di Pampo.</li>\n<li><img src=\"modules/emerald-vow-it/assets/token/png-pampo.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><strong>@UUID[Actor.hA0t1yQfKfMEckUI]{Pampo}</strong>: fabbro, padre di Arla; ha forgiato le sbarre e gli anelli runici.</li>\n<li><img src=\"modules/emerald-vow-it/assets/token/png-sandals.svg\" width=\"56\" height=\"56\" style=\"vertical-align:middle;border:none;margin:2px 6px 2px 0\" /><strong>@UUID[Actor.OYwhkkoBbMGfFA5M]{Sandals}</strong>: calzolaio ambulante, incontrato in viaggio.</li>\n</ul>\n"
      },
      "ownership": {
       "default": -1
@@ -25687,6 +26394,16 @@
    "name": "Personaggi pregenerati",
    "type": "Actor",
    "color": "#2e5c8a",
+   "sorting": "a",
+   "folder": "Ie5eVNWTerGYPYQH",
+   "sort": 0,
+   "flags": {}
+  },
+  {
+   "_id": "1lSKa2DcRG0g4oJZ",
+   "name": "Personaggi non giocanti",
+   "type": "Actor",
+   "color": "#7a7f87",
    "sorting": "a",
    "folder": "Ie5eVNWTerGYPYQH",
    "sort": 0,
