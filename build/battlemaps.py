@@ -58,9 +58,20 @@ def arena():
         seg = (*pts[i], *pts[(i + 1) % len(pts)])
         mid = a + step / 2
         (doors if min(abs(mid - 90), abs(mid - 270)) < step else segs).append(seg)  # cancello sud (90°) e nord (270°)
+    # ostacoli alti che bloccano la vista (misurati sull'immagine); casse e pedane sono basse e restano aperte
+    def ring(x, y, rad, n, rot=0):
+        p = [(round(x + rad * math.cos(math.radians(rot + 360 * k / n))), round(y + rad * math.sin(math.radians(rot + 360 * k / n)))) for k in range(n)]
+        return [(*p[k], *p[(k + 1) % n]) for k in range(n)]
+    def poly(*p):
+        return [(*p[k], *p[(k + 1) % len(p)]) for k in range(len(p))]
+    segs += ring(3200, 3190, 465, 8, 22.5)                                  # torre centrale ottagonale
+    segs += [w for x in (2520, 3880) for y in (2510, 3870) for w in ring(x, y, 160, 12)]  # 4 torrette rotonde
+    segs += poly((1669, 2328), (1869, 2328), (1869, 3034), (1669, 3034))      # colonna a ovest
+    segs += poly((4531, 3450), (4671, 3460), (4598, 4165), (4451, 4158))      # colonna a est
     names = ["Fata", "Fata Burlona"] * 4
     tokens = [(n, round(cx + 1450 * math.cos(math.radians(22.5 + 45 * k))),
                round(cy + 1450 * math.sin(math.radians(22.5 + 45 * k)))) for k, n in enumerate(names)]
+    tokens[0] = (tokens[0][0], 4731, 3034); tokens[4] = (tokens[4][0], 2068, 2368)  # fuori dalle due colonne
     return {"key": "arena", "name": "L'Arena", "img": "arena-sera.png", "files": ["arena-sera.png", "arena-notte.png"],
             "w": 6400, "h": 6400, "scale": 1, "grid": 128, "segs": segs, "doors": doors, "tokens": tokens,
             "note": ("L'Arena", 3200, 1250)}

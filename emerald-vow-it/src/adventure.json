@@ -21627,8 +21627,8 @@
      "actorId": "Uu4fulZtBLxudh7p",
      "hidden": true,
      "level": "defaultLevel0000",
-     "x": 4508,
-     "y": 3723,
+     "x": 4699,
+     "y": 3002,
      "flags": {}
     },
     {
@@ -21715,8 +21715,8 @@
      "actorId": "Uu4fulZtBLxudh7p",
      "hidden": true,
      "level": "defaultLevel0000",
-     "x": 1828,
-     "y": 2613,
+     "x": 2036,
+     "y": 2336,
      "flags": {}
     },
     {
@@ -22742,6 +22742,902 @@
     {
      "_id": "I8ubaR7BOUxzMYe3",
      "c": [
+      3630,
+      3368,
+      3378,
+      3620
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "PFyNc6QnMV2giqpo",
+     "c": [
+      3378,
+      3620,
+      3022,
+      3620
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "LymfDTTfeY7umiqZ",
+     "c": [
+      3022,
+      3620,
+      2770,
+      3368
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "dBujxnLyO3lPDBMV",
+     "c": [
+      2770,
+      3368,
+      2770,
+      3012
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "1ht40Bd0pnF7gldL",
+     "c": [
+      2770,
+      3012,
+      3022,
+      2760
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "ftjRRGYtLndA3dQv",
+     "c": [
+      3022,
+      2760,
+      3378,
+      2760
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "n7Yx1ou69kXS6wcs",
+     "c": [
+      3378,
+      2760,
+      3630,
+      3012
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "UUsA6vfLiNLY2yoA",
+     "c": [
+      3630,
+      3012,
+      3630,
+      3368
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "3vgI1ujh65wxD7dD",
+     "c": [
+      2680,
+      2510,
+      2659,
+      2590
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "FmLzXUK7QCjxlXAa",
+     "c": [
+      2659,
+      2590,
+      2600,
+      2649
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "dMAQQRgVaaU0oUkz",
+     "c": [
+      2600,
+      2649,
+      2520,
+      2670
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "MGVa3WbaNUWULJ6W",
+     "c": [
+      2520,
+      2670,
+      2440,
+      2649
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "7jfBSBASX2XrCioL",
+     "c": [
+      2440,
+      2649,
+      2381,
+      2590
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "YpIQ4o2gF89Pi9XO",
+     "c": [
+      2381,
+      2590,
+      2360,
+      2510
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "rj25EBVKJ0DatkxT",
+     "c": [
+      2360,
+      2510,
+      2381,
+      2430
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "A5XvqaCdJZqdJDA1",
+     "c": [
+      2381,
+      2430,
+      2440,
+      2371
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "XNwGEmJ9WNaKRAbb",
+     "c": [
+      2440,
+      2371,
+      2520,
+      2350
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "LfsR7WvPhX4SV3LX",
+     "c": [
+      2520,
+      2350,
+      2600,
+      2371
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "UWQfQFKkWGUzWKHq",
+     "c": [
+      2600,
+      2371,
+      2659,
+      2430
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "EuuGPgBV34nWGkcK",
+     "c": [
+      2659,
+      2430,
+      2680,
+      2510
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "cmsQdXyhyE57nb3C",
+     "c": [
+      2680,
+      3870,
+      2659,
+      3950
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "L6UJ52cbsuEf5LtH",
+     "c": [
+      2659,
+      3950,
+      2600,
+      4009
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "geqZRqIqwXH7z23n",
+     "c": [
+      2600,
+      4009,
+      2520,
+      4030
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "lIrRmVm7w3X4oVyK",
+     "c": [
+      2520,
+      4030,
+      2440,
+      4009
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "5ma57GlCb8pmE51i",
+     "c": [
+      2440,
+      4009,
+      2381,
+      3950
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "tJrvd7COuKn5OJVx",
+     "c": [
+      2381,
+      3950,
+      2360,
+      3870
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "24ovp9SZ62nyVxjK",
+     "c": [
+      2360,
+      3870,
+      2381,
+      3790
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "ItcY2LZmMSY4ased",
+     "c": [
+      2381,
+      3790,
+      2440,
+      3731
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "zfD5qHxvHflhsIii",
+     "c": [
+      2440,
+      3731,
+      2520,
+      3710
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "1zvkY1Mt5zSt7g8n",
+     "c": [
+      2520,
+      3710,
+      2600,
+      3731
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "I2awwheWyJPnx6tS",
+     "c": [
+      2600,
+      3731,
+      2659,
+      3790
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "darY2NHo5Zi8q7AH",
+     "c": [
+      2659,
+      3790,
+      2680,
+      3870
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "XU4ILXGlINOIWkmn",
+     "c": [
+      4040,
+      2510,
+      4019,
+      2590
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "s1Ird7d2iiaEDtYF",
+     "c": [
+      4019,
+      2590,
+      3960,
+      2649
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "ohPiutjARwo0tZYb",
+     "c": [
+      3960,
+      2649,
+      3880,
+      2670
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "CURE5rLjw99uwQNY",
+     "c": [
+      3880,
+      2670,
+      3800,
+      2649
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "8KXHOAOi6I8EpVhW",
+     "c": [
+      3800,
+      2649,
+      3741,
+      2590
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "oTjMzX6YDSRpLree",
+     "c": [
+      3741,
+      2590,
+      3720,
+      2510
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "MWylloHo7J2CNH2B",
+     "c": [
+      3720,
+      2510,
+      3741,
+      2430
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "5rZ38scGKvhBFheb",
+     "c": [
+      3741,
+      2430,
+      3800,
+      2371
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "mc8IaMZi6kxXkDOH",
+     "c": [
+      3800,
+      2371,
+      3880,
+      2350
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "sOwYIx4CrRNgUYS8",
+     "c": [
+      3880,
+      2350,
+      3960,
+      2371
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "KGeCohHM4qQjT0jg",
+     "c": [
+      3960,
+      2371,
+      4019,
+      2430
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "FSLJOaHQpOTgxoK7",
+     "c": [
+      4019,
+      2430,
+      4040,
+      2510
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "oMdS5Jwm5Y0O0iN3",
+     "c": [
+      4040,
+      3870,
+      4019,
+      3950
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "Mdq8bazDRyZpShDE",
+     "c": [
+      4019,
+      3950,
+      3960,
+      4009
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "Z0laoVp3kzqxDyZs",
+     "c": [
+      3960,
+      4009,
+      3880,
+      4030
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "QqiQphYQcyW1Pp2q",
+     "c": [
+      3880,
+      4030,
+      3800,
+      4009
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "eI4HkK9DBbe5CyGt",
+     "c": [
+      3800,
+      4009,
+      3741,
+      3950
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "t9oOsSqf98eF3FF3",
+     "c": [
+      3741,
+      3950,
+      3720,
+      3870
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "HcEdzy2faBJ3piIz",
+     "c": [
+      3720,
+      3870,
+      3741,
+      3790
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "VDKzR09UW1lnmCl1",
+     "c": [
+      3741,
+      3790,
+      3800,
+      3731
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "mAMDqJ6ddYrjPMec",
+     "c": [
+      3800,
+      3731,
+      3880,
+      3710
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "ClKsUMoM52wiHh1L",
+     "c": [
+      3880,
+      3710,
+      3960,
+      3731
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "Oh5sgHhvHhSscWF3",
+     "c": [
+      3960,
+      3731,
+      4019,
+      3790
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "uCT99qdAv2mopr5p",
+     "c": [
+      4019,
+      3790,
+      4040,
+      3870
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "1n7NGzRpk1NdNjIf",
+     "c": [
+      1669,
+      2328,
+      1869,
+      2328
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "VJYHaVGFxNcYr9NI",
+     "c": [
+      1869,
+      2328,
+      1869,
+      3034
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "VTbyUqz5MjArqEzn",
+     "c": [
+      1869,
+      3034,
+      1669,
+      3034
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "ibqNjO9B0sB5cPo2",
+     "c": [
+      1669,
+      3034,
+      1669,
+      2328
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "U6XN2ShxCgbcBv28",
+     "c": [
+      4531,
+      3450,
+      4671,
+      3460
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "3TJE8gydXlP31uBO",
+     "c": [
+      4671,
+      3460,
+      4598,
+      4165
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "4DPJ66qpzgOsHDTA",
+     "c": [
+      4598,
+      4165,
+      4451,
+      4158
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "5lLJKRfQTJyNi8U2",
+     "c": [
+      4451,
+      4158,
+      4531,
+      3450
+     ],
+     "door": 0,
+     "levels": [
+      "defaultLevel0000"
+     ],
+     "flags": {}
+    },
+    {
+     "_id": "F50by5JlfQwkPchO",
+     "c": [
       3362,
       5053,
       3200,
@@ -22754,7 +23650,7 @@
      "flags": {}
     },
     {
-     "_id": "PFyNc6QnMV2giqpo",
+     "_id": "c6Vm8RPSA4Zmp9az",
      "c": [
       3200,
       5060,
@@ -22768,7 +23664,7 @@
      "flags": {}
     },
     {
-     "_id": "LymfDTTfeY7umiqZ",
+     "_id": "Igbgu8oW4jwmXn3m",
      "c": [
       3038,
       1347,
@@ -22782,7 +23678,7 @@
      "flags": {}
     },
     {
-     "_id": "dBujxnLyO3lPDBMV",
+     "_id": "ODRkXvvMdx2XeA7F",
      "c": [
       3200,
       1340,
