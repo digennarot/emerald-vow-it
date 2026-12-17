@@ -19,7 +19,7 @@ Il compendio Adventure `emerald-vow-it.avventura` contiene:
 - suoni ambientali posizionati: mercato e folla a Hopkirk, folla nell'Arena, fuoco e pentola in Cucina, grilli e allocchi attorno alla Cappella;
 - 9 schede semplici per i PNG (cartella «Personaggi non giocanti»), con ritratto e token amichevole, collegate dalla pagina Personaggi e già piazzate (nascoste) sulle mappe;
 - 5 mostri, con token illustrati: la Zia e lo Zio Fatati, la Fata, la Fata Burlona, la Torta Stregata e l'Utensile Stregato;
-- 4 personaggi pregenerati di livello 6: Brunna (Giuramentata), Ilvenor (Maga), Pip (Baro) e Tobia (Tessicanto);
+- 14 personaggi pregenerati di livello 6: Brunna (Giuramentata), Ilvenor (Maga), Pip (Baro) e Tobia (Tessicanto), più dieci nuovi: Gisella, Oreste e Bartolomea (Berserker), Dorian e Elsbeth (Comandanti), Ruggero, Nerina e Lupo (Cacciatori), Zefira e Ottavio (Zefiri);
 - 10 oggetti e 2 tabelle casuali.
 
 ## Struttura
@@ -35,8 +35,8 @@ Il compendio Adventure `emerald-vow-it.avventura` contiene:
 - `build/musica/`: i brani della playlist, di Kevin MacLeod ([incompetech.com](https://incompetech.com)), licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): *Folk Round* (Hopkirk), *Five Armies* (Arena), *Monkeys Spinning Monkeys* (Cucina), *Midnight Tale* (Cappella).
 - `build/suoni/`: suoni ambientali di Joseph Sardin, [BigSoundBank.com](https://bigsoundbank.com), licenza CC0: *Outdoor Market #1*, *Crowd of 50-60 People #1*, *Fireplace #2*, *Big broth in a pot*, *Nocturnal insect #2*, *Tawny Owls*.
 - `build/handout.py`: disegna gli handout illustrati in `build/handout/` (Pillow e font di Windows).
-- `build/token/`: token dei mostri e dei pregenerati, ritratti dei PNG (`png-*`) composti dai disegni di [game-icons.net](https://game-icons.net), licenza [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/): *Woman Elf Face*, *Wizard Face*, *Dwarf Face*, *Bow Tie*, *Tiara*, *Harp*, *Pearl Necklace*, *Archer*, *Cook*, *Blacksmith*, *Sandal* di Delapouite; *Fairy*, *Imp Laugh*, *Cake Slice*, *Evil Fork*, *Magic Swirl*, *Hood*, *Lyre*, *Beer Stein* di Lorc. Si rigenerano con `build/mktoken.py`.
+- `build/token/`: token dei mostri e dei pregenerati, ritratti dei PNG (`png-*`) composti dai disegni di [game-icons.net](https://game-icons.net), licenza [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/): *Woman Elf Face*, *Wizard Face*, *Dwarf Face*, *Bow Tie*, *Tiara*, *Harp*, *Pearl Necklace*, *Archer*, *Cook*, *Blacksmith*, *Sandal*, *Viking Helmet*, *Rabbit*, *Robin Hood Hat*, *Mighty Force* di Delapouite; *Fairy*, *Imp Laugh*, *Cake Slice*, *Evil Fork*, *Magic Swirl*, *Hood*, *Lyre*, *Beer Stein*, *Bloody Sword*, *Shield Echoes*, *Bowman*, *Wolf Head*, *Lightning Trio*, *Axe Swing* di Lorc. Si rigenerano con `build/mktoken.py`.
 - `build/pack.cjs`: compila il pacchetto LevelDB.
   - Uso: `node build/pack.cjs emerald-vow-it "<app Foundry>"`
   - Se esiste già `packs/avventura`, cancellalo prima di lanciarlo.
-- `build/pregenerati.json`: i quattro eroi esportati dal mondo. Sono stati creati e fatti salire di livello con gli strumenti di Nimble.
+- `build/pregenerati.json`: i primi quattro eroi esportati dal mondo, creati e fatti salire di livello con gli strumenti di Nimble; i dieci nuovi sono costruiti con i dati di classe del repo ufficiale del sistema ([Nimble-Co/FoundryVTT-Nimble](https://github.com/Nimble-Co/FoundryVTT-Nimble)). Controlla la licenza del sistema prima di pubblicare il modulo.
