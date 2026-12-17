@@ -14,6 +14,17 @@ T = {  # file: (disegno, colore chiaro, colore scuro, anello)
     "ilvenor-foglialuna": ("magic-swirl", "#ffb37a", "#8a2f12", "#e8c25a"),
     "pip-tascalesta": ("hood", "#d8c49a", "#5a4024", "#e8c25a"),
     "tobia-cantastorie": ("lyre", "#ffe58a", "#a36a00", "#e8c25a"),
+    # pregenerati di livello 6 con classi Nimble (sistema ufficiale)
+    "gisella-spaccaroccia": ("bloody-sword", "#ff9a8a", "#7a1212", "#e8c25a"),
+    "oreste-ventofreddo": ("viking-helmet", "#bcd7ff", "#2a3f66", "#e8c25a"),
+    "dorian-muroscuro": ("shield-echoes", "#e0e6ef", "#3a4a5e", "#e8c25a"),
+    "elsbeth-bandieralta": ("bowman", "#c8f0a0", "#2f5a1a", "#e8c25a"),
+    "ruggero-pelonero": ("rabbit", "#f2d39b", "#7b5420", "#e8c25a"),
+    "nerina-fiordisoffi": ("robin-hood-hat", "#c7b4ff", "#3d2a73", "#e8c25a"),
+    "lupo-sottobosco": ("wolf-head", "#b9e3c0", "#2a5a3c", "#e8c25a"),
+    "zefira-lampodimare": ("lightning-trio", "#ffe9a6", "#7a5c00", "#e8c25a"),
+    "ottavio-nebbiamarina": ("mighty-force", "#c4cbd6", "#2a3038", "#e8c25a"),
+    "bartolomea-campanaccia": ("axe-swing", "#ffc9a8", "#7a3a1a", "#e8c25a"),
     # ritratti dei PNG (pagina Personaggi), bordo argento
     "png-merrin": ("bow-tie", "#b9d3ff", "#2b4a86", "#d9dde3"),
     "png-drayna": ("tiara", "#ffd59a", "#a0522d", "#d9dde3"),

@@ -150,7 +150,7 @@ faeries = [
 ]
 actors = in_laws + faeries
 
-# ---------------------------------------------------------------- pregenerati (esportati dal mondo, livello 6)
+# ---------------------------------------------------------------- pregenerati (4 esportati dal mondo + 10 da dati Nimble, livello 6)
 PREGEN_FOLDER = did("folderPregen")
 folders.append({"_id": PREGEN_FOLDER, "name": "Personaggi pregenerati", "type": "Actor", "color": "#2e5c8a",
                 "sorting": "a", "folder": F["Actor"], "sort": 0, "flags": {}})
@@ -727,7 +727,7 @@ adventure = {"_id": did("adventure"), "name": "Il Voto di Smeraldo", "img": f"{A
              "description": "<p>Mandate all'aria il matrimonio perfetto! A Hopkirk la festa di nozze di Merrin e Drayna "
                             "non finisce mai, e i parenti fatati della sposa stanno evocando la Sposa di Smeraldo.</p>"
                             "<p>Contiene: diario dell'avventura in italiano, mappa di Hopkirk con segnaposto, battle map di Arena, Cucina e Cappella con luci, musica e suoni ambientali, 5 mostri, "
-                            "4 personaggi pregenerati di livello 6, 9 PNG, 10 oggetti, 2 tabelle casuali e handout illustrati per i giocatori.</p>",
+                            "14 personaggi pregenerati di livello 6, 9 PNG, 10 oggetti, 2 tabelle casuali e handout illustrati per i giocatori.</p>",
              "actors": actors, "items": items, "journal": journal, "scenes": scenes, "tables": tables,
              "folders": folders, "combats": [], "macros": [], "cards": [], "playlists": playlists,
              "folder": None, "sort": 0, "flags": {}}
@@ -735,9 +735,9 @@ adventure = {"_id": did("adventure"), "name": "Il Voto di Smeraldo", "img": f"{A
 manifest = {"id": MOD, "title": "Il Voto di Smeraldo (Nimble, ITA)",
             "description": "<p>The Emerald Vow, avventura one-shot per Nimble 2E, tradotta in italiano: "
                            "diario, mappa, mostri, tesori e tabelle.</p>",
-            "version": "1.2.3",
+            "version": "1.2.4",
             "manifest": "https://raw.githubusercontent.com/digennarot/emerald-vow-it/main/emerald-vow-it/module.json",
-            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.2.3/emerald-vow-it-1.2.3.zip",
+            "download": "https://github.com/digennarot/emerald-vow-it/releases/download/v1.2.4/emerald-vow-it-1.2.4.zip",
             "compatibility": {"minimum": "14", "verified": "14.370"},
             "authors": [{"name": "Conversione personale"}],
             "languages": [], "esmodules": [],
